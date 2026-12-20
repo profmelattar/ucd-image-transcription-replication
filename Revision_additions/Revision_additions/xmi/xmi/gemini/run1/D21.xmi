@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D21" name="D21">
+    <packagedElement xmi:type="uml:Component" xmi:id="D21_S1" name="Travel agency" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D21_A1" name="" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D21_A2" name="" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D21_A3" name="" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D21_A4" name="Testing" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D21_U1" name="Book a tour">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D21_EP1" name="Extension by Book airline ticket(s)">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D21_U2" name="Book airline ticket(s)">
+      <extend xmi:type="uml:Extend" xmi:id="D21_X1" extendedCase="D21_U1" extensionLocation="D21_EP1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D21_U3" name="Reserve a seat" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D21_U4" name="Deliver airline ticket(s)">
+      <extend xmi:type="uml:Extend" xmi:id="D21_X2" extendedCase="D21_U5" extensionLocation="D21_EP2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D21_U5" name="Arrange tour">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D21_EP2" name="Extension by Deliver airline ticket(s)">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D21_U6" name="Pay travel agent">
+      <include xmi:type="uml:Include" xmi:id="D21_I1" addition="D21_U7" />
+      <include xmi:type="uml:Include" xmi:id="D21_I2" addition="D21_U8" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D21_U7" name="Pay for airline ticket(s)">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D21_EP3" name="Extension by Pay for tour">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D21_U8" name="Travel agent commission" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D21_U9" name="Pay for tour">
+      <extend xmi:type="uml:Extend" xmi:id="D21_X3" extendedCase="D21_U7" extensionLocation="D21_EP3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D21_AS1" memberEnd="D21_P1 D21_P2" navigableOwnedEnd="D21_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P1" type="D21_A1" association="D21_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P2" type="D21_U2" association="D21_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D21_AS2" memberEnd="D21_P3 D21_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P3" type="D21_A1" association="D21_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P4" type="D21_U4" association="D21_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D21_AS3" memberEnd="D21_P5 D21_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P5" type="D21_A1" association="D21_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P6" type="D21_U6" association="D21_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D21_AS4" memberEnd="D21_P7 D21_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P7" type="D21_A1" association="D21_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P8" type="D21_U2" association="D21_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D21_AS5" memberEnd="D21_P9 D21_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P9" type="D21_A1" association="D21_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P10" type="D21_U6" association="D21_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D21_AS6" memberEnd="D21_P11 D21_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P11" type="D21_A1" association="D21_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P12" type="D21_U2" association="D21_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D21_AS7" memberEnd="D21_P13 D21_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P13" type="D21_A1" association="D21_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P14" type="D21_U3" association="D21_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D21_AS8" memberEnd="D21_P15 D21_P16">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P15" type="D21_A4" association="D21_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P16" type="D21_U5" association="D21_AS8" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D21_AS9" memberEnd="D21_P17 D21_P18">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P17" type="D21_A4" association="D21_AS9" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D21_P18" type="D21_U9" association="D21_AS9" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

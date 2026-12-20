@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D08" name="D08">
+    <packagedElement xmi:type="uml:Component" xmi:id="D08_S1" name="Restaurant Use Case" />
+    <packagedElement xmi:type="uml:Component" xmi:id="D08_S2" name="System boundary" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D08_A1" name="waiter" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D08_A2" name="client" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D08_A3" name="cashier" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D08_A4" name="chef" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D08_U1" name="order food">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D08_EP1" name="Extension by order wine">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D08_U2" name="order wine">
+      <extend xmi:type="uml:Extend" xmi:id="D08_X1" extendedCase="D08_U1" extensionLocation="D08_EP1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D08_U3" name="serve food">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D08_EP2" name="Extension by serve wine">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D08_U4" name="cook food" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D08_U5" name="serve wine">
+      <extend xmi:type="uml:Extend" xmi:id="D08_X2" extendedCase="D08_U3" extensionLocation="D08_EP2">
+        <condition xmi:type="uml:Constraint" xmi:id="D08_C1">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="D08_O1">
+            <body>{if wine was ordered}</body>
+          </specification>
+        </condition>
+      </extend>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D08_U6" name="eat food">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D08_EP3" name="Extension by drink wine">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D08_U7" name="drink wine">
+      <extend xmi:type="uml:Extend" xmi:id="D08_X3" extendedCase="D08_U6" extensionLocation="D08_EP3">
+        <condition xmi:type="uml:Constraint" xmi:id="D08_C2">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="D08_O2">
+            <body>{if wine was served}</body>
+          </specification>
+        </condition>
+      </extend>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D08_U8" name="pay for food">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D08_EP4" name="Extension by pay for wine">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D08_U9" name="pay for wine">
+      <extend xmi:type="uml:Extend" xmi:id="D08_X4" extendedCase="D08_U8" extensionLocation="D08_EP4">
+        <condition xmi:type="uml:Constraint" xmi:id="D08_C3">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="D08_O3">
+            <body>{if wine was consumed}</body>
+          </specification>
+        </condition>
+      </extend>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D08_AS1" memberEnd="D08_P1 D08_P2" navigableOwnedEnd="D08_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P1" type="D08_A1" association="D08_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P2" type="D08_U1" association="D08_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D08_AS2" memberEnd="D08_P3 D08_P4" navigableOwnedEnd="D08_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P3" type="D08_A1" association="D08_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P4" type="D08_U3" association="D08_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D08_AS3" memberEnd="D08_P5 D08_P6" navigableOwnedEnd="D08_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P5" type="D08_A1" association="D08_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P6" type="D08_U8" association="D08_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D08_AS4" memberEnd="D08_P7 D08_P8" navigableOwnedEnd="D08_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P7" type="D08_A2" association="D08_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P8" type="D08_U1" association="D08_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D08_AS5" memberEnd="D08_P9 D08_P10" navigableOwnedEnd="D08_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P9" type="D08_A2" association="D08_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P10" type="D08_U6" association="D08_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D08_AS6" memberEnd="D08_P11 D08_P12" navigableOwnedEnd="D08_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P11" type="D08_A2" association="D08_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P12" type="D08_U8" association="D08_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D08_AS7" memberEnd="D08_P13 D08_P14" navigableOwnedEnd="D08_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P13" type="D08_A3" association="D08_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P14" type="D08_U8" association="D08_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D08_AS8" memberEnd="D08_P15 D08_P16" navigableOwnedEnd="D08_P16">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P15" type="D08_A4" association="D08_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P16" type="D08_U1" association="D08_AS8" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D08_AS9" memberEnd="D08_P17 D08_P18" navigableOwnedEnd="D08_P18">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P17" type="D08_A4" association="D08_AS9" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D08_P18" type="D08_U4" association="D08_AS9" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

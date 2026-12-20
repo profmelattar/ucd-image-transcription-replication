@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D10" name="D10">
+  <packagedElement xmi:type="uml:Component" xmi:id="D10_S1" name="Application" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D10_A1" name="User" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D10_U1" name="Exit presentation">
+    <generalization xmi:type="uml:Generalization" xmi:id="D10_G1" general="D10_U2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D10_U2" name="Check file" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D10_U3" name="Save slide">
+    <generalization xmi:type="uml:Generalization" xmi:id="D10_G2" general="D10_U2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D10_U4" name="New slide">
+    <generalization xmi:type="uml:Generalization" xmi:id="D10_G3" general="D10_U2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D10_U5" name="Open presentation">
+    <generalization xmi:type="uml:Generalization" xmi:id="D10_G4" general="D10_U2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D10_AS1" memberEnd="D10_P1 D10_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D10_P1" type="D10_A1" association="D10_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D10_P2" type="D10_U2" association="D10_AS1" />
+  </packagedElement>
+</uml:Model>

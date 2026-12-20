@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D41" name="D41">
+    <packagedElement xmi:type="uml:Component" xmi:id="D41_S1" name="Chapter review" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D41_A1" name="Author" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D41_A2" name="Chapter reviewer" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D41_U1" name="Write chapter" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D41_U2" name="Read chapter" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D41_U3" name="Propose changes" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D41_U4" name="Commit changes" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D41_AS1" memberEnd="D41_P1 D41_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D41_P1" type="D41_A1" association="D41_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D41_P2" type="D41_U1" association="D41_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D41_AS2" memberEnd="D41_P3 D41_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D41_P3" type="D41_A1" association="D41_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D41_P4" type="D41_U2" association="D41_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D41_AS3" memberEnd="D41_P5 D41_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D41_P5" type="D41_A1" association="D41_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D41_P6" type="D41_U4" association="D41_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D41_AS4" memberEnd="D41_P7 D41_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D41_P7" type="D41_A2" association="D41_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D41_P8" type="D41_U2" association="D41_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D41_AS5" memberEnd="D41_P9 D41_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D41_P9" type="D41_A2" association="D41_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D41_P10" type="D41_U3" association="D41_AS5" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

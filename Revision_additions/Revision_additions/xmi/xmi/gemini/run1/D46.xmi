@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D46" name="D46">
+    <packagedElement xmi:type="uml:Component" xmi:id="D46_S1" name="Facebook Socio-health System" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D46_A1" name="Young Adults">
+      <generalization xmi:type="uml:Generalization" xmi:id="D46_G1" general="D46_A3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="D46_A2" name="Adolescents">
+      <generalization xmi:type="uml:Generalization" xmi:id="D46_G2" general="D46_A3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="D46_A3" name="User" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D46_A4" name="Administrator" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D46_A5" name="Questionnaire services" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D46_A6" name="National Suicide Prevention Centre" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D46_U1" name="Authentication" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D46_U2" name="Fill out questionnaire">
+      <include xmi:type="uml:Include" xmi:id="D46_I1" addition="D46_U1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D46_U3" name="Invite friends">
+      <include xmi:type="uml:Include" xmi:id="D46_I2" addition="D46_U1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D46_U4" name="Publish on wall">
+      <include xmi:type="uml:Include" xmi:id="D46_I3" addition="D46_U1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D46_U5" name="View results">
+      <include xmi:type="uml:Include" xmi:id="D46_I4" addition="D46_U1" />
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D46_EP1" name="Extension by High-risk group">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D46_U6" name="Contact window">
+      <include xmi:type="uml:Include" xmi:id="D46_I5" addition="D46_U1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D46_U7" name="High-risk group">
+      <extend xmi:type="uml:Extend" xmi:id="D46_X1" extendedCase="D46_U5" extensionLocation="D46_EP1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D46_AS1" memberEnd="D46_P1 D46_P2" navigableOwnedEnd="D46_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P1" type="D46_A3" association="D46_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P2" type="D46_U1" association="D46_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D46_AS2" memberEnd="D46_P3 D46_P4" navigableOwnedEnd="D46_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P3" type="D46_A3" association="D46_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P4" type="D46_U2" association="D46_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D46_AS3" memberEnd="D46_P5 D46_P6" navigableOwnedEnd="D46_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P5" type="D46_A3" association="D46_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P6" type="D46_U3" association="D46_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D46_AS4" memberEnd="D46_P7 D46_P8" navigableOwnedEnd="D46_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P7" type="D46_A3" association="D46_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P8" type="D46_U4" association="D46_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D46_AS5" memberEnd="D46_P9 D46_P10" navigableOwnedEnd="D46_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P9" type="D46_A3" association="D46_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P10" type="D46_U5" association="D46_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D46_AS6" memberEnd="D46_P11 D46_P12" navigableOwnedEnd="D46_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P11" type="D46_A3" association="D46_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P12" type="D46_U6" association="D46_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D46_AS7" memberEnd="D46_P13 D46_P14" navigableOwnedEnd="D46_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P13" type="D46_A4" association="D46_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P14" type="D46_U1" association="D46_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D46_AS8" memberEnd="D46_P15 D46_P16" navigableOwnedEnd="D46_P15">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P15" type="D46_A5" association="D46_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P16" type="D46_U2" association="D46_AS8" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D46_AS9" memberEnd="D46_P17 D46_P18" navigableOwnedEnd="D46_P18">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P17" type="D46_A6" association="D46_AS9" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P18" type="D46_U7" association="D46_AS9" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D46_AS10" memberEnd="D46_P19 D46_P20" navigableOwnedEnd="D46_P20">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P19" type="D46_A6" association="D46_AS10" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D46_P20" type="D46_U6" association="D46_AS10" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

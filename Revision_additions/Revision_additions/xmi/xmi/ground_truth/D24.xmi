@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D24" name="D24">
+    <packagedElement xmi:type="uml:Component" xmi:id="D24_S1" name="Weather Service" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D24_A1" name="Customer" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D24_A2" name="mobile application" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D24_U1" name="Weather Forecast" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D24_U2" name="Radar Map" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D24_AS1" memberEnd="D24_P1 D24_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D24_P1" type="D24_A1" association="D24_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D24_P2" type="D24_U1" association="D24_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D24_AS2" memberEnd="D24_P3 D24_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D24_P3" type="D24_A1" association="D24_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D24_P4" type="D24_U2" association="D24_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D24_AS3" memberEnd="D24_P5 D24_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D24_P5" type="D24_A2" association="D24_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D24_P6" type="D24_U1" association="D24_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D24_AS4" memberEnd="D24_P7 D24_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D24_P7" type="D24_A2" association="D24_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D24_P8" type="D24_U2" association="D24_AS4" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

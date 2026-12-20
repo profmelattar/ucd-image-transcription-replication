@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D52" name="D52">
+  <packagedElement xmi:type="uml:Component" xmi:id="D52_S1" name="ATM" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D52_A1" name="Customer" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D52_A2" name="Administrator">
+    <generalization xmi:type="uml:Generalization" xmi:id="D52_G1" general="D52_A1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="D52_A3" name="Bank" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D52_U1" name="Withdraw" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D52_U2" name="Transfer Funds" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D52_U3" name="Deposit Money" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D52_U4" name="Register ATM at Bank" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D52_U5" name="Read Log" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D52_AS1" memberEnd="D52_P1 D52_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D52_P1" type="D52_A1" association="D52_AS1">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D52_L1" value="1" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D52_H1" value="1" />
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="D52_P2" type="D52_U1" association="D52_AS1">
+      <eAnnotations xmi:id="D52_ann1" source="ucd-transcription">
+        <details xmi:id="D52_det1" key="multiplicity_text" value="0.1" />
+      </eAnnotations>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D52_AS2" memberEnd="D52_P3 D52_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D52_P3" type="D52_A1" association="D52_AS2">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D52_L2" value="1" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D52_H2" value="1" />
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="D52_P4" type="D52_U2" association="D52_AS2">
+      <eAnnotations xmi:id="D52_ann2" source="ucd-transcription">
+        <details xmi:id="D52_det2" key="multiplicity_text" value="0.1" />
+      </eAnnotations>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D52_AS3" memberEnd="D52_P5 D52_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D52_P5" type="D52_A1" association="D52_AS3">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D52_L3" value="1" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D52_H3" value="1" />
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="D52_P6" type="D52_U3" association="D52_AS3">
+      <eAnnotations xmi:id="D52_ann3" source="ucd-transcription">
+        <details xmi:id="D52_det3" key="multiplicity_text" value="0.1" />
+      </eAnnotations>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D52_AS4" memberEnd="D52_P7 D52_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D52_P7" type="D52_A3" association="D52_AS4">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D52_L4" value="1" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D52_H4" value="1" />
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="D52_P8" type="D52_U3" association="D52_AS4">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D52_L5" value="0" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D52_H5" value="0" />
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D52_AS5" memberEnd="D52_P9 D52_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D52_P9" type="D52_A2" association="D52_AS5">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D52_L6" value="1" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D52_H6" value="1" />
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="D52_P10" type="D52_U4" association="D52_AS5">
+      <eAnnotations xmi:id="D52_ann4" source="ucd-transcription">
+        <details xmi:id="D52_det4" key="multiplicity_text" value="0.1" />
+      </eAnnotations>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D52_AS6" memberEnd="D52_P11 D52_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D52_P11" type="D52_A3" association="D52_AS6">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D52_L7" value="1" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D52_H7" value="1" />
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="D52_P12" type="D52_U4" association="D52_AS6">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D52_L8" value="0" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D52_H8" value="0" />
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D52_AS7" memberEnd="D52_P13 D52_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D52_P13" type="D52_A2" association="D52_AS7">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D52_L9" value="1" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D52_H9" value="1" />
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="D52_P14" type="D52_U5" association="D52_AS7">
+      <eAnnotations xmi:id="D52_ann5" source="ucd-transcription">
+        <details xmi:id="D52_det5" key="multiplicity_text" value="0.1" />
+      </eAnnotations>
+    </ownedEnd>
+  </packagedElement>
+</uml:Model>

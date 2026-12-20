@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D29" name="D29">
+  <packagedElement xmi:type="uml:Actor" xmi:id="D29_A1" name="Customer" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D29_U1" name="Open Account" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D29_U2" name="Deposit Funds" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D29_U3" name="Withdraw Funds" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D29_U4" name="Close Account" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D29_AS1" memberEnd="D29_P1 D29_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D29_P1" type="D29_A1" association="D29_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D29_P2" type="D29_U2" association="D29_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D29_AS2" memberEnd="D29_P3 D29_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D29_P3" type="D29_A1" association="D29_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D29_P4" type="D29_U3" association="D29_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D29_AS3" memberEnd="D29_P5 D29_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D29_P5" type="D29_A1" association="D29_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D29_P6" type="D29_U4" association="D29_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D29_AS4" memberEnd="D29_P7 D29_P8" navigableOwnedEnd="D29_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D29_P7" type="D29_A1" association="D29_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D29_P8" type="D29_U1" association="D29_AS4" />
+  </packagedElement>
+</uml:Model>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D37" name="D37">
+    <packagedElement xmi:type="uml:Actor" xmi:id="D37_A1" name="Student" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D37_A2" name="International Student">
+      <generalization xmi:type="uml:Generalization" xmi:id="D37_G2" general="D37_A1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D37_U1" name="Enroll Student">
+      <include xmi:type="uml:Include" xmi:id="D37_I1" addition="D37_U2" />
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D37_EP1" name="Extension by Enroll International Student">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D37_U2" name="Enroll in Seminar" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D37_U3" name="Enroll International Student">
+      <extend xmi:type="uml:Extend" xmi:id="D37_X1" extendedCase="D37_U1" extensionLocation="D37_EP1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D37_U4" name="Enroll Family Member">
+      <generalization xmi:type="uml:Generalization" xmi:id="D37_G1" general="D37_U1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D37_AS1" memberEnd="D37_P1 D37_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D37_P1" type="D37_A2" association="D37_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D37_P2" type="D37_U3" association="D37_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D37_AS2" memberEnd="D37_P3 D37_P4" navigableOwnedEnd="D37_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D37_P3" type="D37_A1" association="D37_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D37_P4" type="D37_U1" association="D37_AS2" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D03" name="D03">
+    <packagedElement xmi:type="uml:Component" xmi:id="D03_S1" name="Local Legends App" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D03_A1" name="Content Consumer" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D03_A2" name="Content Creator">
+      <generalization xmi:type="uml:Generalization" xmi:id="D03_G1" general="D03_A1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="D03_A3" name="Web Browser" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D03_A4" name="MongoDB Atlas" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D03_A5" name="Google Maps" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D03_U1" name="Consent to GeoLocation" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D03_U2" name="GeoLocate User">
+      <include xmi:type="uml:Include" xmi:id="D03_I1" addition="D03_U1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D03_U3" name="Map Nearby Stories">
+      <include xmi:type="uml:Include" xmi:id="D03_I2" addition="D03_U2" />
+      <include xmi:type="uml:Include" xmi:id="D03_I3" addition="D03_U5" />
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D03_EP1" name="Extension by Read A Story">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D03_U4" name="Read A Story">
+      <extend xmi:type="uml:Extend" xmi:id="D03_X1" extendedCase="D03_U3" extensionLocation="D03_EP1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D03_U5" name="Query Story Data" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D03_U6" name="Add New Story">
+      <include xmi:type="uml:Include" xmi:id="D03_I4" addition="D03_U5" />
+      <include xmi:type="uml:Include" xmi:id="D03_I5" addition="D03_U7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D03_U7" name="Pick Location" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D03_AS1" memberEnd="D03_P1 D03_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P1" type="D03_A1" association="D03_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P2" type="D03_U1" association="D03_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D03_AS2" memberEnd="D03_P3 D03_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P3" type="D03_A1" association="D03_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P4" type="D03_U3" association="D03_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D03_AS3" memberEnd="D03_P5 D03_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P5" type="D03_A1" association="D03_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P6" type="D03_U4" association="D03_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D03_AS4" memberEnd="D03_P7 D03_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P7" type="D03_A3" association="D03_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P8" type="D03_U2" association="D03_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D03_AS5" memberEnd="D03_P9 D03_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P9" type="D03_A5" association="D03_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P10" type="D03_U3" association="D03_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D03_AS6" memberEnd="D03_P11 D03_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P11" type="D03_A5" association="D03_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P12" type="D03_U7" association="D03_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D03_AS7" memberEnd="D03_P13 D03_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P13" type="D03_A4" association="D03_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P14" type="D03_U5" association="D03_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D03_AS8" memberEnd="D03_P15 D03_P16">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P15" type="D03_A2" association="D03_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P16" type="D03_U6" association="D03_AS8" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D03_AS9" memberEnd="D03_P17 D03_P18">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P17" type="D03_A2" association="D03_AS9" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D03_P18" type="D03_U7" association="D03_AS9" />
+    </packagedElement>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D03_N1">
+      <body>standard, but may help you depending on your audience. Standards provide a shared vocabulary so we understand each other, but they are also malleable for different scenarios.</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D03_N2">
+      <body>Here's the source code that this diagram corresponds to</body>
+    </ownedComment>
+  </uml:Model>
+</xmi:XMI>

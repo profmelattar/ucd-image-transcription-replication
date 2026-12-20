@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D42" name="D42">
+    <packagedElement xmi:type="uml:Actor" xmi:id="D42_A1" name="Parent \ Teacher" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D42_A2" name="Child" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D42_U1" name="Maintain Question" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D42_U2" name="Maintain U ser" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D42_U3" name="Log On" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D42_U4" name="Game" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D42_U5" name="Difficulty" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D42_AS1" memberEnd="D42_P1 D42_P2" navigableOwnedEnd="D42_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D42_P1" type="D42_A1" association="D42_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D42_P2" type="D42_U1" association="D42_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D42_AS2" memberEnd="D42_P3 D42_P4" navigableOwnedEnd="D42_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D42_P3" type="D42_A1" association="D42_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D42_P4" type="D42_U2" association="D42_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D42_AS3" memberEnd="D42_P5 D42_P6" navigableOwnedEnd="D42_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D42_P5" type="D42_A1" association="D42_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D42_P6" type="D42_U3" association="D42_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D42_AS4" memberEnd="D42_P7 D42_P8" navigableOwnedEnd="D42_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D42_P7" type="D42_A1" association="D42_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D42_P8" type="D42_U5" association="D42_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D42_AS5" memberEnd="D42_P9 D42_P10" navigableOwnedEnd="D42_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D42_P9" type="D42_A2" association="D42_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D42_P10" type="D42_U3" association="D42_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D42_AS6" memberEnd="D42_P11 D42_P12" navigableOwnedEnd="D42_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D42_P11" type="D42_A2" association="D42_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D42_P12" type="D42_U4" association="D42_AS6" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

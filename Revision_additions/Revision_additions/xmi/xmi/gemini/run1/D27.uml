@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D27" name="D27">
+  <packagedElement xmi:type="uml:Component" xmi:id="D27_S1" name="Loan approval system" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D27_A1" name="Loan officer" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D27_A2" name="Credit analyst" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D27_A3" name="Senior loan officer" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D27_A4" name="Loan applicant" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D27_A5" name="Loan administration clerk" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D27_U1" name="Identify and discuss financing needs" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D27_U2" name="Compile loan application" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D27_U3" name="Verify loan application" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D27_U4" name="Prepare loan write up" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D27_U5" name="Generate approval" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D27_U6" name="Produce loan documents" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D27_AS1" memberEnd="D27_P1 D27_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P1" type="D27_A1" association="D27_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P2" type="D27_U1" association="D27_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D27_AS2" memberEnd="D27_P3 D27_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P3" type="D27_A1" association="D27_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P4" type="D27_U2" association="D27_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D27_AS3" memberEnd="D27_P5 D27_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P5" type="D27_A1" association="D27_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P6" type="D27_U3" association="D27_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D27_AS4" memberEnd="D27_P7 D27_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P7" type="D27_A2" association="D27_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P8" type="D27_U3" association="D27_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D27_AS5" memberEnd="D27_P9 D27_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P9" type="D27_A2" association="D27_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P10" type="D27_U4" association="D27_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D27_AS6" memberEnd="D27_P11 D27_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P11" type="D27_A3" association="D27_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P12" type="D27_U5" association="D27_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D27_AS7" memberEnd="D27_P13 D27_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P13" type="D27_A4" association="D27_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P14" type="D27_U1" association="D27_AS7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D27_AS8" memberEnd="D27_P15 D27_P16">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P15" type="D27_A4" association="D27_AS8" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P16" type="D27_U2" association="D27_AS8" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D27_AS9" memberEnd="D27_P17 D27_P18">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P17" type="D27_A4" association="D27_AS9" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P18" type="D27_U6" association="D27_AS9" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D27_AS10" memberEnd="D27_P19 D27_P20">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P19" type="D27_A5" association="D27_AS10" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D27_P20" type="D27_U6" association="D27_AS10" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="D27_DP1" name="&lt;&lt;Exclude&gt;&gt;" client="D27_U6" supplier="D27_U5" />
+  <ownedComment xmi:type="uml:Comment" xmi:id="D27_N1">
+    <body>UML class diagrams Read more about structuring UML class diagrams here. And for additional help, watch this tutorial about basic UML class diagrams.</body>
+  </ownedComment>
+</uml:Model>

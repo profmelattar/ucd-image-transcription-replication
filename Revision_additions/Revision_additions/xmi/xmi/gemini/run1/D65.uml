@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D65" name="D65">
+  <packagedElement xmi:type="uml:Component" xmi:id="D65_S1" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D65_A1" name="STANDARD USER" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D65_A2" name="GUEST USER" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D65_U1" name="GOOGLE SEARCH" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D65_U2" name="IMAGES" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D65_U3" name="MAPS" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D65_U4" name="GOOGLE DRIVE">
+    <include xmi:type="uml:Include" xmi:id="D65_I1" addition="D65_U7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D65_U5" name="GMAIL">
+    <include xmi:type="uml:Include" xmi:id="D65_I2" addition="D65_U7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D65_U6" name="PLAY STORE">
+    <include xmi:type="uml:Include" xmi:id="D65_I3" addition="D65_U7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D65_U7" name="SIGN IN" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D65_AS1" memberEnd="D65_P1 D65_P2" navigableOwnedEnd="D65_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P1" type="D65_A1" association="D65_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P2" type="D65_U1" association="D65_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D65_AS2" memberEnd="D65_P3 D65_P4" navigableOwnedEnd="D65_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P3" type="D65_A1" association="D65_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P4" type="D65_U2" association="D65_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D65_AS3" memberEnd="D65_P5 D65_P6" navigableOwnedEnd="D65_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P5" type="D65_A1" association="D65_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P6" type="D65_U3" association="D65_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D65_AS4" memberEnd="D65_P7 D65_P8" navigableOwnedEnd="D65_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P7" type="D65_A1" association="D65_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P8" type="D65_U4" association="D65_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D65_AS5" memberEnd="D65_P9 D65_P10" navigableOwnedEnd="D65_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P9" type="D65_A1" association="D65_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P10" type="D65_U5" association="D65_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D65_AS6" memberEnd="D65_P11 D65_P12" navigableOwnedEnd="D65_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P11" type="D65_A1" association="D65_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P12" type="D65_U6" association="D65_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D65_AS7" memberEnd="D65_P13 D65_P14" navigableOwnedEnd="D65_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P13" type="D65_A2" association="D65_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P14" type="D65_U1" association="D65_AS7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D65_AS8" memberEnd="D65_P15 D65_P16" navigableOwnedEnd="D65_P16">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P15" type="D65_A2" association="D65_AS8" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P16" type="D65_U2" association="D65_AS8" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D65_AS9" memberEnd="D65_P17 D65_P18" navigableOwnedEnd="D65_P18">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P17" type="D65_A2" association="D65_AS9" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D65_P18" type="D65_U3" association="D65_AS9" />
+  </packagedElement>
+</uml:Model>

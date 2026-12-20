@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D40" name="D40">
+  <packagedElement xmi:type="uml:Component" xmi:id="D40_S1" name="System Boundary" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D40_A1" name="Customer" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D40_U1" name="Login">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D40_EP1" name="Extension by Register with Book Shop">
+      <eAnnotations xmi:id="D40_ann1" source="ucd-transcription">
+        <details xmi:id="D40_det1" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D40_U2" name="Register with Book Shop">
+    <extend xmi:type="uml:Extend" xmi:id="D40_X1" extendedCase="D40_U1" extensionLocation="D40_EP1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D40_AS1" memberEnd="D40_P1 D40_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D40_P1" type="D40_A1" association="D40_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D40_P2" type="D40_U1" association="D40_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D40_AS2" memberEnd="D40_P3 D40_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D40_P3" type="D40_A1" association="D40_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D40_P4" type="D40_U2" association="D40_AS2" />
+  </packagedElement>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D40_N1" annotatedElement="D40_A1">
+    <body>Actors are users of the services provided by Use Cases</body>
+  </ownedComment>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D40_N2" annotatedElement="D40_U2">
+    <body>One use case can extend the functionality of another.</body>
+  </ownedComment>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D40_N3" annotatedElement="D40_U2">
+    <body>A Use Case is a discrete interaction between a user and the system.</body>
+  </ownedComment>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D40_N4">
+    <body>Sequence Diagrams : Sequence Diagram for Login</body>
+    <eAnnotations xmi:id="D40_ann2" source="ucd-transcription">
+      <details xmi:id="D40_det2" key="kind" value="other" />
+    </eAnnotations>
+  </ownedComment>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D40_N5">
+    <body>Communication Diagrams : Communication Diagram for Login</body>
+    <eAnnotations xmi:id="D40_ann3" source="ucd-transcription">
+      <details xmi:id="D40_det3" key="kind" value="other" />
+    </eAnnotations>
+  </ownedComment>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D40_N6">
+    <body>UML 2.0 Tutorial Page - Use Cases</body>
+    <eAnnotations xmi:id="D40_ann4" source="ucd-transcription">
+      <details xmi:id="D40_det4" key="kind" value="other" />
+    </eAnnotations>
+  </ownedComment>
+</uml:Model>

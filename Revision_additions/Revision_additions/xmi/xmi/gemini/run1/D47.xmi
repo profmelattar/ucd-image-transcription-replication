@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D47" name="D47">
+    <packagedElement xmi:type="uml:Actor" xmi:id="D47_A1" name="Site user" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D47_A2" name="Webmaster" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D47_U1" name="Search docs - full text">
+      <include xmi:type="uml:Include" xmi:id="D47_I1" addition="D47_U2" />
+      <include xmi:type="uml:Include" xmi:id="D47_I2" addition="D47_U4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D47_U2" name="Download docs" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D47_U3" name="Browse docs">
+      <include xmi:type="uml:Include" xmi:id="D47_I3" addition="D47_U4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D47_U4" name="Preview doc" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D47_U5" name="View events" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D47_U6" name="Log in" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D47_U7" name="Upload docs">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D47_EP1" name="Extension by Manage folders">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D47_U8" name="Manage folders">
+      <extend xmi:type="uml:Extend" xmi:id="D47_X1" extendedCase="D47_U7" extensionLocation="D47_EP1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D47_U9" name="Post new event to homepage" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D47_U10" name="Add user">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D47_EP2" name="Extension by Add company">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D47_U11" name="Add company">
+      <extend xmi:type="uml:Extend" xmi:id="D47_X2" extendedCase="D47_U10" extensionLocation="D47_EP2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D47_AS1" memberEnd="D47_P1 D47_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P1" type="D47_A1" association="D47_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P2" type="D47_U1" association="D47_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D47_AS2" memberEnd="D47_P3 D47_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P3" type="D47_A1" association="D47_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P4" type="D47_U3" association="D47_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D47_AS3" memberEnd="D47_P5 D47_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P5" type="D47_A1" association="D47_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P6" type="D47_U5" association="D47_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D47_AS4" memberEnd="D47_P7 D47_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P7" type="D47_A1" association="D47_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P8" type="D47_U6" association="D47_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D47_AS5" memberEnd="D47_P9 D47_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P9" type="D47_A1" association="D47_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P10" type="D47_U7" association="D47_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D47_AS6" memberEnd="D47_P11 D47_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P11" type="D47_A2" association="D47_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P12" type="D47_U7" association="D47_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D47_AS7" memberEnd="D47_P13 D47_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P13" type="D47_A2" association="D47_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P14" type="D47_U9" association="D47_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D47_AS8" memberEnd="D47_P15 D47_P16">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P15" type="D47_A2" association="D47_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D47_P16" type="D47_U10" association="D47_AS8" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

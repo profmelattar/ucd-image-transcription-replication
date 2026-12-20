@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D36" name="D36">
+  <packagedElement xmi:type="uml:Component" xmi:id="D36_S1" name="Certification system" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D36_A1" name="Student referee" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D36_A2" name="Referee applicant" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D36_A3" name="Instructor" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D36_A4" name="Program administrator" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D36_A5" name="Referee examiner" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D36_U1" name="Take referee course" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D36_U2" name="Apply for referee certification" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D36_U3" name="Take certification test" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D36_AS1" memberEnd="D36_P1 D36_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P1" type="D36_A1" association="D36_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P2" type="D36_U1" association="D36_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D36_AS2" memberEnd="D36_P3 D36_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P3" type="D36_A2" association="D36_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P4" type="D36_U2" association="D36_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D36_AS3" memberEnd="D36_P5 D36_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P5" type="D36_A2" association="D36_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P6" type="D36_U3" association="D36_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D36_AS4" memberEnd="D36_P7 D36_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P7" type="D36_A3" association="D36_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P8" type="D36_U1" association="D36_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D36_AS5" memberEnd="D36_P9 D36_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P9" type="D36_A3" association="D36_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P10" type="D36_U3" association="D36_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D36_AS6" memberEnd="D36_P11 D36_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P11" type="D36_A4" association="D36_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P12" type="D36_U1" association="D36_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D36_AS7" memberEnd="D36_P13 D36_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P13" type="D36_A4" association="D36_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P14" type="D36_U2" association="D36_AS7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D36_AS8" memberEnd="D36_P15 D36_P16">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P15" type="D36_A4" association="D36_AS8" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P16" type="D36_U3" association="D36_AS8" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D36_AS9" memberEnd="D36_P17 D36_P18">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P17" type="D36_A5" association="D36_AS9" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D36_P18" type="D36_U3" association="D36_AS9" />
+  </packagedElement>
+</uml:Model>

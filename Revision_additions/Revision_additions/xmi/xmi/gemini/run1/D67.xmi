@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D67" name="D67">
+    <packagedElement xmi:type="uml:Component" xmi:id="D67_S1" name="Credit Card Validation System" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D67_A1" name="Customer" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D67_A2" name="Individual customer">
+      <generalization xmi:type="uml:Generalization" xmi:id="D67_G1" general="D67_A1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="D67_A3" name="Corporate customer">
+      <generalization xmi:type="uml:Generalization" xmi:id="D67_G2" general="D67_A1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="D67_A4" name="Retail institution" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D67_A5" name="Sponsoring financial institution" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D67_U1" name="Perform card transaction" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D67_U2" name="Process customer bill" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D67_U3" name="Reconcile transactions" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D67_U4" name="Manage customer account" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D67_AS1" memberEnd="D67_P1 D67_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D67_P1" type="D67_A1" association="D67_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D67_P2" type="D67_U1" association="D67_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D67_AS2" memberEnd="D67_P3 D67_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D67_P3" type="D67_A1" association="D67_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D67_P4" type="D67_U2" association="D67_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D67_AS3" memberEnd="D67_P5 D67_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D67_P5" type="D67_A1" association="D67_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D67_P6" type="D67_U4" association="D67_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D67_AS4" memberEnd="D67_P7 D67_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D67_P7" type="D67_A4" association="D67_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D67_P8" type="D67_U1" association="D67_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D67_AS5" memberEnd="D67_P9 D67_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D67_P9" type="D67_A4" association="D67_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D67_P10" type="D67_U2" association="D67_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D67_AS6" memberEnd="D67_P11 D67_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D67_P11" type="D67_A5" association="D67_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D67_P12" type="D67_U3" association="D67_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D67_AS7" memberEnd="D67_P13 D67_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D67_P13" type="D67_A5" association="D67_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D67_P14" type="D67_U4" association="D67_AS7" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

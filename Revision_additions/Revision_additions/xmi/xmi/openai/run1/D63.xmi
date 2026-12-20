@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D63" name="D63">
+    <packagedElement xmi:type="uml:Component" xmi:id="D63_S1" name="E-Commerce Platform" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D63_A1" name="Customer" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D63_U1" name="Process Order">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D63_EP1" name="Extension by Apply Promotional Code">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D63_EP2" name="Extension by Process Gift Card">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D63_U2" name="Apply Promotional Code">
+      <extend xmi:type="uml:Extend" xmi:id="D63_X1" extendedCase="D63_U1" extensionLocation="D63_EP1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D63_U3" name="Process Gift Card">
+      <extend xmi:type="uml:Extend" xmi:id="D63_X2" extendedCase="D63_U1" extensionLocation="D63_EP2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D63_AS1" memberEnd="D63_P1 D63_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D63_P1" type="D63_A1" association="D63_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D63_P2" type="D63_U1" association="D63_AS1" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

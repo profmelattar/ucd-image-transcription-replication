@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D04" name="D04">
+  <packagedElement xmi:type="uml:Component" xmi:id="D04_S1" name="Online Shopping System" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D04_A1" name="Customer" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D04_A2" name="Authentication" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D04_A3" name="Identity Provider" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D04_A4" name="Credit Payment Service" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D04_A5" name="PayPal" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D04_U1" name="View items" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D04_U2" name="Make purchase">
+    <include xmi:type="uml:Include" xmi:id="D04_I1" addition="D04_U1" />
+    <include xmi:type="uml:Include" xmi:id="D04_I2" addition="D04_U3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D04_U3" name="Complete checkout" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D04_U4" name="Log in" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D04_AS1" memberEnd="D04_P1 D04_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P1" type="D04_A1" association="D04_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P2" type="D04_U1" association="D04_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D04_AS2" memberEnd="D04_P3 D04_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P3" type="D04_A1" association="D04_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P4" type="D04_U2" association="D04_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D04_AS3" memberEnd="D04_P5 D04_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P5" type="D04_A1" association="D04_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P6" type="D04_U4" association="D04_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D04_AS4" memberEnd="D04_P7 D04_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P7" type="D04_A2" association="D04_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P8" type="D04_U1" association="D04_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D04_AS5" memberEnd="D04_P9 D04_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P9" type="D04_A2" association="D04_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P10" type="D04_U3" association="D04_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D04_AS6" memberEnd="D04_P11 D04_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P11" type="D04_A2" association="D04_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P12" type="D04_U4" association="D04_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D04_AS7" memberEnd="D04_P13 D04_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P13" type="D04_A3" association="D04_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P14" type="D04_U1" association="D04_AS7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D04_AS8" memberEnd="D04_P15 D04_P16">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P15" type="D04_A3" association="D04_AS8" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P16" type="D04_U3" association="D04_AS8" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D04_AS9" memberEnd="D04_P17 D04_P18">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P17" type="D04_A4" association="D04_AS9" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P18" type="D04_U3" association="D04_AS9" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D04_AS10" memberEnd="D04_P19 D04_P20">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P19" type="D04_A5" association="D04_AS10" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D04_P20" type="D04_U3" association="D04_AS10" />
+  </packagedElement>
+</uml:Model>

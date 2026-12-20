@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D77" name="D77">
+  <packagedElement xmi:type="uml:Component" xmi:id="D77_S1" name="ATM SYSTEM" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D77_A1" name="Customer" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D77_A2" name="Technician" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D77_A3" name="Bank" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D77_U1" name="Check Balance" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D77_U2" name="Withdraw" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D77_U3" name="Make Deposit">
+    <include xmi:type="uml:Include" xmi:id="D77_I1" addition="D77_U4" />
+    <include xmi:type="uml:Include" xmi:id="D77_I2" addition="D77_U5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D77_U4" name="Cash Deposit" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D77_U5" name="Check Deposit" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D77_U6" name="Restock cash envelope and reciept paper" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D77_U7" name="Collect cash &amp; cheque" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D77_AS1" memberEnd="D77_P1 D77_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P1" type="D77_A1" association="D77_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P2" type="D77_U1" association="D77_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D77_AS2" memberEnd="D77_P3 D77_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P3" type="D77_A1" association="D77_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P4" type="D77_U2" association="D77_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D77_AS3" memberEnd="D77_P5 D77_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P5" type="D77_A1" association="D77_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P6" type="D77_U3" association="D77_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D77_AS4" memberEnd="D77_P7 D77_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P7" type="D77_A2" association="D77_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P8" type="D77_U6" association="D77_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D77_AS5" memberEnd="D77_P9 D77_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P9" type="D77_A2" association="D77_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P10" type="D77_U7" association="D77_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D77_AS6" memberEnd="D77_P11 D77_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P11" type="D77_A3" association="D77_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P12" type="D77_U1" association="D77_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D77_AS7" memberEnd="D77_P13 D77_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P13" type="D77_A3" association="D77_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P14" type="D77_U4" association="D77_AS7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D77_AS8" memberEnd="D77_P15 D77_P16">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P15" type="D77_A3" association="D77_AS8" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P16" type="D77_U5" association="D77_AS8" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D77_AS9" memberEnd="D77_P17 D77_P18">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P17" type="D77_A3" association="D77_AS9" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D77_P18" type="D77_U7" association="D77_AS9" />
+  </packagedElement>
+</uml:Model>

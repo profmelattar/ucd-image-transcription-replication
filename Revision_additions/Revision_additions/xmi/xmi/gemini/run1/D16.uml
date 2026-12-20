@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D16" name="D16">
+  <packagedElement xmi:type="uml:Component" xmi:id="D16_S1" name="Library Management System" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D16_A1" name="Librarian" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D16_A2" name="Borrower" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D16_U1" name="Log in">
+    <include xmi:type="uml:Include" xmi:id="D16_I1" addition="D16_U4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D16_U2" name="Return Book" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D16_U3" name="Borrow Book" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D16_U4" name="Manage Books">
+    <include xmi:type="uml:Include" xmi:id="D16_I2" addition="D16_U5" />
+    <include xmi:type="uml:Include" xmi:id="D16_I3" addition="D16_U6" />
+    <include xmi:type="uml:Include" xmi:id="D16_I4" addition="D16_U7" />
+    <include xmi:type="uml:Include" xmi:id="D16_I5" addition="D16_U8" />
+    <include xmi:type="uml:Include" xmi:id="D16_I6" addition="D16_U9" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D16_U5" name="Add Book" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D16_U6" name="Update Book" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D16_U7" name="Remove Books" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D16_U8" name="Search Books" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D16_U9" name="View Book Details" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D16_AS1" memberEnd="D16_P1 D16_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D16_P1" type="D16_A1" association="D16_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D16_P2" type="D16_U1" association="D16_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D16_AS2" memberEnd="D16_P3 D16_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D16_P3" type="D16_A2" association="D16_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D16_P4" type="D16_U1" association="D16_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D16_AS3" memberEnd="D16_P5 D16_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D16_P5" type="D16_A2" association="D16_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D16_P6" type="D16_U2" association="D16_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D16_AS4" memberEnd="D16_P7 D16_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D16_P7" type="D16_A2" association="D16_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D16_P8" type="D16_U3" association="D16_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D16_AS5" memberEnd="D16_P9 D16_P10" navigableOwnedEnd="D16_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D16_P9" type="D16_A2" association="D16_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D16_P10" type="D16_U8" association="D16_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D16_AS6" memberEnd="D16_P11 D16_P12" navigableOwnedEnd="D16_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D16_P11" type="D16_A2" association="D16_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D16_P12" type="D16_U9" association="D16_AS6" />
+  </packagedElement>
+</uml:Model>

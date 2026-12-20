@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D31" name="D31">
+  <packagedElement xmi:type="uml:Component" xmi:id="D31_S1" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D31_A1" name="user" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D31_A2" name="admin">
+    <generalization xmi:type="uml:Generalization" xmi:id="D31_G1" general="D31_A1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="D31_A3" name="pizza hut" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D31_U1" name="select registeration option" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D31_U2" name="enter name, age, email and number of customer" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D31_U3" name="create customer with login name and password" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D31_U4" name="email customer about account registration" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D31_U5" name="user registration notification" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D31_AS1" memberEnd="D31_P1 D31_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D31_P1" type="D31_A2" association="D31_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D31_P2" type="D31_U1" association="D31_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D31_AS2" memberEnd="D31_P3 D31_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D31_P3" type="D31_A2" association="D31_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D31_P4" type="D31_U2" association="D31_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D31_AS3" memberEnd="D31_P5 D31_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D31_P5" type="D31_A2" association="D31_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D31_P6" type="D31_U5" association="D31_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D31_AS4" memberEnd="D31_P7 D31_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D31_P7" type="D31_A3" association="D31_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D31_P8" type="D31_U2" association="D31_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D31_AS5" memberEnd="D31_P9 D31_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D31_P9" type="D31_A3" association="D31_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D31_P10" type="D31_U3" association="D31_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D31_AS6" memberEnd="D31_P11 D31_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D31_P11" type="D31_A3" association="D31_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D31_P12" type="D31_U4" association="D31_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D31_AS7" memberEnd="D31_P13 D31_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D31_P13" type="D31_A3" association="D31_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D31_P14" type="D31_U5" association="D31_AS7" />
+  </packagedElement>
+</uml:Model>

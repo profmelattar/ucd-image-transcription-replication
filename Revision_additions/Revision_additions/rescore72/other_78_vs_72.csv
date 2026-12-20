@@ -1,0 +1,28 @@
+model,measure,78,72
+Claude,errors (strict),372,372
+Claude,errors (lenient),113,113
+Claude,diagrams_with_errors,10,10
+Claude,error_free,68,62
+Claude,top5_share,0.814,0.814
+Claude,spearman_rho,0.066,0.09
+Claude,spearman_p,0.572,0.453
+Claude,fleiss_kappa,0.671,0.671
+Claude,fleiss_unanimous_share,0.986,0.985
+ChatGPT,errors (strict),411,411
+ChatGPT,errors (lenient),172,172
+ChatGPT,diagrams_with_errors,14,14
+ChatGPT,error_free,64,58
+ChatGPT,top5_share,0.733,0.733
+ChatGPT,spearman_rho,0.037,0.066
+ChatGPT,spearman_p,0.757,0.59
+ChatGPT,fleiss_kappa,0.71,0.709
+ChatGPT,fleiss_unanimous_share,0.986,0.984
+Gemini,errors (strict),472,448
+Gemini,errors (lenient),246,222
+Gemini,diagrams_with_errors,28,23
+Gemini,error_free,50,49
+Gemini,top5_share,0.561,0.622
+Gemini,spearman_rho,0.4,0.392
+Gemini,spearman_p,0.001,0.001
+Gemini,fleiss_kappa,0.54,0.562
+Gemini,fleiss_unanimous_share,0.944,0.947

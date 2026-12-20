@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D51" name="D51">
+  <packagedElement xmi:type="uml:Actor" xmi:id="D51_A1" name="Project Manager" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D51_A2" name="Sales Person" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D51_A3" name="Administrative Assistant" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D51_A4" name="Buyer" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D51_A5" name="Seller" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D51_A6" name="Google Wave" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D51_A7" name="Sales Force" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D51_A8" name="OpenProj" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D51_U1" name="Manages Clients" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D51_U2" name="Manages Project">
+    <include xmi:type="uml:Include" xmi:id="D51_I1" addition="D51_U4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D51_U3" name="Generates Project Schedule" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D51_U4" name="Logs Activity" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D51_U5" name="Manages Team" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D51_U6" name="Markets Property">
+    <include xmi:type="uml:Include" xmi:id="D51_I2" addition="D51_U7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D51_U7" name="Reports Status" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D51_U8" name="Shows Properties">
+    <include xmi:type="uml:Include" xmi:id="D51_I3" addition="D51_U7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D51_U9" name="Manage Administrative Tasks">
+    <include xmi:type="uml:Include" xmi:id="D51_I4" addition="D51_U7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D51_U10" name="Query Status" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D51_AS1" memberEnd="D51_P1 D51_P2" navigableOwnedEnd="D51_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P1" type="D51_A1" association="D51_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P2" type="D51_U1" association="D51_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D51_AS2" memberEnd="D51_P3 D51_P4" navigableOwnedEnd="D51_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P3" type="D51_A1" association="D51_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P4" type="D51_U2" association="D51_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D51_AS3" memberEnd="D51_P5 D51_P6" navigableOwnedEnd="D51_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P5" type="D51_A1" association="D51_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P6" type="D51_U3" association="D51_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D51_AS4" memberEnd="D51_P7 D51_P8" navigableOwnedEnd="D51_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P7" type="D51_A1" association="D51_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P8" type="D51_U5" association="D51_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D51_AS5" memberEnd="D51_P9 D51_P10" navigableOwnedEnd="D51_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P9" type="D51_A2" association="D51_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P10" type="D51_U6" association="D51_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D51_AS6" memberEnd="D51_P11 D51_P12" navigableOwnedEnd="D51_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P11" type="D51_A2" association="D51_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P12" type="D51_U8" association="D51_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D51_AS7" memberEnd="D51_P13 D51_P14" navigableOwnedEnd="D51_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P13" type="D51_A3" association="D51_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P14" type="D51_U9" association="D51_AS7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D51_AS8" memberEnd="D51_P15 D51_P16" navigableOwnedEnd="D51_P16">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P15" type="D51_A4" association="D51_AS8" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P16" type="D51_U10" association="D51_AS8" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D51_AS9" memberEnd="D51_P17 D51_P18" navigableOwnedEnd="D51_P18">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P17" type="D51_A5" association="D51_AS9" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P18" type="D51_U10" association="D51_AS9" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D51_AS10" memberEnd="D51_P19 D51_P20" navigableOwnedEnd="D51_P19">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P19" type="D51_A7" association="D51_AS10" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P20" type="D51_U1" association="D51_AS10" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D51_AS11" memberEnd="D51_P21 D51_P22" navigableOwnedEnd="D51_P21">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P21" type="D51_A6" association="D51_AS11" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P22" type="D51_U7" association="D51_AS11" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D51_AS12" memberEnd="D51_P23 D51_P24" navigableOwnedEnd="D51_P24">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P23" type="D51_A6" association="D51_AS12" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P24" type="D51_U10" association="D51_AS12" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D51_AS13" memberEnd="D51_P25 D51_P26" navigableOwnedEnd="D51_P25">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P25" type="D51_A8" association="D51_AS13" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P26" type="D51_U4" association="D51_AS13" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D51_AS14" memberEnd="D51_P27 D51_P28" navigableOwnedEnd="D51_P28">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P27" type="D51_A8" association="D51_AS14" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D51_P28" type="D51_U3" association="D51_AS14" />
+  </packagedElement>
+</uml:Model>

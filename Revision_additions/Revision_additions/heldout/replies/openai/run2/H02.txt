@@ -1,0 +1,232 @@
+{
+  "system_boundaries": [
+    {"label": null, "details": null},
+    {"label": "Food Production System", "details": null}
+  ],
+  "actors": [
+    {"name": "Grain Transportation", "details": null},
+    {"name": "Grain Vendor", "details": null},
+    {"name": "Farmer", "details": null},
+    {"name": "Shipping/Receiving Department", "details": null},
+    {"name": "Production Engineering/ Quality Assurance", "details": null},
+    {"name": "Plant Floor", "details": null},
+    {"name": "Production Management", "details": null},
+    {"name": "Resource Management", "details": null}
+  ],
+  "use_cases": [
+    {"name": "Receive grain shipment", "abstract": false, "extension_points": [], "details": null},
+    {"name": "unload grain at plant", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Transfer test results to QA", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Tag shipment with test results", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Assign lot # for this shipment", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Perform detailed grain analysis", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Compare detailed results to basic results", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Load grain", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Schedule grain shipment to plant", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Ship grain to plant", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Verify quality of grain", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Compare detailed results to standard", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Plan adjustments to production process", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Use shipped lot in production", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Use adjusted process parameters", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Test quality of final product", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Perform basic grain analysis", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Prepare Grain for shipment", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Plan production", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Make product", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Forecast Grain Needs", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Reschedule production for product", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Replan production", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Acquire replacement grain for out of spec lot", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Acquire grain for resale", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Declare Future Grain Shipment Intent", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Request grain shipment", "abstract": false, "extension_points": [], "details": null}
+  ],
+  "includes": [
+    {"base": "Receive grain shipment", "included": "unload grain at plant", "details": null},
+    {"base": "Receive grain shipment", "included": "Transfer test results to QA", "details": null},
+    {"base": "Ship grain to plant", "included": "Tag shipment with test results", "details": null},
+    {"base": "Ship grain to plant", "included": "Assign lot # for this shipment", "details": null},
+    {"base": "Ship grain to plant", "included": "Load grain", "details": null},
+    {"base": "Ship grain to plant", "included": "Schedule grain shipment to plant", "details": null},
+    {"base": "Verify quality of grain", "included": "Perform detailed grain analysis", "details": null},
+    {"base": "Verify quality of grain", "included": "Compare detailed results to basic results", "details": null},
+    {"base": "Verify quality of grain", "included": "Compare detailed results to standard", "details": null},
+    {"base": "Prepare Grain for shipment", "included": "Perform basic grain analysis", "details": null},
+    {"base": "Plan production", "included": "Plan adjustments to production process", "details": null},
+    {"base": "Plan production", "included": "Forecast Grain Needs", "details": null},
+    {"base": "Make product", "included": "Use shipped lot in production", "details": null},
+    {"base": "Make product", "included": "Use adjusted process parameters", "details": null},
+    {"base": "Make product", "included": "Test quality of final product", "details": null},
+    {"base": "Replan production", "included": "Reschedule production for product", "details": null},
+    {"base": "Replan production", "included": "Acquire replacement grain for out of spec lot", "details": null},
+    {"base": "Request grain shipment", "included": "Declare Future Grain Shipment Intent", "details": null}
+  ],
+  "extends": [
+    {
+      "extending": "Plan production",
+      "base": "Replan production",
+      "extension_points": [],
+      "condition": "If grain is out of spec",
+      "details": null
+    }
+  ],
+  "use_case_generalizations": [],
+  "actor_generalizations": [],
+  "associations": [
+    {
+      "actor": "Grain Transportation",
+      "use_case": "Receive grain shipment",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Grain Transportation",
+      "use_case": "Ship grain to plant",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Shipping/Receiving Department",
+      "use_case": "Receive grain shipment",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Grain Vendor",
+      "use_case": "Ship grain to plant",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Grain Vendor",
+      "use_case": "Prepare Grain for shipment",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Grain Vendor",
+      "use_case": "Acquire grain for resale",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Grain Vendor",
+      "use_case": "Request grain shipment",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Farmer",
+      "use_case": "Acquire grain for resale",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Production Engineering/ Quality Assurance",
+      "use_case": "Transfer test results to QA",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Production Engineering/ Quality Assurance",
+      "use_case": "Verify quality of grain",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Production Engineering/ Quality Assurance",
+      "use_case": "Plan adjustments to production process",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Production Engineering/ Quality Assurance",
+      "use_case": "Test quality of final product",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Plant Floor",
+      "use_case": "Make product",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Production Management",
+      "use_case": "Make product",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Production Management",
+      "use_case": "Plan production",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Resource Management",
+      "use_case": "Forecast Grain Needs",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Resource Management",
+      "use_case": "Acquire replacement grain for out of spec lot",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Resource Management",
+      "use_case": "Request grain shipment",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    }
+  ],
+  "notes": [
+    {
+      "text": "If grain is out of spec",
+      "attached_to": "«extend» from Plan production to Replan production",
+      "details": null
+    }
+  ],
+  "other_relationships": [],
+  "other_dependencies": [],
+  "other": []
+}

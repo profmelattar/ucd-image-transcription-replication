@@ -1,0 +1,70 @@
+block,mode,item,value
+permutation,strict,Claude vs ChatGPT micro_diff,0.0136
+permutation,strict,Claude vs ChatGPT p_micro,0.3812
+permutation,strict,Claude vs ChatGPT p_micro_holm,0.7623
+permutation,strict,Claude vs ChatGPT macro_diff,0.0167
+permutation,strict,Claude vs ChatGPT p_macro,0.3199
+permutation,strict,Claude vs ChatGPT p_macro_holm,0.6397
+permutation,strict,Claude vs Gemini micro_diff,0.0359
+permutation,strict,Claude vs Gemini p_micro,0.0315
+permutation,strict,Claude vs Gemini p_micro_holm,0.0945
+permutation,strict,Claude vs Gemini macro_diff,0.0377
+permutation,strict,Claude vs Gemini p_macro,0.0315
+permutation,strict,Claude vs Gemini p_macro_holm,0.0945
+permutation,strict,ChatGPT vs Gemini micro_diff,0.0223
+permutation,strict,ChatGPT vs Gemini p_micro,0.6030
+permutation,strict,ChatGPT vs Gemini p_micro_holm,0.7623
+permutation,strict,ChatGPT vs Gemini macro_diff,0.0211
+permutation,strict,ChatGPT vs Gemini p_macro,0.4655
+permutation,strict,ChatGPT vs Gemini p_macro_holm,0.6397
+permutation,lenient,Claude vs ChatGPT micro_diff,0.0062
+permutation,lenient,Claude vs ChatGPT p_micro,0.5022
+permutation,lenient,Claude vs ChatGPT p_micro_holm,0.8797
+permutation,lenient,Claude vs ChatGPT macro_diff,0.0114
+permutation,lenient,Claude vs ChatGPT p_macro,0.5022
+permutation,lenient,Claude vs ChatGPT p_macro_holm,0.7467
+permutation,lenient,Claude vs Gemini micro_diff,0.0296
+permutation,lenient,Claude vs Gemini p_micro,0.0631
+permutation,lenient,Claude vs Gemini p_micro_holm,0.1893
+permutation,lenient,Claude vs Gemini macro_diff,0.0338
+permutation,lenient,Claude vs Gemini p_macro,0.0631
+permutation,lenient,Claude vs Gemini p_macro_holm,0.1893
+permutation,lenient,ChatGPT vs Gemini micro_diff,0.0234
+permutation,lenient,ChatGPT vs Gemini p_micro,0.4399
+permutation,lenient,ChatGPT vs Gemini p_micro_holm,0.8797
+permutation,lenient,ChatGPT vs Gemini macro_diff,0.0223
+permutation,lenient,ChatGPT vs Gemini p_macro,0.3734
+permutation,lenient,ChatGPT vs Gemini p_macro_holm,0.7467
+concentration (lenient),,Claude total_errors,23
+concentration (lenient),,Claude diagrams_with_errors,4
+concentration (lenient),,Claude error_free,11
+concentration (lenient),,Claude top5_share,1.000
+concentration (lenient),,Claude top10_share,1.000
+concentration (lenient),,Claude top10,"['H15', 'H06', 'H02', 'H09', 'H14', 'H13', 'H12', 'H11', 'H10', 'H08']"
+run-to-run Fleiss,lenient,Claude kappa,0.776
+run-to-run Fleiss,lenient,Claude unanimous_share,0.995
+run-to-run Fleiss,lenient,Claude items,434
+run-to-run,lenient,Claude GT elements found in all 3 runs,425/428 = 0.993
+spearman size vs errors,lenient,Claude,"rho 0.533, p 0.041"
+concentration (lenient),,ChatGPT total_errors,39
+concentration (lenient),,ChatGPT diagrams_with_errors,5
+concentration (lenient),,ChatGPT error_free,10
+concentration (lenient),,ChatGPT top5_share,1.000
+concentration (lenient),,ChatGPT top10_share,1.000
+concentration (lenient),,ChatGPT top10,"['H15', 'H12', 'H08', 'H06', 'H02', 'H14', 'H13', 'H11', 'H10', 'H09']"
+run-to-run Fleiss,lenient,ChatGPT kappa,0.613
+run-to-run Fleiss,lenient,ChatGPT unanimous_share,0.982
+run-to-run Fleiss,lenient,ChatGPT items,438
+run-to-run,lenient,ChatGPT GT elements found in all 3 runs,422/428 = 0.986
+spearman size vs errors,lenient,ChatGPT,"rho 0.298, p 0.276"
+concentration (lenient),,Gemini total_errors,99
+concentration (lenient),,Gemini diagrams_with_errors,6
+concentration (lenient),,Gemini error_free,9
+concentration (lenient),,Gemini top5_share,0.980
+concentration (lenient),,Gemini top10_share,1.000
+concentration (lenient),,Gemini top10,"['H02', 'H15', 'H09', 'H12', 'H06', 'H08', 'H14', 'H13', 'H11', 'H10']"
+run-to-run Fleiss,lenient,Gemini kappa,0.517
+run-to-run Fleiss,lenient,Gemini unanimous_share,0.910
+run-to-run Fleiss,lenient,Gemini items,458
+run-to-run,lenient,Gemini GT elements found in all 3 runs,402/428 = 0.939
+spearman size vs errors,lenient,Gemini,"rho 0.609, p 0.018"

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D72" name="D72">
+  <packagedElement xmi:type="uml:Component" xmi:id="D72_S1" name="Use Case Diagram for Online Gaming Platform" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D72_A1" name="Player" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D72_A2" name="Game Developer" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D72_A3" name="Admin" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D72_A4" name="Payment System" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D72_U1" name="Register" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D72_U2" name="Login/Logout" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D72_U3" name="Update Profile" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D72_U4" name="Join Game" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D72_U5" name="Play Game" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D72_U6" name="Submit Game" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D72_U7" name="Approve/Reject Games" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D72_U8" name="Monitor Game Activities" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D72_U9" name="Manage Users" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D72_U10" name="Process Payments" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D72_U11" name="Handle Refunds" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D72_AS1" memberEnd="D72_P1 D72_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P1" type="D72_A1" association="D72_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P2" type="D72_U1" association="D72_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D72_AS2" memberEnd="D72_P3 D72_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P3" type="D72_A1" association="D72_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P4" type="D72_U2" association="D72_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D72_AS3" memberEnd="D72_P5 D72_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P5" type="D72_A1" association="D72_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P6" type="D72_U3" association="D72_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D72_AS4" memberEnd="D72_P7 D72_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P7" type="D72_A1" association="D72_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P8" type="D72_U4" association="D72_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D72_AS5" memberEnd="D72_P9 D72_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P9" type="D72_A1" association="D72_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P10" type="D72_U5" association="D72_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D72_AS6" memberEnd="D72_P11 D72_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P11" type="D72_A2" association="D72_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P12" type="D72_U6" association="D72_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D72_AS7" memberEnd="D72_P13 D72_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P13" type="D72_A3" association="D72_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P14" type="D72_U7" association="D72_AS7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D72_AS8" memberEnd="D72_P15 D72_P16">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P15" type="D72_A3" association="D72_AS8" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P16" type="D72_U8" association="D72_AS8" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D72_AS9" memberEnd="D72_P17 D72_P18">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P17" type="D72_A3" association="D72_AS9" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P18" type="D72_U9" association="D72_AS9" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D72_AS10" memberEnd="D72_P19 D72_P20">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P19" type="D72_A4" association="D72_AS10" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P20" type="D72_U10" association="D72_AS10" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D72_AS11" memberEnd="D72_P21 D72_P22">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P21" type="D72_A4" association="D72_AS11" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D72_P22" type="D72_U11" association="D72_AS11" />
+  </packagedElement>
+</uml:Model>

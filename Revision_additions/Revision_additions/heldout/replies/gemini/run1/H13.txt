@@ -1,0 +1,145 @@
+{
+  "system_boundaries": [
+    {
+      "label": null,
+      "details": null
+    }
+  ],
+  "actors": [
+    {
+      "name": "User",
+      "details": null
+    },
+    {
+      "name": "Administrator",
+      "details": null
+    },
+    {
+      "name": "Teacher",
+      "details": null
+    }
+  ],
+  "use_cases": [
+    {
+      "name": "Sign in",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "Keep User",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "Keep Acess Level",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "Select Case Study",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "Manage Case Study",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "Manage Images",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    }
+  ],
+  "includes": [],
+  "extends": [],
+  "use_case_generalizations": [],
+  "actor_generalizations": [
+    {
+      "child": "Teacher",
+      "parent": "User",
+      "details": null
+    },
+    {
+      "child": "Administrator",
+      "parent": "Teacher",
+      "details": null
+    }
+  ],
+  "associations": [
+    {
+      "actor": "User",
+      "use_case": "Sign in",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "User",
+      "use_case": "Keep User",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "User",
+      "use_case": "Select Case Study",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Administrator",
+      "use_case": "Keep Acess Level",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Teacher",
+      "use_case": "Manage Case Study",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Teacher",
+      "use_case": "Manage Images",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    }
+  ],
+  "notes": [
+    {
+      "text": "Join the system and select the case study to respond",
+      "attached_to": "User",
+      "details": null
+    },
+    {
+      "text": "Responsible for administration of the system and assistance to users",
+      "attached_to": "Administrator",
+      "details": null
+    },
+    {
+      "text": "Provides material for case studies",
+      "attached_to": "Teacher",
+      "details": null
+    }
+  ],
+  "other_relationships": [],
+  "other_dependencies": [],
+  "other": []
+}

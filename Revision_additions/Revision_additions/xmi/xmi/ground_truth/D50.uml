@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D50" name="D50">
+  <packagedElement xmi:type="uml:Actor" xmi:id="D50_A1" name="Patient" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D50_A2" name="Scheduler" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D50_A3" name="Doctor" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D50_A4" name="Clerk" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D50_U1" name="Cancel Appointment" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D50_U2" name="Make Appointment" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D50_U3" name="Request Medication" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D50_U4" name="Pay Bill" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D50_AS1" memberEnd="D50_P1 D50_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P1" type="D50_A1" association="D50_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P2" type="D50_U1" association="D50_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D50_AS2" memberEnd="D50_P3 D50_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P3" type="D50_A1" association="D50_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P4" type="D50_U2" association="D50_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D50_AS3" memberEnd="D50_P5 D50_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P5" type="D50_A1" association="D50_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P6" type="D50_U3" association="D50_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D50_AS4" memberEnd="D50_P7 D50_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P7" type="D50_A1" association="D50_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P8" type="D50_U4" association="D50_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D50_AS5" memberEnd="D50_P9 D50_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P9" type="D50_A2" association="D50_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P10" type="D50_U1" association="D50_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D50_AS6" memberEnd="D50_P11 D50_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P11" type="D50_A2" association="D50_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P12" type="D50_U2" association="D50_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D50_AS7" memberEnd="D50_P13 D50_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P13" type="D50_A3" association="D50_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P14" type="D50_U3" association="D50_AS7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D50_AS8" memberEnd="D50_P15 D50_P16">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P15" type="D50_A4" association="D50_AS8" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D50_P16" type="D50_U4" association="D50_AS8" />
+  </packagedElement>
+</uml:Model>

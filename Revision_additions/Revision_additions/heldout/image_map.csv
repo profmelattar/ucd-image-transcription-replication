@@ -1,0 +1,16 @@
+H_id,source_id,file_in_Sources_zip,earlier_id_New_diagrams_zip,earlier_file,original_mode,width,height,md5_original,md5_png
+H01,d1,d1.jpg,d1 (replacement),d1_replacement.jpg,RGB,640,638,66d227e0c7582ac23a7ab1ccf32ff12c,a3ec4ace8bb5a111942e32ae5022c9fe
+H02,d2,d2.png,d2,d2.png,RGBA,1341,1216,6ad914e09a39a68e6e45a672427d6f6f,9fe9fd8b1ef09d4f094f58a6324d9b29
+H03,d3,d3.jpg,d3 (replacement),d3_replacement2.jpg,L,533,388,e7c67dda95413e15fa83f96f3979f5c3,ca259cbb25790bd7ec0182f0e624b8f4
+H04,d4,d4.jpg,d4 (replacement),d4_replacement.jpg,RGB,614,737,bb118de8bc1e8d89e85f4cf4af9a4ad5,e6e74a71bcf112b6a89a781e9fde7f88
+H05,d5,d5.jpg,d19 (replacement),d19_replacement3.jpg,RGB,624,537,a49e487fcce02c63955c87b95204967f,c996e7290d39697393a7932ac29acfcd
+H06,d6,d6.jpg,d6,d6.jpg,L,640,446,5553820a0d5ab8317f4b07127d2651ae,e7752a4c97f3fd9aff9b89e920fd4ca9
+H07,d7,d7.jpg,d20,d20.jpg,L,428,298,5300ca4d5748633683642e278be4fc44,c2f5a25ed5fceb393339b4fe97a6833c
+H08,d8,d8.jpg,d8,d8.jpg,RGB,584,606,0181033383914030c46f77e983af2c2a,a587180c591b96bd7be23a841d3432d6
+H09,d9,d9.jpg,d9,d9.jpg,RGB,640,510,39cbfddbf6effcc3763b2ca5b02775c1,87945ad102e49e93fa32bbf30816feca
+H10,d10,d10.jpg,d10 (replacement),d10_replacement.jpg,RGB,640,1142,631dc3e4353fc78349311d3de3e306fa,1bac56d37163c1997b29ba3299f162fc
+H11,d11,d11.jpg,d17,d17.jpg,RGB,640,483,a5d5f2597206715973b775d728b6ebd0,1e8a007d7ddf234c59bd5a5703443441
+H12,d12,d12.jpg,d12,d12.jpg,RGB,640,639,ed7a58718ddbaa4d543e78a0486561e4,041c484fa006079b85715404c25e3169
+H13,d13,d13.jpg,d16,d16.jpg,L,640,395,a9342341b5d7648a7eb89cb5195e50ce,547bd3c9fd7732213e0790a6eea1b4cf
+H14,d14,d14.jpg,d14 (replacement),d14_replacement2.jpg,RGB,547,691,4252ebe80ebc5ce47dc23cccb4059e82,12c2d34a4f911ea2a2591716ce8004ba
+H15,d15,d15.jpg,d15,d15.jpg,L,640,470,7ad79ac38d6968ab30021949b6dd0dab,9a6e8d7e982aa7fdd647c5ad6fda4525

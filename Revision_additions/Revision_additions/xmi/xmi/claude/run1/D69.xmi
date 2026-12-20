@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D69" name="D69">
+    <packagedElement xmi:type="uml:Component" xmi:id="D69_S1" name="Online Shopping" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D69_A1" name="Web Customer" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D69_A2" name="Registered Customer">
+      <generalization xmi:type="uml:Generalization" xmi:id="D69_G1" general="D69_A1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="D69_A3" name="New Customer">
+      <generalization xmi:type="uml:Generalization" xmi:id="D69_G2" general="D69_A1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="D69_A4" name="Authentication" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D69_A5" name="Identity Provider" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D69_A6" name="Credit Payment Service" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D69_A7" name="PayPal" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D69_U1" name="View Items" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D69_U2" name="Make Purchase">
+      <include xmi:type="uml:Include" xmi:id="D69_I1" addition="D69_U1" />
+      <include xmi:type="uml:Include" xmi:id="D69_I2" addition="D69_U3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D69_U3" name="Checkout" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D69_U4" name="Client Register" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D69_AS1" memberEnd="D69_P1 D69_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P1" type="D69_A2" association="D69_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P2" type="D69_U1" association="D69_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D69_AS2" memberEnd="D69_P3 D69_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P3" type="D69_A2" association="D69_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P4" type="D69_U2" association="D69_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D69_AS3" memberEnd="D69_P5 D69_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P5" type="D69_A3" association="D69_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P6" type="D69_U1" association="D69_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D69_AS4" memberEnd="D69_P7 D69_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P7" type="D69_A3" association="D69_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P8" type="D69_U4" association="D69_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D69_AS5" memberEnd="D69_P9 D69_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P9" type="D69_A4" association="D69_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P10" type="D69_U1" association="D69_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D69_AS6" memberEnd="D69_P11 D69_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P11" type="D69_A5" association="D69_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P12" type="D69_U1" association="D69_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D69_AS7" memberEnd="D69_P13 D69_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P13" type="D69_A4" association="D69_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P14" type="D69_U3" association="D69_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D69_AS8" memberEnd="D69_P15 D69_P16">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P15" type="D69_A5" association="D69_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P16" type="D69_U3" association="D69_AS8" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D69_AS9" memberEnd="D69_P17 D69_P18">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P17" type="D69_A6" association="D69_AS9" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P18" type="D69_U3" association="D69_AS9" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D69_AS10" memberEnd="D69_P19 D69_P20">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P19" type="D69_A7" association="D69_AS10" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P20" type="D69_U3" association="D69_AS10" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D69_AS11" memberEnd="D69_P21 D69_P22">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P21" type="D69_A4" association="D69_AS11" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D69_P22" type="D69_U4" association="D69_AS11" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

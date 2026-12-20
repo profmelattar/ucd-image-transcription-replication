@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D74" name="D74">
+    <packagedElement xmi:type="uml:Actor" xmi:id="D74_A1" name="user" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D74_A2" name="admin" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D74_A3" name="friend" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D74_U1" name="what's app download" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D74_U2" name="installation" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D74_U3" name="terms and condition" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D74_U4" name="verification" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D74_U5" name="sucessfully verified" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D74_U6" name="username update" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D74_U7" name="profile picture update" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D74_U8" name="status update" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D74_U9" name="chats" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D74_U10" name="calls" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D74_AS1" memberEnd="D74_P1 D74_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P1" type="D74_A1" association="D74_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P2" type="D74_U1" association="D74_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D74_AS2" memberEnd="D74_P3 D74_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P3" type="D74_A1" association="D74_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P4" type="D74_U2" association="D74_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D74_AS3" memberEnd="D74_P5 D74_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P5" type="D74_A1" association="D74_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P6" type="D74_U4" association="D74_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D74_AS4" memberEnd="D74_P7 D74_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P7" type="D74_A1" association="D74_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P8" type="D74_U5" association="D74_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D74_AS5" memberEnd="D74_P9 D74_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P9" type="D74_A1" association="D74_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P10" type="D74_U6" association="D74_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D74_AS6" memberEnd="D74_P11 D74_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P11" type="D74_A1" association="D74_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P12" type="D74_U7" association="D74_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D74_AS7" memberEnd="D74_P13 D74_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P13" type="D74_A1" association="D74_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P14" type="D74_U8" association="D74_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D74_AS8" memberEnd="D74_P15 D74_P16">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P15" type="D74_A1" association="D74_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P16" type="D74_U9" association="D74_AS8" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D74_AS9" memberEnd="D74_P17 D74_P18">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P17" type="D74_A1" association="D74_AS9" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P18" type="D74_U10" association="D74_AS9" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D74_AS10" memberEnd="D74_P19 D74_P20">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P19" type="D74_A2" association="D74_AS10" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P20" type="D74_U3" association="D74_AS10" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D74_AS11" memberEnd="D74_P21 D74_P22">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P21" type="D74_A2" association="D74_AS11" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P22" type="D74_U4" association="D74_AS11" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D74_AS12" memberEnd="D74_P23 D74_P24">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P23" type="D74_A2" association="D74_AS12" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P24" type="D74_U5" association="D74_AS12" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D74_AS13" memberEnd="D74_P25 D74_P26">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P25" type="D74_A3" association="D74_AS13" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P26" type="D74_U9" association="D74_AS13" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D74_AS14" memberEnd="D74_P27 D74_P28">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P27" type="D74_A3" association="D74_AS14" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D74_P28" type="D74_U10" association="D74_AS14" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

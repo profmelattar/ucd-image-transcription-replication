@@ -1,0 +1,286 @@
+```json
+{
+  "system_boundaries": [
+    {
+      "label": "QuestDone Application",
+      "details": null
+    }
+  ],
+  "actors": [
+    {
+      "name": "Users",
+      "details": null
+    },
+    {
+      "name": "Members",
+      "details": null
+    }
+  ],
+  "use_cases": [
+    {
+      "name": "Sign Up",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "Sign In",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "Open Social Interface",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "Open Quest Interface",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "Open Wallet Interface",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "Open Setting Interface",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "Create Party",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "View Inbox",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "View My Profile",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "View Friend List",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "View Quest List",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "View My Quest",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "View My History",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "View Quest- Done Stats",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "View Shop",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "View Bag (Voucher/Gift)",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "Change View Mode",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "Toggle Invisible",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    },
+    {
+      "name": "Toggle Trackable",
+      "abstract": false,
+      "extension_points": [],
+      "details": null
+    }
+  ],
+  "includes": [],
+  "extends": [
+    {
+      "extending": "Create Party",
+      "base": "Open Social Interface",
+      "extension_points": [],
+      "condition": null,
+      "details": null
+    },
+    {
+      "extending": "View Inbox",
+      "base": "Open Social Interface",
+      "extension_points": [],
+      "condition": null,
+      "details": null
+    },
+    {
+      "extending": "View My Profile",
+      "base": "Open Social Interface",
+      "extension_points": [],
+      "condition": null,
+      "details": null
+    },
+    {
+      "extending": "View Friend List",
+      "base": "Open Social Interface",
+      "extension_points": [],
+      "condition": null,
+      "details": null
+    },
+    {
+      "extending": "View Quest List",
+      "base": "Open Quest Interface",
+      "extension_points": [],
+      "condition": null,
+      "details": null
+    },
+    {
+      "extending": "View My Quest",
+      "base": "Open Quest Interface",
+      "extension_points": [],
+      "condition": null,
+      "details": null
+    },
+    {
+      "extending": "View My History",
+      "base": "Open Quest Interface",
+      "extension_points": [],
+      "condition": null,
+      "details": null
+    },
+    {
+      "extending": "View Quest- Done Stats",
+      "base": "Open Wallet Interface",
+      "extension_points": [],
+      "condition": null,
+      "details": null
+    },
+    {
+      "extending": "View Shop",
+      "base": "Open Wallet Interface",
+      "extension_points": [],
+      "condition": null,
+      "details": null
+    },
+    {
+      "extending": "View Bag (Voucher/Gift)",
+      "base": "Open Wallet Interface",
+      "extension_points": [],
+      "condition": null,
+      "details": null
+    },
+    {
+      "extending": "Change View Mode",
+      "base": "Open Setting Interface",
+      "extension_points": [],
+      "condition": null,
+      "details": null
+    },
+    {
+      "extending": "Toggle Invisible",
+      "base": "Open Setting Interface",
+      "extension_points": [],
+      "condition": null,
+      "details": null
+    },
+    {
+      "extending": "Toggle Trackable",
+      "base": "Open Setting Interface",
+      "extension_points": [],
+      "condition": null,
+      "details": null
+    }
+  ],
+  "use_case_generalizations": [],
+  "actor_generalizations": [],
+  "associations": [
+    {
+      "actor": "Users",
+      "use_case": "Sign Up",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Members",
+      "use_case": "Sign In",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Members",
+      "use_case": "Open Social Interface",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Members",
+      "use_case": "Open Quest Interface",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Members",
+      "use_case": "Open Wallet Interface",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    },
+    {
+      "actor": "Members",
+      "use_case": "Open Setting Interface",
+      "arrow_points_to": null,
+      "multiplicity_at_actor": null,
+      "multiplicity_at_use_case": null,
+      "details": null
+    }
+  ],
+  "notes": [],
+  "other_relationships": [],
+  "other_dependencies": [],
+  "other": []
+}
+```

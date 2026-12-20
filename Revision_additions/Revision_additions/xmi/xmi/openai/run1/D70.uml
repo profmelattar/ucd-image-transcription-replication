@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D70" name="D70">
+  <packagedElement xmi:type="uml:Component" xmi:id="D70_S1" name="Clinic" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D70_A1" name="Patient" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D70_A2" name="Scheduler" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D70_A3" name="Doctor" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D70_A4" name="Clerk" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D70_U1" name="Cancel Appointment" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D70_U2" name="Make Appointment">
+    <include xmi:type="uml:Include" xmi:id="D70_I1" addition="D70_U3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D70_U3" name="Check Patient Record" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D70_U4" name="Request Medication">
+    <include xmi:type="uml:Include" xmi:id="D70_I2" addition="D70_U3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D70_U5" name="Defer Payment">
+    <extend xmi:type="uml:Extend" xmi:id="D70_X1" extendedCase="D70_U6" extensionLocation="D70_EP2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D70_U6" name="Pay Bill">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D70_EP1" name="more treatment" />
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D70_EP2" name="Extension by Defer Payment">
+      <eAnnotations xmi:id="D70_ann1" source="ucd-transcription">
+        <details xmi:id="D70_det1" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D70_U7" name="Bill Insurance">
+    <generalization xmi:type="uml:Generalization" xmi:id="D70_G1" general="D70_U6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D70_AS1" memberEnd="D70_P1 D70_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P1" type="D70_A1" association="D70_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P2" type="D70_U1" association="D70_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D70_AS2" memberEnd="D70_P3 D70_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P3" type="D70_A1" association="D70_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P4" type="D70_U2" association="D70_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D70_AS3" memberEnd="D70_P5 D70_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P5" type="D70_A1" association="D70_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P6" type="D70_U4" association="D70_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D70_AS4" memberEnd="D70_P7 D70_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P7" type="D70_A1" association="D70_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P8" type="D70_U6" association="D70_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D70_AS5" memberEnd="D70_P9 D70_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P9" type="D70_A2" association="D70_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P10" type="D70_U1" association="D70_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D70_AS6" memberEnd="D70_P11 D70_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P11" type="D70_A2" association="D70_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P12" type="D70_U2" association="D70_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D70_AS7" memberEnd="D70_P13 D70_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P13" type="D70_A3" association="D70_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P14" type="D70_U4" association="D70_AS7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D70_AS8" memberEnd="D70_P15 D70_P16">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P15" type="D70_A4" association="D70_AS8" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D70_P16" type="D70_U6" association="D70_AS8" />
+  </packagedElement>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D70_N1">
+    <body>system name</body>
+    <eAnnotations xmi:id="D70_ann2" source="ucd-transcription">
+      <details xmi:id="D70_det2" key="attached_to" value="Clinic" />
+    </eAnnotations>
+  </ownedComment>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D70_N2">
+    <body>system boundary</body>
+    <eAnnotations xmi:id="D70_ann3" source="ucd-transcription">
+      <details xmi:id="D70_det3" key="attached_to" value="Clinic" />
+    </eAnnotations>
+  </ownedComment>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D70_N3" annotatedElement="D70_U3">
+    <body>include use case</body>
+  </ownedComment>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D70_N4" annotatedElement="D70_U5">
+    <body>extend use case</body>
+  </ownedComment>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D70_N5" annotatedElement="D70_U6">
+    <body>extension point</body>
+  </ownedComment>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D70_N6">
+    <body>generalization</body>
+    <eAnnotations xmi:id="D70_ann4" source="ucd-transcription">
+      <details xmi:id="D70_det4" key="attached_to" value="Bill Insurance generalization to Pay Bill" />
+    </eAnnotations>
+  </ownedComment>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D70_N7" annotatedElement="D70_U7">
+    <body>child use case</body>
+  </ownedComment>
+</uml:Model>

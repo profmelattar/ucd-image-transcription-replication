@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D43" name="D43">
+  <packagedElement xmi:type="uml:Component" xmi:id="D43_S1" name="Cellular Telephone" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D43_A1" name="Cellular network" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D43_A2" name="User" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D43_U1" name="Place phone call">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D43_EP1" name="Extension by Place conference call">
+      <eAnnotations xmi:id="D43_ann1" source="ucd-transcription">
+        <details xmi:id="D43_det1" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D43_U2" name="Receive phone call">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D43_EP2" name="Extension by Receive additional call">
+      <eAnnotations xmi:id="D43_ann2" source="ucd-transcription">
+        <details xmi:id="D43_det2" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D43_U3" name="Use scheduler" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D43_U4" name="Place conference call">
+    <extend xmi:type="uml:Extend" xmi:id="D43_X1" extendedCase="D43_U1" extensionLocation="D43_EP1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D43_U5" name="Receive additional call">
+    <extend xmi:type="uml:Extend" xmi:id="D43_X2" extendedCase="D43_U2" extensionLocation="D43_EP2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D43_AS1" memberEnd="D43_P1 D43_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D43_P1" type="D43_A1" association="D43_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D43_P2" type="D43_U1" association="D43_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D43_AS2" memberEnd="D43_P3 D43_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D43_P3" type="D43_A1" association="D43_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D43_P4" type="D43_U2" association="D43_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D43_AS3" memberEnd="D43_P5 D43_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D43_P5" type="D43_A2" association="D43_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D43_P6" type="D43_U1" association="D43_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D43_AS4" memberEnd="D43_P7 D43_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D43_P7" type="D43_A2" association="D43_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D43_P8" type="D43_U2" association="D43_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D43_AS5" memberEnd="D43_P9 D43_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D43_P9" type="D43_A2" association="D43_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D43_P10" type="D43_U3" association="D43_AS5" />
+  </packagedElement>
+</uml:Model>

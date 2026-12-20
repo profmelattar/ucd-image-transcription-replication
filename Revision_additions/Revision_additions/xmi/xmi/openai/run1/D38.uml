@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D38" name="D38">
+  <packagedElement xmi:type="uml:Component" xmi:id="D38_S1" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D38_A1" name="Customer" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D38_A2" name="Email System" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D38_U1" name="Register to Car-to-Share">
+    <include xmi:type="uml:Include" xmi:id="D38_I1" addition="D38_U7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D38_U2" name="Record ID card">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D38_EP1" name="Extension by Conduct video call for verification">
+      <eAnnotations xmi:id="D38_ann1" source="ucd-transcription">
+        <details xmi:id="D38_det1" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D38_U3" name="Record drivers license">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D38_EP2" name="Extension by Conduct video call for verification">
+      <eAnnotations xmi:id="D38_ann2" source="ucd-transcription">
+        <details xmi:id="D38_det2" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D38_U4" name="Conduct video call for verification">
+    <extend xmi:type="uml:Extend" xmi:id="D38_X1" extendedCase="D38_U2" extensionLocation="D38_EP1" />
+    <extend xmi:type="uml:Extend" xmi:id="D38_X2" extendedCase="D38_U3" extensionLocation="D38_EP2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D38_U5" name="Record payment method" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D38_U6" name="Record voucher" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D38_U7" name="Send confirmation" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D38_AS1" memberEnd="D38_P1 D38_P2" navigableOwnedEnd="D38_P1 D38_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D38_P1" type="D38_A1" association="D38_AS1">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D38_L1" value="1" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D38_H1" value="1" />
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="D38_P2" type="D38_U1" association="D38_AS1">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D38_L2" value="1" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D38_H2" value="1" />
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D38_AS2" memberEnd="D38_P3 D38_P4" navigableOwnedEnd="D38_P3 D38_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D38_P3" type="D38_A2" association="D38_AS2">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D38_L3" value="1" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D38_H3" value="1" />
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="D38_P4" type="D38_U7" association="D38_AS2">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D38_L4" value="1" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D38_H4" value="1" />
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="D38_DP1" client="D38_U2" supplier="D38_U1">
+    <eAnnotations xmi:id="D38_ann3" source="ucd-transcription">
+      <details xmi:id="D38_det3" key="kind" value="other_relationship" />
+    </eAnnotations>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="D38_DP2" client="D38_U3" supplier="D38_U1">
+    <eAnnotations xmi:id="D38_ann4" source="ucd-transcription">
+      <details xmi:id="D38_det4" key="kind" value="other_relationship" />
+    </eAnnotations>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="D38_DP3" client="D38_U5" supplier="D38_U1">
+    <eAnnotations xmi:id="D38_ann5" source="ucd-transcription">
+      <details xmi:id="D38_det5" key="kind" value="other_relationship" />
+    </eAnnotations>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="D38_DP4" client="D38_U6" supplier="D38_U1">
+    <eAnnotations xmi:id="D38_ann6" source="ucd-transcription">
+      <details xmi:id="D38_det6" key="kind" value="other_relationship" />
+    </eAnnotations>
+  </packagedElement>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D38_N1" annotatedElement="D38_U6">
+    <body>New promo at Easter</body>
+  </ownedComment>
+</uml:Model>

@@ -1,0 +1,78 @@
+--- prompt_v1.0.txt
++++ prompt_v1.0M.txt
+@@ -72,6 +72,75 @@
+ element; never for colours, icons, fill, position or layout. Otherwise write
+ null.
+ 
++UML METAMODEL REFERENCE
++The definitions below summarise the UML 2.5.1 specification (OMG document
++formal/17-12-05, clauses 7, 9, 11, 12 and 18) for the metaclasses behind the
++construct types above. They are background only. They do not change the task,
++the construct types or the output format; if anything here seems to differ
++from the instructions above, follow the instructions above.
++- Classifier as subject (construct type system_boundaries): a UseCase has
++  zero or more subjects, the classifiers whose behaviour it describes. A
++  subject is drawn as a rectangle that contains its use cases; its name, and
++  optionally a keyword such as <<subsystem>>, may be written inside the
++  rectangle near the top.
++- Package (no construct type): a Package groups elements and provides a
++  namespace; use cases may be owned by a package. It is drawn as a rectangle
++  with a small tab attached to its upper left side, with the name in the tab
++  or in the body. A package is not a subject.
++- Actor (construct type actors): an Actor specifies a role played by a human
++  user, an external system or another entity that interacts with the
++  subject. It is external to the subject. It is drawn as a stick figure with
++  its name near it, or as a rectangle marked with the keyword <<actor>>, or as
++  another icon. An Actor may only take part in binary associations with use
++  cases (and some other classifiers), and in generalizations with actors.
++- UseCase (construct type use_cases): a UseCase specifies a set of behaviours
++  performed by its subjects that yields an observable result of value for
++  one or more actors. It is drawn as an ellipse with its name inside or below
++  it, or as a rectangle marked with the keyword <<use case>> or an ellipse
++  icon. isAbstract = true is shown by writing the name in italics or by
++  {abstract}.
++- ExtensionPoint (part of use_cases and extends): an ExtensionPoint, owned
++  by a UseCase, identifies a point in its behaviour where it can be extended
++  by another use case. Extension points are listed by name in a compartment of
++  the use case headed "extension points".
++- Include (construct type includes): a directed relationship from an
++  including (base) use case to an included use case (the addition); the
++  behaviour of the included use case is inserted into the behaviour of the
++  including one. It is drawn as a dashed arrow with an open arrowhead,
++  pointing at the included use case, labelled with the keyword <<include>>.
++- Extend (construct type extends): a directed relationship from an extending
++  use case to an extended (base) use case (extendedCase). It specifies how
++  and when the behaviour of the extending use case may be inserted into the
++  behaviour of the extended use case. extensionLocation is the ordered list
++  of extension points of the extended use case at which the extension
++  applies; condition is an optional constraint that must hold for the
++  extension to take place. It is drawn as a dashed arrow with an open
++  arrowhead, pointing at the extended use case, labelled with the keyword
++  <<extend>>. The condition and the extension points referenced may be shown
++  near the arrow or in a comment attached to it, for example
++  "Condition: {...}" and "extension point: ...".
++- Generalization (construct types use_case_generalizations and
++  actor_generalizations): a taxonomic relationship from a more specific
++  classifier (the child) to a more general classifier of the same kind (the
++  parent). It is drawn as a solid line with a hollow triangular arrowhead at
++  the parent end.
++- Association (construct type associations): a binary relationship between
++  an actor and a use case, drawn as a solid line. An association end may show
++  a multiplicity (for example 1, 0..1, *, 1..*) near that end. An open
++  arrowhead at an end means that end is navigable; a small x at an end means
++  it is not navigable; a line with no arrowheads leaves navigability
++  unspecified.
++- Comment (construct type notes): a Comment is a textual annotation that can
++  be attached to zero or more elements (annotatedElement). It is drawn as a
++  rectangle with its upper right corner folded, connected to each annotated
++  element by a dashed line.
++- Dependency (construct type other_dependencies): a relationship in which
++  one element (the client) depends on another (the supplier). It is drawn as
++  a dashed arrow with an open arrowhead pointing at the supplier, optionally
++  labelled with a keyword in guillemets.
++- Keywords and stereotypes are written in guillemets (<< >>); they are not
++  part of an element's name.
++
+ OUTPUT
+ Reply with one JSON object and nothing else, with no text before or after it
+ and no code fences. Use exactly these keys:

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D20" name="D20">
+    <packagedElement xmi:type="uml:Actor" xmi:id="D20_A1" name="Manager" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D20_A2" name="Sales Assistant" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D20_A3" name="Customer" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D20_U1" name="Add User" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D20_U2" name="View Report" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D20_U3" name="Add Product" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D20_U4" name="Add Customer" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D20_U5" name="Record sale" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D20_U6" name="Update stock list" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D20_AS1" memberEnd="D20_P1 D20_P2" navigableOwnedEnd="D20_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P1" type="D20_A1" association="D20_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P2" type="D20_U1" association="D20_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D20_AS2" memberEnd="D20_P3 D20_P4" navigableOwnedEnd="D20_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P3" type="D20_A1" association="D20_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P4" type="D20_U2" association="D20_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D20_AS3" memberEnd="D20_P5 D20_P6" navigableOwnedEnd="D20_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P5" type="D20_A1" association="D20_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P6" type="D20_U3" association="D20_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D20_AS4" memberEnd="D20_P7 D20_P8" navigableOwnedEnd="D20_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P7" type="D20_A1" association="D20_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P8" type="D20_U4" association="D20_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D20_AS5" memberEnd="D20_P9 D20_P10" navigableOwnedEnd="D20_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P9" type="D20_A2" association="D20_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P10" type="D20_U4" association="D20_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D20_AS6" memberEnd="D20_P11 D20_P12" navigableOwnedEnd="D20_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P11" type="D20_A2" association="D20_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P12" type="D20_U5" association="D20_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D20_AS7" memberEnd="D20_P13 D20_P14" navigableOwnedEnd="D20_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P13" type="D20_A2" association="D20_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P14" type="D20_U6" association="D20_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D20_AS8" memberEnd="D20_P15 D20_P16" navigableOwnedEnd="D20_P16">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P15" type="D20_A3" association="D20_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P16" type="D20_U4" association="D20_AS8" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D20_AS9" memberEnd="D20_P17 D20_P18" navigableOwnedEnd="D20_P18">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P17" type="D20_A3" association="D20_AS9" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D20_P18" type="D20_U5" association="D20_AS9" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

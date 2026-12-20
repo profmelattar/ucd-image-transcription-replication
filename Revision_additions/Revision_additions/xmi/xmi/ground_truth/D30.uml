@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D30" name="D30">
+  <packagedElement xmi:type="uml:Component" xmi:id="D30_S1" name="Restaurant (simplified)" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D30_A1" name="Food Critic" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D30_A2" name="Chef" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D30_U1" name="Eat Food" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D30_U2" name="Pay for Food" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D30_U3" name="Drink Wine" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D30_U4" name="Cook Food" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D30_AS1" memberEnd="D30_P1 D30_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D30_P1" type="D30_A1" association="D30_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D30_P2" type="D30_U1" association="D30_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D30_AS2" memberEnd="D30_P3 D30_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D30_P3" type="D30_A1" association="D30_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D30_P4" type="D30_U2" association="D30_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D30_AS3" memberEnd="D30_P5 D30_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D30_P5" type="D30_A1" association="D30_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D30_P6" type="D30_U3" association="D30_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D30_AS4" memberEnd="D30_P7 D30_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D30_P7" type="D30_A2" association="D30_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D30_P8" type="D30_U4" association="D30_AS4" />
+  </packagedElement>
+</uml:Model>

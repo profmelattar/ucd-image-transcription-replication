@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D12" name="D12">
+    <packagedElement xmi:type="uml:Actor" xmi:id="D12_A1" name="Guest" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D12_A2" name="Student">
+      <generalization xmi:type="uml:Generalization" xmi:id="D12_G1" general="D12_A1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="D12_A3" name="Teacher" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D12_A4" name="Payment system" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D12_A5" name="Administrator" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D12_U1" name="Register / Login" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D12_U2" name="Browse courses" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D12_U3" name="Sign for course">
+      <include xmi:type="uml:Include" xmi:id="D12_I1" addition="D12_U2" />
+      <include xmi:type="uml:Include" xmi:id="D12_I2" addition="D12_U4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D12_U4" name="Pay for course" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D12_U5" name="Grade">
+      <include xmi:type="uml:Include" xmi:id="D12_I3" addition="D12_U6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D12_U6" name="Browse grades" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D12_U7" name="Create course">
+      <extend xmi:type="uml:Extend" xmi:id="D12_X1" extendedCase="D12_U8" extensionLocation="D12_EP1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D12_U8" name="Manage courses">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D12_EP1" name="Extension by Create course">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D12_U9" name="Manage users" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D12_AS1" memberEnd="D12_P1 D12_P2" navigableOwnedEnd="D12_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P1" type="D12_A1" association="D12_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P2" type="D12_U1" association="D12_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D12_AS2" memberEnd="D12_P3 D12_P4" navigableOwnedEnd="D12_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P3" type="D12_A1" association="D12_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P4" type="D12_U2" association="D12_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D12_AS3" memberEnd="D12_P5 D12_P6" navigableOwnedEnd="D12_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P5" type="D12_A2" association="D12_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P6" type="D12_U3" association="D12_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D12_AS4" memberEnd="D12_P7 D12_P8" navigableOwnedEnd="D12_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P7" type="D12_A2" association="D12_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P8" type="D12_U6" association="D12_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D12_AS5" memberEnd="D12_P9 D12_P10" navigableOwnedEnd="D12_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P9" type="D12_A3" association="D12_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P10" type="D12_U5" association="D12_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D12_AS6" memberEnd="D12_P11 D12_P12" navigableOwnedEnd="D12_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P11" type="D12_A3" association="D12_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P12" type="D12_U7" association="D12_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D12_AS7" memberEnd="D12_P13 D12_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P13" type="D12_A3" association="D12_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P14" type="D12_U8" association="D12_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D12_AS8" memberEnd="D12_P15 D12_P16" navigableOwnedEnd="D12_P16">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P15" type="D12_A4" association="D12_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P16" type="D12_U4" association="D12_AS8" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D12_AS9" memberEnd="D12_P17 D12_P18">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P17" type="D12_A5" association="D12_AS9" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D12_P18" type="D12_U9" association="D12_AS9" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D23" name="D23">
+    <packagedElement xmi:type="uml:Actor" xmi:id="D23_A1" name="Registrar" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D23_A2" name="Applicant" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D23_A3" name="Student" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D23_A4" name="International Student">
+      <generalization xmi:type="uml:Generalization" xmi:id="D23_G2" general="D23_A3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D23_U1" name="Enroll in University">
+      <include xmi:type="uml:Include" xmi:id="D23_I1" addition="D23_U2" />
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D23_EP1" name="Extension by Perform Security Check">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D23_U2" name="Enroll in Seminar" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D23_U3" name="Perform Security Check">
+      <extend xmi:type="uml:Extend" xmi:id="D23_X1" extendedCase="D23_U1" extensionLocation="D23_EP1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D23_U4" name="Enroll Family Member in University">
+      <generalization xmi:type="uml:Generalization" xmi:id="D23_G1" general="D23_U1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D23_AS1" memberEnd="D23_P1 D23_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D23_P1" type="D23_A3" association="D23_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D23_P2" type="D23_U1" association="D23_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D23_AS2" memberEnd="D23_P3 D23_P4" navigableOwnedEnd="D23_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D23_P3" type="D23_A1" association="D23_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D23_P4" type="D23_U1" association="D23_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D23_AS3" memberEnd="D23_P5 D23_P6" navigableOwnedEnd="D23_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D23_P5" type="D23_A2" association="D23_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D23_P6" type="D23_U1" association="D23_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D23_AS4" memberEnd="D23_P7 D23_P8" navigableOwnedEnd="D23_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D23_P7" type="D23_A4" association="D23_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D23_P8" type="D23_U3" association="D23_AS4" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

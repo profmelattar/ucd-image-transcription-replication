@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D11" name="D11">
+    <packagedElement xmi:type="uml:Component" xmi:id="D11_S1" name="Robbie Robot Shop" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D11_A1" name="Beloved Customer" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D11_A2" name="Sales Person" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D11_A3" name="Product Manager" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D11_A4" name="Pointed-Haired Boss" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D11_U1" name="Browse Catalog" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D11_U2" name="View Orders" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D11_U3" name="Order Robot Models" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D11_U4" name="Sales Report" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D11_U5" name="Create Robot Part Instance" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D11_AS1" memberEnd="D11_P1 D11_P2" navigableOwnedEnd="D11_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P1" type="D11_A1" association="D11_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P2" type="D11_U1" association="D11_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D11_AS2" memberEnd="D11_P3 D11_P4" navigableOwnedEnd="D11_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P3" type="D11_A1" association="D11_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P4" type="D11_U2" association="D11_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D11_AS3" memberEnd="D11_P5 D11_P6" navigableOwnedEnd="D11_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P5" type="D11_A2" association="D11_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P6" type="D11_U2" association="D11_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D11_AS4" memberEnd="D11_P7 D11_P8" navigableOwnedEnd="D11_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P7" type="D11_A2" association="D11_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P8" type="D11_U3" association="D11_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D11_AS5" memberEnd="D11_P9 D11_P10" navigableOwnedEnd="D11_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P9" type="D11_A2" association="D11_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P10" type="D11_U4" association="D11_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D11_AS6" memberEnd="D11_P11 D11_P12" navigableOwnedEnd="D11_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P11" type="D11_A3" association="D11_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P12" type="D11_U1" association="D11_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D11_AS7" memberEnd="D11_P13 D11_P14" navigableOwnedEnd="D11_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P13" type="D11_A3" association="D11_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P14" type="D11_U4" association="D11_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D11_AS8" memberEnd="D11_P15 D11_P16" navigableOwnedEnd="D11_P16">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P15" type="D11_A3" association="D11_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P16" type="D11_U5" association="D11_AS8" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D11_AS9" memberEnd="D11_P17 D11_P18" navigableOwnedEnd="D11_P18">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P17" type="D11_A4" association="D11_AS9" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P18" type="D11_U2" association="D11_AS9" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D11_AS10" memberEnd="D11_P19 D11_P20" navigableOwnedEnd="D11_P20">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P19" type="D11_A4" association="D11_AS10" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D11_P20" type="D11_U4" association="D11_AS10" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

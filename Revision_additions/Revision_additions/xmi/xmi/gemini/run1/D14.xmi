@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D14" name="D14">
+    <packagedElement xmi:type="uml:Component" xmi:id="D14_S1" name="Sales Order System" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D14_A1" name="Customer" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D14_A2" name="Sales Manager" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D14_U1" name="Check Order Status" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D14_U2" name="Login" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D14_U3" name="Place Order" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D14_U4" name="Settle Payment" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D14_U5" name="Process Insufficient Credit" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D14_U6" name="Settle Payment by Cheque" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D14_U7" name="Settle Payment by Credit Card" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D14_AS1" memberEnd="D14_P1 D14_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D14_P1" type="D14_A1" association="D14_AS1">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D14_L1" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D14_H1" value="1" />
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="D14_P2" type="D14_U3" association="D14_AS1">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D14_L2" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D14_H2" value="1" />
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D14_AS2" memberEnd="D14_P3 D14_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D14_P3" type="D14_A1" association="D14_AS2">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D14_L3" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D14_H3" value="1" />
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="D14_P4" type="D14_U4" association="D14_AS2">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D14_L4" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D14_H4" value="1" />
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D14_AS3" memberEnd="D14_P5 D14_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D14_P5" type="D14_A2" association="D14_AS3">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D14_L5" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D14_H5" value="1" />
+      </ownedEnd>
+      <ownedEnd xmi:type="uml:Property" xmi:id="D14_P6" type="D14_U5" association="D14_AS3">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D14_L6" value="1" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D14_H6" value="1" />
+      </ownedEnd>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

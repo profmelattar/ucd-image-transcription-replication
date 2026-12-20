@@ -1,0 +1,288 @@
+{
+ "system_boundaries": [
+  {
+   "label": null,
+   "details": null
+  }
+ ],
+ "actors": [
+  {
+   "name": "Coordinator",
+   "details": null
+  },
+  {
+   "name": "Collaborator",
+   "details": null
+  },
+  {
+   "name": "Project Manager",
+   "details": null
+  },
+  {
+   "name": "Financial Technician",
+   "details": null
+  }
+ ],
+ "use_cases": [
+  {
+   "name": "create the application of the project (Phase 1)",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "scheduling of tasks",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "define the project team",
+   "abstract": false,
+   "extension_points": [
+    "operate alerts"
+   ],
+   "details": null
+  },
+  {
+   "name": "manage team",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "operate alerts",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "create the project (Phase 2)",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "appoint the Project Manager",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "enter data of project tasks",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "view statistics",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "view portfolio project",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "reserve meeting room",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "manage the project",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "schedule meetings",
+   "abstract": false,
+   "extension_points": [
+    "reserve meeting room",
+    "reserve car"
+   ],
+   "details": null
+  },
+  {
+   "name": "reserve car",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "add application for incentive payment",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "manage application for incentive payment",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  }
+ ],
+ "includes": [
+  {
+   "base": "create the project (Phase 2)",
+   "included": "appoint the Project Manager",
+   "details": null
+  }
+ ],
+ "extends": [
+  {
+   "extending": "operate alerts",
+   "base": "define the project team",
+   "extension_points": [
+    "operate alerts"
+   ],
+   "condition": null,
+   "details": null
+  },
+  {
+   "extending": "reserve meeting room",
+   "base": "schedule meetings",
+   "extension_points": [
+    "reserve meeting room"
+   ],
+   "condition": null,
+   "details": null
+  },
+  {
+   "extending": "reserve car",
+   "base": "schedule meetings",
+   "extension_points": [
+    "reserve car"
+   ],
+   "condition": null,
+   "details": null
+  }
+ ],
+ "use_case_generalizations": [
+  {
+   "child": "scheduling of tasks",
+   "parent": "create the application of the project (Phase 1)",
+   "details": null
+  },
+  {
+   "child": "define the project team",
+   "parent": "create the application of the project (Phase 1)",
+   "details": null
+  }
+ ],
+ "actor_generalizations": [],
+ "associations": [
+  {
+   "actor": "Coordinator",
+   "use_case": "create the application of the project (Phase 1)",
+   "arrow_points_to": null,
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Coordinator",
+   "use_case": "manage team",
+   "arrow_points_to": null,
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Coordinator",
+   "use_case": "create the project (Phase 2)",
+   "arrow_points_to": null,
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Coordinator",
+   "use_case": "view statistics",
+   "arrow_points_to": null,
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Collaborator",
+   "use_case": "operate alerts",
+   "arrow_points_to": "actor",
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Collaborator",
+   "use_case": "enter data of project tasks",
+   "arrow_points_to": null,
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Project Manager",
+   "use_case": "appoint the Project Manager",
+   "arrow_points_to": "actor",
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Project Manager",
+   "use_case": "view statistics",
+   "arrow_points_to": null,
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Project Manager",
+   "use_case": "view portfolio project",
+   "arrow_points_to": null,
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Project Manager",
+   "use_case": "manage the project",
+   "arrow_points_to": null,
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Project Manager",
+   "use_case": "schedule meetings",
+   "arrow_points_to": null,
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Financial Technician",
+   "use_case": "add application for incentive payment",
+   "arrow_points_to": null,
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Financial Technician",
+   "use_case": "manage application for incentive payment",
+   "arrow_points_to": null,
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  }
+ ],
+ "notes": [],
+ "other_relationships": [],
+ "other_dependencies": [],
+ "other": []
+}

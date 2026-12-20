@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D48" name="D48">
+    <packagedElement xmi:type="uml:Component" xmi:id="D48_S1" name="&lt;&lt;System: Doorfie Stock&gt;&gt;" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D48_A1" name="Administrator">
+      <generalization xmi:type="uml:Generalization" xmi:id="D48_G3" general="D48_A5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="D48_A2" name="Director">
+      <generalization xmi:type="uml:Generalization" xmi:id="D48_G4" general="D48_A5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="D48_A3" name="Warehouse Manager">
+      <generalization xmi:type="uml:Generalization" xmi:id="D48_G5" general="D48_A5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="D48_A4" name="Stock Manager">
+      <generalization xmi:type="uml:Generalization" xmi:id="D48_G6" general="D48_A5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="D48_A5" name="User" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U1" name="set Privileges">
+      <include xmi:type="uml:Include" xmi:id="D48_I1" addition="D48_U4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U2" name="monitor log File" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U3" name="modify Account">
+      <include xmi:type="uml:Include" xmi:id="D48_I2" addition="D48_U5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U4" name="register Account">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D48_EP1" name="alert" />
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D48_EP2" name="receive Notification" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U5" name="display Account" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U6" name="delete Account">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D48_EP3" name="alert" />
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D48_EP4" name="receive Notification" />
+      <include xmi:type="uml:Include" xmi:id="D48_I3" addition="D48_U5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U7" name="Oversea services" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U8" name="view statistics" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U9" name="treat Demand" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U10" name="trace stock Demand" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U11" name="manage Department" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U12" name="receive Notification">
+      <extend xmi:type="uml:Extend" xmi:id="D48_X1" extendedCase="D48_U4" extensionLocation="D48_EP2" />
+      <extend xmi:type="uml:Extend" xmi:id="D48_X2" extendedCase="D48_U6" extensionLocation="D48_EP4" />
+      <extend xmi:type="uml:Extend" xmi:id="D48_X3" extendedCase="D48_U13" extensionLocation="D48_EP5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U13" name="confirm Demand">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D48_EP5" name="receive notification" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U14" name="manage IT products" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U15" name="handle stock management">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D48_EP6" name="manage IT products" />
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D48_EP7" name="manage consumable products" />
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D48_EP8" name="track product" />
+      <include xmi:type="uml:Include" xmi:id="D48_I4" addition="D48_U14" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U16" name="manage consumable products">
+      <extend xmi:type="uml:Extend" xmi:id="D48_X4" extendedCase="D48_U15" extensionLocation="D48_EP7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U17" name="organize consumable hardware">
+      <generalization xmi:type="uml:Generalization" xmi:id="D48_G1" general="D48_U16" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U18" name="organize consumable software">
+      <generalization xmi:type="uml:Generalization" xmi:id="D48_G2" general="D48_U16" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U19" name="authenticate">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D48_EP9" name="log Out" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D48_U20" name="log Out">
+      <extend xmi:type="uml:Extend" xmi:id="D48_X5" extendedCase="D48_U19" extensionLocation="D48_EP9" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D48_AS1" memberEnd="D48_P1 D48_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P1" type="D48_A1" association="D48_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P2" type="D48_U1" association="D48_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D48_AS2" memberEnd="D48_P3 D48_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P3" type="D48_A1" association="D48_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P4" type="D48_U2" association="D48_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D48_AS3" memberEnd="D48_P5 D48_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P5" type="D48_A1" association="D48_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P6" type="D48_U3" association="D48_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D48_AS4" memberEnd="D48_P7 D48_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P7" type="D48_A1" association="D48_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P8" type="D48_U6" association="D48_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D48_AS5" memberEnd="D48_P9 D48_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P9" type="D48_A2" association="D48_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P10" type="D48_U7" association="D48_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D48_AS6" memberEnd="D48_P11 D48_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P11" type="D48_A2" association="D48_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P12" type="D48_U11" association="D48_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D48_AS7" memberEnd="D48_P13 D48_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P13" type="D48_A2" association="D48_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P14" type="D48_U8" association="D48_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D48_AS8" memberEnd="D48_P15 D48_P16">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P15" type="D48_A2" association="D48_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P16" type="D48_U9" association="D48_AS8" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D48_AS9" memberEnd="D48_P17 D48_P18">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P17" type="D48_A3" association="D48_AS9" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P18" type="D48_U8" association="D48_AS9" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D48_AS10" memberEnd="D48_P19 D48_P20">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P19" type="D48_A3" association="D48_AS10" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P20" type="D48_U9" association="D48_AS10" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D48_AS11" memberEnd="D48_P21 D48_P22">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P21" type="D48_A3" association="D48_AS11" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P22" type="D48_U10" association="D48_AS11" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D48_AS12" memberEnd="D48_P23 D48_P24">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P23" type="D48_A3" association="D48_AS12" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P24" type="D48_U13" association="D48_AS12" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D48_AS13" memberEnd="D48_P25 D48_P26">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P25" type="D48_A4" association="D48_AS13" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P26" type="D48_U15" association="D48_AS13" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D48_AS14" memberEnd="D48_P27 D48_P28">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P27" type="D48_A5" association="D48_AS14" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D48_P28" type="D48_U19" association="D48_AS14" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

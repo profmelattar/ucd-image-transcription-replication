@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D33" name="D33">
+  <packagedElement xmi:type="uml:Component" xmi:id="D33_S1" name="Ticket vending machine" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D33_A1" name="Commuter" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D33_A2" name="Bank" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D33_U1" name="Purchase Ticket" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D33_AS1" memberEnd="D33_P1 D33_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D33_P1" type="D33_A1" association="D33_AS1">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D33_L1" value="1" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D33_H1" value="1" />
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="D33_P2" type="D33_U1" association="D33_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D33_AS2" memberEnd="D33_P3 D33_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D33_P3" type="D33_A2" association="D33_AS2">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D33_L2" value="1" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D33_H2" value="1" />
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="D33_P4" type="D33_U1" association="D33_AS2">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D33_L3" value="0" />
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D33_H3" value="*" />
+    </ownedEnd>
+  </packagedElement>
+</uml:Model>

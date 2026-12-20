@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D61" name="D61">
+  <packagedElement xmi:type="uml:Component" xmi:id="D61_S1" name="ATM" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D61_A1" name="Bank customer" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D61_U1" name="Withdraw money">
+    <include xmi:type="uml:Include" xmi:id="D61_I1" addition="D61_U3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D61_U2" name="Credit card confiscated">
+    <extend xmi:type="uml:Extend" xmi:id="D61_X1" extendedCase="D61_U3" extensionLocation="D61_EP1">
+      <condition xmi:type="uml:Constraint" xmi:id="D61_C1">
+        <specification xmi:type="uml:OpaqueExpression" xmi:id="D61_O1">
+          <body>{3x wrong PIN}</body>
+        </specification>
+      </condition>
+    </extend>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D61_U3" name="Authentication">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D61_EP1" name="X: Card confiscated following wrong PIN entered 3x" />
+    <include xmi:type="uml:Include" xmi:id="D61_I2" addition="D61_U4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D61_U4" name="PIN and account control" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D61_AS1" memberEnd="D61_P1 D61_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D61_P1" type="D61_A1" association="D61_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D61_P2" type="D61_U1" association="D61_AS1" />
+  </packagedElement>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D61_N1">
+    <body>Condition: {3x wrong PIN} Extension Point: X</body>
+    <eAnnotations xmi:id="D61_ann1" source="ucd-transcription">
+      <details xmi:id="D61_det1" key="attached_to" value="&lt;&lt;extend&gt;&gt; from Credit card confiscated to Authentication" />
+    </eAnnotations>
+  </ownedComment>
+</uml:Model>

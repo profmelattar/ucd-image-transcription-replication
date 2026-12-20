@@ -1,0 +1,25 @@
+variant,mode,model,micro P,micro R,micro F1,CI,macro F1,errors
+"Primary: GT with the first author's 2026-12-20 corrections, lenient keeps GT parentheses",strict,Claude,0.983,0.990,0.986,"[0.973, 0.999]",0.896,35
+"Primary: GT with the first author's 2026-12-20 corrections, lenient keeps GT parentheses",strict,ChatGPT,0.968,0.977,0.973,"[0.947, 0.992]",0.879,70
+"Primary: GT with the first author's 2026-12-20 corrections, lenient keeps GT parentheses",strict,Gemini,0.951,0.950,0.951,"[0.915, 0.986]",0.858,127
+"Primary: GT with the first author's 2026-12-20 corrections, lenient keeps GT parentheses",lenient,Claude,0.988,0.995,0.991,"[0.977, 0.999]",0.899,23
+"Primary: GT with the first author's 2026-12-20 corrections, lenient keeps GT parentheses",lenient,ChatGPT,0.981,0.988,0.985,"[0.969, 0.997]",0.887,39
+"Primary: GT with the first author's 2026-12-20 corrections, lenient keeps GT parentheses",lenient,Gemini,0.962,0.961,0.961,"[0.930, 0.992]",0.865,99
+"Corrected GT, main-study lenient rule unchanged",strict,Claude,0.983,0.990,0.986,"[0.973, 0.999]",0.896,35
+"Corrected GT, main-study lenient rule unchanged",strict,ChatGPT,0.968,0.977,0.973,"[0.947, 0.992]",0.879,70
+"Corrected GT, main-study lenient rule unchanged",strict,Gemini,0.951,0.950,0.951,"[0.915, 0.986]",0.858,127
+"Corrected GT, main-study lenient rule unchanged",lenient,Claude,0.976,0.983,0.979,"[0.959, 0.995]",0.895,53
+"Corrected GT, main-study lenient rule unchanged",lenient,ChatGPT,0.970,0.977,0.973,"[0.943, 0.994]",0.884,69
+"Corrected GT, main-study lenient rule unchanged",lenient,Gemini,0.950,0.949,0.950,"[0.919, 0.986]",0.861,129
+Corrected GT but H08 boundary excluded (reading: no boundary row),strict,Claude,0.983,0.990,0.986,"[0.973, 0.999]",0.896,35
+Corrected GT but H08 boundary excluded (reading: no boundary row),strict,ChatGPT,0.971,0.980,0.975,"[0.950, 0.994]",0.884,64
+Corrected GT but H08 boundary excluded (reading: no boundary row),strict,Gemini,0.952,0.951,0.951,"[0.916, 0.987]",0.860,125
+Corrected GT but H08 boundary excluded (reading: no boundary row),lenient,Claude,0.988,0.995,0.991,"[0.977, 0.999]",0.899,23
+Corrected GT but H08 boundary excluded (reading: no boundary row),lenient,ChatGPT,0.984,0.991,0.987,"[0.972, 0.999]",0.893,33
+Corrected GT but H08 boundary excluded (reading: no boundary row),lenient,Gemini,0.963,0.962,0.962,"[0.931, 0.993]",0.867,97
+"GT exactly as uploaded, scorer unchanged",strict,Claude,0.978,0.985,0.982,"[0.966, 0.995]",0.874,47
+"GT exactly as uploaded, scorer unchanged",strict,ChatGPT,0.966,0.975,0.971,"[0.941, 0.993]",0.863,76
+"GT exactly as uploaded, scorer unchanged",strict,Gemini,0.947,0.946,0.947,"[0.911, 0.984]",0.841,137
+"GT exactly as uploaded, scorer unchanged",lenient,Claude,0.971,0.978,0.975,"[0.949, 0.994]",0.874,65
+"GT exactly as uploaded, scorer unchanged",lenient,ChatGPT,0.968,0.974,0.971,"[0.936, 0.995]",0.868,75
+"GT exactly as uploaded, scorer unchanged",lenient,Gemini,0.946,0.945,0.946,"[0.913, 0.985]",0.844,139

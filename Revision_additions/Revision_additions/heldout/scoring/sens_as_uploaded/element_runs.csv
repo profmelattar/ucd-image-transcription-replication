@@ -1,0 +1,1285 @@
+model,diagram,type,index,element,runs_found
+claude,H01,Actor,0,user,3
+claude,H01,Bidirectional association,0,user | login and logout,3
+claude,H01,Bidirectional association,1,user | create profile,3
+claude,H01,Bidirectional association,2,user | ask or answer in general discussion,3
+claude,H01,Bidirectional association,3,user | ask or answer in field discussion,3
+claude,H01,Bidirectional association,4,user | search expert,3
+claude,H01,Bidirectional association,5,user | privet massage to expert,3
+claude,H01,System boundary,0,yes,3
+claude,H01,Use case,0,login and logout,3
+claude,H01,Use case,1,create profile,3
+claude,H01,Use case,2,ask or answer in general discussion,3
+claude,H01,Use case,3,ask or answer in field discussion,3
+claude,H01,Use case,4,search expert,3
+claude,H01,Use case,5,privet massage to expert,3
+claude,H02,Actor,0,grain transportation,3
+claude,H02,Actor,1,grain vendor,3
+claude,H02,Actor,2,farmer,3
+claude,H02,Actor,3,shipping/receiving department,3
+claude,H02,Actor,4,production engineering/ quality assurance,3
+claude,H02,Actor,5,plant floor,3
+claude,H02,Actor,6,production management,3
+claude,H02,Actor,7,resource management,3
+claude,H02,Bidirectional association,0,grain transportation | receive grain shipment,3
+claude,H02,Bidirectional association,1,grain transportation | ship grain to plant,3
+claude,H02,Bidirectional association,2,grain vendor | ship grain to plant,3
+claude,H02,Bidirectional association,3,grain vendor | prepare grain for shipment,3
+claude,H02,Bidirectional association,4,grain vendor | acquire grain for resale,3
+claude,H02,Bidirectional association,5,grain vendor | request grain shipment,3
+claude,H02,Bidirectional association,6,farmer | acquire grain for resale,3
+claude,H02,Bidirectional association,7,shipping/receiving department | receive grain shipment,3
+claude,H02,Bidirectional association,8,production engineering/ quality assurance | transfer test results to qa,3
+claude,H02,Bidirectional association,9,production engineering/ quality assurance | verify quality of grain,3
+claude,H02,Bidirectional association,10,production engineering/ quality assurance | plan adjustments to production process,3
+claude,H02,Bidirectional association,11,production engineering/ quality assurance | test quality of final product,3
+claude,H02,Bidirectional association,12,plant floor | make product,3
+claude,H02,Bidirectional association,13,production management | plan production,3
+claude,H02,Bidirectional association,14,production management | make product,3
+claude,H02,Bidirectional association,15,resource management | forecast grain needs,3
+claude,H02,Bidirectional association,16,resource management | acquire replacement grain for out of spec lot,3
+claude,H02,Bidirectional association,17,resource management | request grain shipment,3
+claude,H02,Extend,0,plan production→replan production,3
+claude,H02,Include,0,receive grain shipment→unload grain at plant,3
+claude,H02,Include,1,receive grain shipment→transfer test results to qa,3
+claude,H02,Include,2,ship grain to plant→tag shipment with test results,3
+claude,H02,Include,3,ship grain to plant→assign lot # for this shipment,3
+claude,H02,Include,4,ship grain to plant→load grain,3
+claude,H02,Include,5,ship grain to plant→schedule grain shipment to plant,3
+claude,H02,Include,6,verify quality of grain→perform detailed grain analysis,3
+claude,H02,Include,7,verify quality of grain→compare detailed results to basic results,3
+claude,H02,Include,8,verify quality of grain→compare detailed results to standard,3
+claude,H02,Include,9,prepare grain for shipment→perform basic grain analysis,3
+claude,H02,Include,10,plan production→plan adjustments to production process,3
+claude,H02,Include,11,plan production→forecast grain needs,3
+claude,H02,Include,12,make product→use shipped lot in production,3
+claude,H02,Include,13,make product→use adjusted process parameters,3
+claude,H02,Include,14,make product→test quality of final product,3
+claude,H02,Include,15,replan production→reschedule production for product,3
+claude,H02,Include,16,replan production→acquire replacement grain for out of spec lot,3
+claude,H02,Include,17,request grain shipment→declare future grain shipment intent,3
+claude,H02,Note,0,if grain is out of spec,3
+claude,H02,System boundary,0,yes,3
+claude,H02,Use case,0,receive grain shipment,3
+claude,H02,Use case,1,unload grain at plant,3
+claude,H02,Use case,2,transfer test results to qa,3
+claude,H02,Use case,3,tag shipment with test results,3
+claude,H02,Use case,4,assign lot # for this shipment,3
+claude,H02,Use case,5,load grain,3
+claude,H02,Use case,6,schedule grain shipment to plant,3
+claude,H02,Use case,7,ship grain to plant,3
+claude,H02,Use case,8,perform detailed grain analysis,3
+claude,H02,Use case,9,compare detailed results to basic results,3
+claude,H02,Use case,10,compare detailed results to standard,3
+claude,H02,Use case,11,verify quality of grain,3
+claude,H02,Use case,12,plan adjustments to production process,3
+claude,H02,Use case,13,perform basic grain analysis,3
+claude,H02,Use case,14,prepare grain for shipment,3
+claude,H02,Use case,15,plan production,3
+claude,H02,Use case,16,use shipped lot in production,3
+claude,H02,Use case,17,use adjusted process parameters,3
+claude,H02,Use case,18,test quality of final product,3
+claude,H02,Use case,19,make product,3
+claude,H02,Use case,20,forecast grain needs,3
+claude,H02,Use case,21,replan production,3
+claude,H02,Use case,22,reschedule production for product,3
+claude,H02,Use case,23,acquire replacement grain for out of spec lot,3
+claude,H02,Use case,24,acquire grain for resale,3
+claude,H02,Use case,25,declare future grain shipment intent,3
+claude,H02,Use case,26,request grain shipment,3
+claude,H03,Actor,0,reviewer,3
+claude,H03,Actor,1,user,3
+claude,H03,Bidirectional association,0,reviewer | evaluate content,3
+claude,H03,Bidirectional association,1,user | modify content,3
+claude,H03,Bidirectional association,2,user | read content,3
+claude,H03,Include,0,evaluate content→authentication,3
+claude,H03,Include,1,modify content→authentication,3
+claude,H03,Include,2,read content→authentication,3
+claude,H03,System boundary,0,no,3
+claude,H03,Use case,0,evaluate content,3
+claude,H03,Use case,1,modify content,3
+claude,H03,Use case,2,authentication,3
+claude,H03,Use case,3,read content,3
+claude,H04,Actor,0,administrator,3
+claude,H04,Directed association,0,administrator | create new user,3
+claude,H04,Directed association,1,administrator | modify existing user,3
+claude,H04,Directed association,2,administrator | create new course,3
+claude,H04,Directed association,3,administrator | modify existing course,3
+claude,H04,Directed association,4,administrator | view examination,3
+claude,H04,Directed association,5,administrator | view result,3
+claude,H04,System boundary,0,no,3
+claude,H04,Use case,0,create new user,3
+claude,H04,Use case,1,modify existing user,3
+claude,H04,Use case,2,create new course,3
+claude,H04,Use case,3,modify existing course,3
+claude,H04,Use case,4,view examination,3
+claude,H04,Use case,5,view result,3
+claude,H05,Actor,0,teacher,3
+claude,H05,Actor,1,student,3
+claude,H05,Bidirectional association,0,teacher | create tutoring resouses,3
+claude,H05,Bidirectional association,1,teacher | manage assignments,3
+claude,H05,Bidirectional association,2,teacher | communicate,3
+claude,H05,Bidirectional association,3,student | download/use tutoring resources,3
+claude,H05,Bidirectional association,4,student | do aassignments,3
+claude,H05,Bidirectional association,5,student | communicate,3
+claude,H05,Include,0,communicate→use discussion forum,3
+claude,H05,Include,1,communicate→use module webpage,3
+claude,H05,Include,2,communicate→use newsgroups,3
+claude,H05,Include,3,communicate→use email,3
+claude,H05,System boundary,0,yes,3
+claude,H05,Use case,0,create tutoring resouses,3
+claude,H05,Use case,1,download/use tutoring resources,3
+claude,H05,Use case,2,manage assignments,3
+claude,H05,Use case,3,do aassignments,3
+claude,H05,Use case,4,communicate,3
+claude,H05,Use case,5,use discussion forum,3
+claude,H05,Use case,6,use module webpage,3
+claude,H05,Use case,7,use newsgroups,3
+claude,H05,Use case,8,use email,3
+claude,H06,Actor,0,librarian,3
+claude,H06,Directed association,0,librarian | interact with librarian application,3
+claude,H06,Extend,0,handle gold memberships→renew loan,3
+claude,H06,Extension point,0,collect fine | renew loan,3
+claude,H06,Extension point,1,unable to renew | renew loan,3
+claude,H06,Extension point,2,after collect fine | renew loan,3
+claude,H06,Extension point,3,verify reservation | renew loan,3
+claude,H06,Extension point,4,renew loan | renew loan,3
+claude,H06,Include,0,interact with librarian application→manage borrows,3
+claude,H06,Include,1,manage borrows→borrow loan copy,3
+claude,H06,Include,2,manage borrows→renew loan,3
+claude,H06,Include,3,borrow loan copy→collect total fine,3
+claude,H06,Include,4,borrow loan copy→collect partial fine,3
+claude,H06,Include,5,renew loan→collect partial fine,3
+claude,H06,Include,6,handle gold memberships→collect partial fine,3
+claude,H06,Note,0,{borrows; cardinality: 0..1},3
+claude,H06,Note,1,{renewloan; cardinality: 0..1},3
+claude,H06,Note,2,{renew loan collect partial fine; cardinality: 0..1},3
+claude,H06,Note,3,extension: handle renew loan cond.: (member type=gold member) e. fragment: handle collect fine before collect fine e. fragment: handle borrow rule before verify reservation,3
+claude,H06,Note,4,{handle gold memberships; cardinality: 0..1},3
+claude,H06,Note,5,{collect fine; cardinality: 1..1},3
+claude,H06,System boundary,0,no,3
+claude,H06,Use case,0,interact with librarian application,3
+claude,H06,Use case,1,manage borrows,3
+claude,H06,Use case,2,borrow loan copy,3
+claude,H06,Use case,3,renew loan,3
+claude,H06,Use case,4,collect total fine,3
+claude,H06,Use case,5,collect partial fine,3
+claude,H06,Use case,6,handle gold memberships,3
+claude,H07,Actor,0,manager manufacturing,3
+claude,H07,Actor,1,staff manufacturing,3
+claude,H07,Bidirectional association,0,manager manufacturing | make a manufacturing order,3
+claude,H07,Bidirectional association,1,manager manufacturing | print production order report,3
+claude,H07,Bidirectional association,2,manager manufacturing | see the order planning,3
+claude,H07,Bidirectional association,3,manager manufacturing | see the work order analysis,3
+claude,H07,Bidirectional association,4,staff manufacturing | make a data product,3
+claude,H07,Bidirectional association,5,staff manufacturing | make a data bill of material,3
+claude,H07,Bidirectional association,6,staff manufacturing | make a data work center,3
+claude,H07,Bidirectional association,7,staff manufacturing | make a data routing,3
+claude,H07,Bidirectional association,8,staff manufacturing | print manufacturing order,3
+claude,H07,Bidirectional association,9,staff manufacturing | operate work order,3
+claude,H07,Include,0,make a manufacturing order→print production order report,3
+claude,H07,Include,1,make a manufacturing order→print manufacturing order,3
+claude,H07,System boundary,0,no,3
+claude,H07,Use case,0,make a manufacturing order,3
+claude,H07,Use case,1,print production order report,3
+claude,H07,Use case,2,see the order planning,3
+claude,H07,Use case,3,see the work order analysis,3
+claude,H07,Use case,4,make a data product,3
+claude,H07,Use case,5,make a data bill of material,3
+claude,H07,Use case,6,make a data work center,3
+claude,H07,Use case,7,make a data routing,3
+claude,H07,Use case,8,print manufacturing order,3
+claude,H07,Use case,9,operate work order,3
+claude,H08,Actor,0,user,3
+claude,H08,Directed association,0,user | login,3
+claude,H08,Directed association,1,user | display student data,3
+claude,H08,Directed association,2,"user | load values for organization participate, num of days, absence per semester, and cgpa",3
+claude,H08,Directed association,3,user | predict gpa value,3
+claude,H08,Directed association,4,user | display predicted gpa value,3
+claude,H08,Directed association,5,user | logout,3
+claude,H08,Use case,0,login,3
+claude,H08,Use case,1,display student data,3
+claude,H08,Use case,2,"load values for organization participate, num of days, absence per semester, and cgpa",3
+claude,H08,Use case,3,predict gpa value,3
+claude,H08,Use case,4,display predicted gpa value,3
+claude,H08,Use case,5,logout,3
+claude,H09,Actor,0,patient,3
+claude,H09,Actor,1,donor,3
+claude,H09,Actor,2,admin,3
+claude,H09,Directed association,0,patient | view educational material,3
+claude,H09,Directed association,1,patient | make request,3
+claude,H09,Directed association,2,patient | match compatible blood,3
+claude,H09,Directed association,3,patient | view profile,3
+claude,H09,Directed association,4,patient | view reminders & follow ups,3
+claude,H09,Directed association,5,patient | login,3
+claude,H09,Directed association,6,patient | logout,3
+claude,H09,Directed association,7,patient | search,3
+claude,H09,Directed association,8,donor | make request,3
+claude,H09,Directed association,9,donor | view requests,3
+claude,H09,Directed association,10,donor | view profile,3
+claude,H09,Directed association,11,donor | login,3
+claude,H09,Directed association,12,donor | logout,3
+claude,H09,Directed association,13,donor | search,3
+claude,H09,Directed association,14,donor | manage communication methods,3
+claude,H09,Directed association,15,donor | customize donor portal,3
+claude,H09,Directed association,16,admin | view profile,3
+claude,H09,Directed association,17,admin | login,3
+claude,H09,Directed association,18,admin | logout,3
+claude,H09,Directed association,19,admin | search,3
+claude,H09,Directed association,20,admin | send message,3
+claude,H09,Directed association,21,admin | aprove donor account,3
+claude,H09,Directed association,22,admin | add donor,3
+claude,H09,Directed association,23,admin | manage account,3
+claude,H09,Extend,0,view profile→update profile,2
+claude,H09,Extend,1,delete user→manage account,3
+claude,H09,Extend,2,block user→manage account,3
+claude,H09,Include,0,registration→login,3
+claude,H09,System boundary,0,yes,3
+claude,H09,Use case,0,view educational material,3
+claude,H09,Use case,1,make request,3
+claude,H09,Use case,2,view requests,3
+claude,H09,Use case,3,match compatible blood,3
+claude,H09,Use case,4,update profile,3
+claude,H09,Use case,5,view profile,3
+claude,H09,Use case,6,registration,3
+claude,H09,Use case,7,view reminders & follow ups,3
+claude,H09,Use case,8,login,3
+claude,H09,Use case,9,logout,3
+claude,H09,Use case,10,search,3
+claude,H09,Use case,11,manage communication methods,3
+claude,H09,Use case,12,customize donor portal,3
+claude,H09,Use case,13,send message,3
+claude,H09,Use case,14,delete user,3
+claude,H09,Use case,15,aprove donor account,3
+claude,H09,Use case,16,block user,3
+claude,H09,Use case,17,add donor,3
+claude,H09,Use case,18,manage account,3
+claude,H10,Actor,0,users,3
+claude,H10,Actor,1,members,3
+claude,H10,Bidirectional association,0,users | sign up,3
+claude,H10,Bidirectional association,1,members | sign in,3
+claude,H10,Bidirectional association,2,members | open social interface,3
+claude,H10,Bidirectional association,3,members | open quest interface,3
+claude,H10,Bidirectional association,4,members | open wallet interface,3
+claude,H10,Bidirectional association,5,members | open setting interface,3
+claude,H10,Extend,0,create party→open social interface,3
+claude,H10,Extend,1,view inbox→open social interface,3
+claude,H10,Extend,2,view my profile→open social interface,3
+claude,H10,Extend,3,view friend list→open social interface,3
+claude,H10,Extend,4,view quest list→open quest interface,3
+claude,H10,Extend,5,view my quest→open quest interface,3
+claude,H10,Extend,6,view my history→open quest interface,3
+claude,H10,Extend,7,view quest-done stats→open wallet interface,3
+claude,H10,Extend,8,view shop→open wallet interface,3
+claude,H10,Extend,9,view bag (voucher/gift)→open wallet interface,3
+claude,H10,Extend,10,change view mode→open setting interface,3
+claude,H10,Extend,11,toggle invisible→open setting interface,3
+claude,H10,Extend,12,toggle trackable→open setting interface,3
+claude,H10,System boundary,0,yes,3
+claude,H10,Use case,0,sign up,3
+claude,H10,Use case,1,sign in,3
+claude,H10,Use case,2,open social interface,3
+claude,H10,Use case,3,create party,3
+claude,H10,Use case,4,view inbox,3
+claude,H10,Use case,5,view my profile,3
+claude,H10,Use case,6,view friend list,3
+claude,H10,Use case,7,open quest interface,3
+claude,H10,Use case,8,view quest list,3
+claude,H10,Use case,9,view my quest,3
+claude,H10,Use case,10,view my history,3
+claude,H10,Use case,11,open wallet interface,3
+claude,H10,Use case,12,view quest-done stats,3
+claude,H10,Use case,13,view shop,3
+claude,H10,Use case,14,view bag,0
+claude,H10,Use case,15,open setting interface,3
+claude,H10,Use case,16,change view mode,3
+claude,H10,Use case,17,toggle invisible,3
+claude,H10,Use case,18,toggle trackable,3
+claude,H11,Actor,0,resident,3
+claude,H11,Actor,1,relative,3
+claude,H11,Actor,2,personnel,3
+claude,H11,Actor,3,nurse,3
+claude,H11,Actor,4,carer,3
+claude,H11,Actor,5,doctor,3
+claude,H11,Actor,6,authentication service,3
+claude,H11,Actor,7,database,3
+claude,H11,Actor generalization,0,nurse→personnel,3
+claude,H11,Actor generalization,1,carer→personnel,3
+claude,H11,Actor generalization,2,doctor→personnel,3
+claude,H11,Bidirectional association,0,resident | monitor device,3
+claude,H11,Bidirectional association,1,resident | manage alert,3
+claude,H11,Bidirectional association,2,resident | manage record,3
+claude,H11,Bidirectional association,3,relative | manage record,3
+claude,H11,Bidirectional association,4,personnel | monitor device,3
+claude,H11,Bidirectional association,5,personnel | manage alert,3
+claude,H11,Bidirectional association,6,personnel | manage record,3
+claude,H11,Bidirectional association,7,authentication service | manage record,3
+claude,H11,Bidirectional association,8,database | manage record,3
+claude,H11,Include,0,monitor device→manage alert,3
+claude,H11,Include,1,manage alert→manage record,3
+claude,H11,System boundary,0,yes,3
+claude,H11,Use case,0,monitor device,3
+claude,H11,Use case,1,manage alert,3
+claude,H11,Use case,2,manage record,3
+claude,H12,Actor,0,coordinator,3
+claude,H12,Actor,1,collaborator,3
+claude,H12,Actor,2,financial technician,3
+claude,H12,Actor,3,project manager,3
+claude,H12,Bidirectional association,0,coordinator | create the application of the project,0
+claude,H12,Bidirectional association,1,coordinator | manage team,3
+claude,H12,Bidirectional association,2,coordinator | create the project,0
+claude,H12,Bidirectional association,3,coordinator | view statistics,3
+claude,H12,Bidirectional association,4,collaborator | enter data of project tasks,3
+claude,H12,Bidirectional association,5,financial technician | manage application for incentive payment,3
+claude,H12,Bidirectional association,6,financial technician | add application for incentive payment,3
+claude,H12,Bidirectional association,7,project manager | view statistics,3
+claude,H12,Bidirectional association,8,project manager | view portfolio project,3
+claude,H12,Bidirectional association,9,project manager | manages the project,3
+claude,H12,Bidirectional association,10,project manager | schedule meetings,3
+claude,H12,Directed association,0,appoint the project manager | project manager,0
+claude,H12,Directed association,1,collaborator | generate alerts,3
+claude,H12,Extend,0,generate alerts→define the project team,3
+claude,H12,Extend,1,reserve meeting room→schedule meetings,3
+claude,H12,Extend,2,reserve car→schedule meetings,3
+claude,H12,Extension point,0,generate alerts | define the project team,3
+claude,H12,Extension point,1,reserve meeting room | schedule meetings,3
+claude,H12,Extension point,2,reserve car | schedule meetings,3
+claude,H12,Include,0,create the project (phase 2)→appoint the project manager,3
+claude,H12,System boundary,0,yes,3
+claude,H12,UC generalization,0,scheduling of tasks→create the application of the project,3
+claude,H12,UC generalization,1,define the project team→create the application of the project,3
+claude,H12,Use case,0,create the application of the project,0
+claude,H12,Use case,1,scheduling of tasks,3
+claude,H12,Use case,2,define the project team,3
+claude,H12,Use case,3,manage team,3
+claude,H12,Use case,4,generate alerts,3
+claude,H12,Use case,5,create the project,0
+claude,H12,Use case,6,appoint the project manager,3
+claude,H12,Use case,7,enter data of project tasks,3
+claude,H12,Use case,8,view statistics,3
+claude,H12,Use case,9,view portfolio project,3
+claude,H12,Use case,10,manages the project,3
+claude,H12,Use case,11,reserve meeting room,3
+claude,H12,Use case,12,reserve car,3
+claude,H12,Use case,13,schedule meetings,3
+claude,H12,Use case,14,add application for incentive payment,3
+claude,H12,Use case,15,manage application for incentive payment,3
+claude,H13,Actor,0,user,3
+claude,H13,Actor,1,administrator,3
+claude,H13,Actor,2,teacher,3
+claude,H13,Actor generalization,0,teacher→user,3
+claude,H13,Actor generalization,1,administrator→teacher,3
+claude,H13,Bidirectional association,0,user | sign in,3
+claude,H13,Bidirectional association,1,user | keep user,3
+claude,H13,Bidirectional association,2,user | select case study,3
+claude,H13,Bidirectional association,3,administrator | keep acess level,3
+claude,H13,Bidirectional association,4,teacher | manage case study,3
+claude,H13,Bidirectional association,5,teacher | manage images,3
+claude,H13,Note,0,join the system and select the case study to respond,3
+claude,H13,Note,1,responsible for administration of the system and assistance to users,3
+claude,H13,Note,2,provides material for case studies,3
+claude,H13,System boundary,0,yes,3
+claude,H13,Use case,0,sign in,3
+claude,H13,Use case,1,keep user,3
+claude,H13,Use case,2,select case study,3
+claude,H13,Use case,3,keep acess level,3
+claude,H13,Use case,4,manage case study,3
+claude,H13,Use case,5,manage images,3
+claude,H14,Actor,0,system administrator,3
+claude,H14,Directed association,0,system administrator | login,3
+claude,H14,Directed association,1,system administrator | add/delete thesis,3
+claude,H14,Directed association,2,system administrator | add/delete supervisor,3
+claude,H14,Directed association,3,system administrator | add/delete user,3
+claude,H14,Directed association,4,system administrator | search thesis title,3
+claude,H14,Directed association,5,system administrator | reset password,3
+claude,H14,Directed association,6,system administrator | logout,3
+claude,H14,System boundary,0,no,3
+claude,H14,Use case,0,login,3
+claude,H14,Use case,1,add/delete thesis,3
+claude,H14,Use case,2,add/delete supervisor,3
+claude,H14,Use case,3,add/delete user,3
+claude,H14,Use case,4,search thesis title,3
+claude,H14,Use case,5,reset password,3
+claude,H14,Use case,6,logout,3
+claude,H15,Actor,0,user,3
+claude,H15,Actor,1,nurse,3
+claude,H15,Actor,2,doctor,3
+claude,H15,Actor,3,patient,3
+claude,H15,Actor generalization,0,nurse→user,3
+claude,H15,Actor generalization,1,doctor→user,3
+claude,H15,Bidirectional association,0,user | log in,3
+claude,H15,Bidirectional association,1,user | admit patient,3
+claude,H15,Bidirectional association,2,user | silence alarm,3
+claude,H15,Bidirectional association,3,user | discharge patient,3
+claude,H15,Bidirectional association,4,patient | admit patient,3
+claude,H15,Bidirectional association,5,patient | discharge patient,3
+claude,H15,Extend,0,log in secure→log in,3
+claude,H15,Extension point,0,card inserted: | log in,0
+claude,H15,Extension point,1,pin entered: | log in,0
+claude,H15,Include,0,admit patient→log out,3
+claude,H15,Include,1,silence alarm→log out,3
+claude,H15,Include,2,discharge patient→log out,3
+claude,H15,System boundary,0,no,3
+claude,H15,UC generalization,0,system security is high,0
+claude,H15,Use case,0,log in,3
+claude,H15,Use case,1,log in secure,3
+claude,H15,Use case,2,admit patient,3
+claude,H15,Use case,3,log out,3
+claude,H15,Use case,4,silence alarm,3
+claude,H15,Use case,5,discharge patient,3
+gemini,H01,Actor,0,user,3
+gemini,H01,Bidirectional association,0,user | login and logout,3
+gemini,H01,Bidirectional association,1,user | create profile,3
+gemini,H01,Bidirectional association,2,user | ask or answer in general discussion,3
+gemini,H01,Bidirectional association,3,user | ask or answer in field discussion,3
+gemini,H01,Bidirectional association,4,user | search expert,3
+gemini,H01,Bidirectional association,5,user | privet massage to expert,3
+gemini,H01,System boundary,0,yes,3
+gemini,H01,Use case,0,login and logout,3
+gemini,H01,Use case,1,create profile,3
+gemini,H01,Use case,2,ask or answer in general discussion,3
+gemini,H01,Use case,3,ask or answer in field discussion,3
+gemini,H01,Use case,4,search expert,3
+gemini,H01,Use case,5,privet massage to expert,3
+gemini,H02,Actor,0,grain transportation,3
+gemini,H02,Actor,1,grain vendor,3
+gemini,H02,Actor,2,farmer,3
+gemini,H02,Actor,3,shipping/receiving department,3
+gemini,H02,Actor,4,production engineering/ quality assurance,3
+gemini,H02,Actor,5,plant floor,3
+gemini,H02,Actor,6,production management,3
+gemini,H02,Actor,7,resource management,3
+gemini,H02,Bidirectional association,0,grain transportation | receive grain shipment,3
+gemini,H02,Bidirectional association,1,grain transportation | ship grain to plant,0
+gemini,H02,Bidirectional association,2,grain vendor | ship grain to plant,1
+gemini,H02,Bidirectional association,3,grain vendor | prepare grain for shipment,3
+gemini,H02,Bidirectional association,4,grain vendor | acquire grain for resale,1
+gemini,H02,Bidirectional association,5,grain vendor | request grain shipment,0
+gemini,H02,Bidirectional association,6,farmer | acquire grain for resale,3
+gemini,H02,Bidirectional association,7,shipping/receiving department | receive grain shipment,3
+gemini,H02,Bidirectional association,8,production engineering/ quality assurance | transfer test results to qa,1
+gemini,H02,Bidirectional association,9,production engineering/ quality assurance | verify quality of grain,3
+gemini,H02,Bidirectional association,10,production engineering/ quality assurance | plan adjustments to production process,3
+gemini,H02,Bidirectional association,11,production engineering/ quality assurance | test quality of final product,1
+gemini,H02,Bidirectional association,12,plant floor | make product,3
+gemini,H02,Bidirectional association,13,production management | plan production,3
+gemini,H02,Bidirectional association,14,production management | make product,1
+gemini,H02,Bidirectional association,15,resource management | forecast grain needs,1
+gemini,H02,Bidirectional association,16,resource management | acquire replacement grain for out of spec lot,2
+gemini,H02,Bidirectional association,17,resource management | request grain shipment,3
+gemini,H02,Extend,0,plan production→replan production,0
+gemini,H02,Include,0,receive grain shipment→unload grain at plant,3
+gemini,H02,Include,1,receive grain shipment→transfer test results to qa,3
+gemini,H02,Include,2,ship grain to plant→tag shipment with test results,2
+gemini,H02,Include,3,ship grain to plant→assign lot # for this shipment,3
+gemini,H02,Include,4,ship grain to plant→load grain,3
+gemini,H02,Include,5,ship grain to plant→schedule grain shipment to plant,2
+gemini,H02,Include,6,verify quality of grain→perform detailed grain analysis,3
+gemini,H02,Include,7,verify quality of grain→compare detailed results to basic results,3
+gemini,H02,Include,8,verify quality of grain→compare detailed results to standard,3
+gemini,H02,Include,9,prepare grain for shipment→perform basic grain analysis,2
+gemini,H02,Include,10,plan production→plan adjustments to production process,1
+gemini,H02,Include,11,plan production→forecast grain needs,2
+gemini,H02,Include,12,make product→use shipped lot in production,3
+gemini,H02,Include,13,make product→use adjusted process parameters,3
+gemini,H02,Include,14,make product→test quality of final product,3
+gemini,H02,Include,15,replan production→reschedule production for product,3
+gemini,H02,Include,16,replan production→acquire replacement grain for out of spec lot,3
+gemini,H02,Include,17,request grain shipment→declare future grain shipment intent,3
+gemini,H02,Note,0,if grain is out of spec,3
+gemini,H02,System boundary,0,yes,3
+gemini,H02,Use case,0,receive grain shipment,3
+gemini,H02,Use case,1,unload grain at plant,3
+gemini,H02,Use case,2,transfer test results to qa,3
+gemini,H02,Use case,3,tag shipment with test results,3
+gemini,H02,Use case,4,assign lot # for this shipment,3
+gemini,H02,Use case,5,load grain,3
+gemini,H02,Use case,6,schedule grain shipment to plant,3
+gemini,H02,Use case,7,ship grain to plant,3
+gemini,H02,Use case,8,perform detailed grain analysis,3
+gemini,H02,Use case,9,compare detailed results to basic results,3
+gemini,H02,Use case,10,compare detailed results to standard,3
+gemini,H02,Use case,11,verify quality of grain,3
+gemini,H02,Use case,12,plan adjustments to production process,3
+gemini,H02,Use case,13,perform basic grain analysis,3
+gemini,H02,Use case,14,prepare grain for shipment,3
+gemini,H02,Use case,15,plan production,3
+gemini,H02,Use case,16,use shipped lot in production,3
+gemini,H02,Use case,17,use adjusted process parameters,3
+gemini,H02,Use case,18,test quality of final product,3
+gemini,H02,Use case,19,make product,3
+gemini,H02,Use case,20,forecast grain needs,3
+gemini,H02,Use case,21,replan production,3
+gemini,H02,Use case,22,reschedule production for product,3
+gemini,H02,Use case,23,acquire replacement grain for out of spec lot,3
+gemini,H02,Use case,24,acquire grain for resale,3
+gemini,H02,Use case,25,declare future grain shipment intent,3
+gemini,H02,Use case,26,request grain shipment,3
+gemini,H03,Actor,0,reviewer,3
+gemini,H03,Actor,1,user,3
+gemini,H03,Bidirectional association,0,reviewer | evaluate content,3
+gemini,H03,Bidirectional association,1,user | modify content,3
+gemini,H03,Bidirectional association,2,user | read content,3
+gemini,H03,Include,0,evaluate content→authentication,3
+gemini,H03,Include,1,modify content→authentication,3
+gemini,H03,Include,2,read content→authentication,3
+gemini,H03,System boundary,0,no,3
+gemini,H03,Use case,0,evaluate content,3
+gemini,H03,Use case,1,modify content,3
+gemini,H03,Use case,2,authentication,3
+gemini,H03,Use case,3,read content,3
+gemini,H04,Actor,0,administrator,3
+gemini,H04,Directed association,0,administrator | create new user,3
+gemini,H04,Directed association,1,administrator | modify existing user,3
+gemini,H04,Directed association,2,administrator | create new course,3
+gemini,H04,Directed association,3,administrator | modify existing course,3
+gemini,H04,Directed association,4,administrator | view examination,3
+gemini,H04,Directed association,5,administrator | view result,3
+gemini,H04,System boundary,0,no,3
+gemini,H04,Use case,0,create new user,3
+gemini,H04,Use case,1,modify existing user,3
+gemini,H04,Use case,2,create new course,3
+gemini,H04,Use case,3,modify existing course,3
+gemini,H04,Use case,4,view examination,3
+gemini,H04,Use case,5,view result,3
+gemini,H05,Actor,0,teacher,3
+gemini,H05,Actor,1,student,3
+gemini,H05,Bidirectional association,0,teacher | create tutoring resouses,3
+gemini,H05,Bidirectional association,1,teacher | manage assignments,3
+gemini,H05,Bidirectional association,2,teacher | communicate,3
+gemini,H05,Bidirectional association,3,student | download/use tutoring resources,3
+gemini,H05,Bidirectional association,4,student | do aassignments,3
+gemini,H05,Bidirectional association,5,student | communicate,3
+gemini,H05,Include,0,communicate→use discussion forum,3
+gemini,H05,Include,1,communicate→use module webpage,3
+gemini,H05,Include,2,communicate→use newsgroups,3
+gemini,H05,Include,3,communicate→use email,3
+gemini,H05,System boundary,0,yes,3
+gemini,H05,Use case,0,create tutoring resouses,3
+gemini,H05,Use case,1,download/use tutoring resources,3
+gemini,H05,Use case,2,manage assignments,3
+gemini,H05,Use case,3,do aassignments,3
+gemini,H05,Use case,4,communicate,3
+gemini,H05,Use case,5,use discussion forum,3
+gemini,H05,Use case,6,use module webpage,3
+gemini,H05,Use case,7,use newsgroups,3
+gemini,H05,Use case,8,use email,3
+gemini,H06,Actor,0,librarian,3
+gemini,H06,Directed association,0,librarian | interact with librarian application,3
+gemini,H06,Extend,0,handle gold memberships→renew loan,3
+gemini,H06,Extension point,0,collect fine | renew loan,3
+gemini,H06,Extension point,1,unable to renew | renew loan,3
+gemini,H06,Extension point,2,after collect fine | renew loan,3
+gemini,H06,Extension point,3,verify reservation | renew loan,3
+gemini,H06,Extension point,4,renew loan | renew loan,3
+gemini,H06,Include,0,interact with librarian application→manage borrows,3
+gemini,H06,Include,1,manage borrows→borrow loan copy,3
+gemini,H06,Include,2,manage borrows→renew loan,3
+gemini,H06,Include,3,borrow loan copy→collect total fine,3
+gemini,H06,Include,4,borrow loan copy→collect partial fine,3
+gemini,H06,Include,5,renew loan→collect partial fine,3
+gemini,H06,Include,6,handle gold memberships→collect partial fine,3
+gemini,H06,Note,0,{borrows; cardinality: 0..1},3
+gemini,H06,Note,1,{renewloan; cardinality: 0..1},3
+gemini,H06,Note,2,{renew loan collect partial fine; cardinality: 0..1},3
+gemini,H06,Note,3,extension: handle renew loan cond.: (member type=gold member) e. fragment: handle collect fine before collect fine e. fragment: handle borrow rule before verify reservation,3
+gemini,H06,Note,4,{handle gold memberships; cardinality: 0..1},3
+gemini,H06,Note,5,{collect fine; cardinality: 1..1},3
+gemini,H06,System boundary,0,no,3
+gemini,H06,Use case,0,interact with librarian application,3
+gemini,H06,Use case,1,manage borrows,3
+gemini,H06,Use case,2,borrow loan copy,3
+gemini,H06,Use case,3,renew loan,3
+gemini,H06,Use case,4,collect total fine,3
+gemini,H06,Use case,5,collect partial fine,3
+gemini,H06,Use case,6,handle gold memberships,3
+gemini,H07,Actor,0,manager manufacturing,3
+gemini,H07,Actor,1,staff manufacturing,3
+gemini,H07,Bidirectional association,0,manager manufacturing | make a manufacturing order,3
+gemini,H07,Bidirectional association,1,manager manufacturing | print production order report,3
+gemini,H07,Bidirectional association,2,manager manufacturing | see the order planning,3
+gemini,H07,Bidirectional association,3,manager manufacturing | see the work order analysis,3
+gemini,H07,Bidirectional association,4,staff manufacturing | make a data product,3
+gemini,H07,Bidirectional association,5,staff manufacturing | make a data bill of material,3
+gemini,H07,Bidirectional association,6,staff manufacturing | make a data work center,3
+gemini,H07,Bidirectional association,7,staff manufacturing | make a data routing,3
+gemini,H07,Bidirectional association,8,staff manufacturing | print manufacturing order,3
+gemini,H07,Bidirectional association,9,staff manufacturing | operate work order,3
+gemini,H07,Include,0,make a manufacturing order→print production order report,3
+gemini,H07,Include,1,make a manufacturing order→print manufacturing order,3
+gemini,H07,System boundary,0,no,3
+gemini,H07,Use case,0,make a manufacturing order,3
+gemini,H07,Use case,1,print production order report,3
+gemini,H07,Use case,2,see the order planning,3
+gemini,H07,Use case,3,see the work order analysis,3
+gemini,H07,Use case,4,make a data product,3
+gemini,H07,Use case,5,make a data bill of material,3
+gemini,H07,Use case,6,make a data work center,3
+gemini,H07,Use case,7,make a data routing,3
+gemini,H07,Use case,8,print manufacturing order,3
+gemini,H07,Use case,9,operate work order,3
+gemini,H08,Actor,0,user,3
+gemini,H08,Directed association,0,user | login,3
+gemini,H08,Directed association,1,user | display student data,3
+gemini,H08,Directed association,2,"user | load values for organization participate, num of days, absence per semester, and cgpa",3
+gemini,H08,Directed association,3,user | predict gpa value,3
+gemini,H08,Directed association,4,user | display predicted gpa value,3
+gemini,H08,Directed association,5,user | logout,3
+gemini,H08,Use case,0,login,3
+gemini,H08,Use case,1,display student data,3
+gemini,H08,Use case,2,"load values for organization participate, num of days, absence per semester, and cgpa",3
+gemini,H08,Use case,3,predict gpa value,3
+gemini,H08,Use case,4,display predicted gpa value,3
+gemini,H08,Use case,5,logout,3
+gemini,H09,Actor,0,patient,3
+gemini,H09,Actor,1,donor,3
+gemini,H09,Actor,2,admin,3
+gemini,H09,Directed association,0,patient | view educational material,3
+gemini,H09,Directed association,1,patient | make request,3
+gemini,H09,Directed association,2,patient | match compatible blood,3
+gemini,H09,Directed association,3,patient | view profile,2
+gemini,H09,Directed association,4,patient | view reminders & follow ups,3
+gemini,H09,Directed association,5,patient | login,3
+gemini,H09,Directed association,6,patient | logout,3
+gemini,H09,Directed association,7,patient | search,2
+gemini,H09,Directed association,8,donor | make request,2
+gemini,H09,Directed association,9,donor | view requests,3
+gemini,H09,Directed association,10,donor | view profile,3
+gemini,H09,Directed association,11,donor | login,3
+gemini,H09,Directed association,12,donor | logout,3
+gemini,H09,Directed association,13,donor | search,3
+gemini,H09,Directed association,14,donor | manage communication methods,3
+gemini,H09,Directed association,15,donor | customize donor portal,3
+gemini,H09,Directed association,16,admin | view profile,1
+gemini,H09,Directed association,17,admin | login,3
+gemini,H09,Directed association,18,admin | logout,3
+gemini,H09,Directed association,19,admin | search,3
+gemini,H09,Directed association,20,admin | send message,3
+gemini,H09,Directed association,21,admin | aprove donor account,3
+gemini,H09,Directed association,22,admin | add donor,3
+gemini,H09,Directed association,23,admin | manage account,3
+gemini,H09,Extend,0,view profile→update profile,0
+gemini,H09,Extend,1,delete user→manage account,3
+gemini,H09,Extend,2,block user→manage account,3
+gemini,H09,Include,0,registration→login,3
+gemini,H09,System boundary,0,yes,3
+gemini,H09,Use case,0,view educational material,3
+gemini,H09,Use case,1,make request,3
+gemini,H09,Use case,2,view requests,3
+gemini,H09,Use case,3,match compatible blood,3
+gemini,H09,Use case,4,update profile,3
+gemini,H09,Use case,5,view profile,3
+gemini,H09,Use case,6,registration,3
+gemini,H09,Use case,7,view reminders & follow ups,3
+gemini,H09,Use case,8,login,3
+gemini,H09,Use case,9,logout,3
+gemini,H09,Use case,10,search,3
+gemini,H09,Use case,11,manage communication methods,3
+gemini,H09,Use case,12,customize donor portal,3
+gemini,H09,Use case,13,send message,3
+gemini,H09,Use case,14,delete user,3
+gemini,H09,Use case,15,aprove donor account,3
+gemini,H09,Use case,16,block user,3
+gemini,H09,Use case,17,add donor,3
+gemini,H09,Use case,18,manage account,3
+gemini,H10,Actor,0,users,3
+gemini,H10,Actor,1,members,3
+gemini,H10,Bidirectional association,0,users | sign up,3
+gemini,H10,Bidirectional association,1,members | sign in,3
+gemini,H10,Bidirectional association,2,members | open social interface,3
+gemini,H10,Bidirectional association,3,members | open quest interface,3
+gemini,H10,Bidirectional association,4,members | open wallet interface,3
+gemini,H10,Bidirectional association,5,members | open setting interface,3
+gemini,H10,Extend,0,create party→open social interface,3
+gemini,H10,Extend,1,view inbox→open social interface,3
+gemini,H10,Extend,2,view my profile→open social interface,3
+gemini,H10,Extend,3,view friend list→open social interface,3
+gemini,H10,Extend,4,view quest list→open quest interface,3
+gemini,H10,Extend,5,view my quest→open quest interface,3
+gemini,H10,Extend,6,view my history→open quest interface,3
+gemini,H10,Extend,7,view quest-done stats→open wallet interface,3
+gemini,H10,Extend,8,view shop→open wallet interface,3
+gemini,H10,Extend,9,view bag (voucher/gift)→open wallet interface,3
+gemini,H10,Extend,10,change view mode→open setting interface,3
+gemini,H10,Extend,11,toggle invisible→open setting interface,3
+gemini,H10,Extend,12,toggle trackable→open setting interface,3
+gemini,H10,System boundary,0,yes,3
+gemini,H10,Use case,0,sign up,3
+gemini,H10,Use case,1,sign in,3
+gemini,H10,Use case,2,open social interface,3
+gemini,H10,Use case,3,create party,3
+gemini,H10,Use case,4,view inbox,3
+gemini,H10,Use case,5,view my profile,3
+gemini,H10,Use case,6,view friend list,3
+gemini,H10,Use case,7,open quest interface,3
+gemini,H10,Use case,8,view quest list,3
+gemini,H10,Use case,9,view my quest,3
+gemini,H10,Use case,10,view my history,3
+gemini,H10,Use case,11,open wallet interface,3
+gemini,H10,Use case,12,view quest-done stats,3
+gemini,H10,Use case,13,view shop,3
+gemini,H10,Use case,14,view bag,0
+gemini,H10,Use case,15,open setting interface,3
+gemini,H10,Use case,16,change view mode,3
+gemini,H10,Use case,17,toggle invisible,3
+gemini,H10,Use case,18,toggle trackable,3
+gemini,H11,Actor,0,resident,3
+gemini,H11,Actor,1,relative,3
+gemini,H11,Actor,2,personnel,3
+gemini,H11,Actor,3,nurse,3
+gemini,H11,Actor,4,carer,3
+gemini,H11,Actor,5,doctor,3
+gemini,H11,Actor,6,authentication service,3
+gemini,H11,Actor,7,database,3
+gemini,H11,Actor generalization,0,nurse→personnel,3
+gemini,H11,Actor generalization,1,carer→personnel,3
+gemini,H11,Actor generalization,2,doctor→personnel,3
+gemini,H11,Bidirectional association,0,resident | monitor device,3
+gemini,H11,Bidirectional association,1,resident | manage alert,3
+gemini,H11,Bidirectional association,2,resident | manage record,3
+gemini,H11,Bidirectional association,3,relative | manage record,3
+gemini,H11,Bidirectional association,4,personnel | monitor device,3
+gemini,H11,Bidirectional association,5,personnel | manage alert,3
+gemini,H11,Bidirectional association,6,personnel | manage record,3
+gemini,H11,Bidirectional association,7,authentication service | manage record,3
+gemini,H11,Bidirectional association,8,database | manage record,3
+gemini,H11,Include,0,monitor device→manage alert,3
+gemini,H11,Include,1,manage alert→manage record,3
+gemini,H11,System boundary,0,yes,3
+gemini,H11,Use case,0,monitor device,3
+gemini,H11,Use case,1,manage alert,3
+gemini,H11,Use case,2,manage record,3
+gemini,H12,Actor,0,coordinator,3
+gemini,H12,Actor,1,collaborator,3
+gemini,H12,Actor,2,financial technician,3
+gemini,H12,Actor,3,project manager,3
+gemini,H12,Bidirectional association,0,coordinator | create the application of the project,0
+gemini,H12,Bidirectional association,1,coordinator | manage team,3
+gemini,H12,Bidirectional association,2,coordinator | create the project,0
+gemini,H12,Bidirectional association,3,coordinator | view statistics,3
+gemini,H12,Bidirectional association,4,collaborator | enter data of project tasks,3
+gemini,H12,Bidirectional association,5,financial technician | manage application for incentive payment,3
+gemini,H12,Bidirectional association,6,financial technician | add application for incentive payment,3
+gemini,H12,Bidirectional association,7,project manager | view statistics,1
+gemini,H12,Bidirectional association,8,project manager | view portfolio project,3
+gemini,H12,Bidirectional association,9,project manager | manages the project,3
+gemini,H12,Bidirectional association,10,project manager | schedule meetings,3
+gemini,H12,Directed association,0,appoint the project manager | project manager,0
+gemini,H12,Directed association,1,collaborator | generate alerts,0
+gemini,H12,Extend,0,generate alerts→define the project team,3
+gemini,H12,Extend,1,reserve meeting room→schedule meetings,3
+gemini,H12,Extend,2,reserve car→schedule meetings,3
+gemini,H12,Extension point,0,generate alerts | define the project team,3
+gemini,H12,Extension point,1,reserve meeting room | schedule meetings,3
+gemini,H12,Extension point,2,reserve car | schedule meetings,3
+gemini,H12,Include,0,create the project (phase 2)→appoint the project manager,3
+gemini,H12,System boundary,0,yes,3
+gemini,H12,UC generalization,0,scheduling of tasks→create the application of the project,3
+gemini,H12,UC generalization,1,define the project team→create the application of the project,3
+gemini,H12,Use case,0,create the application of the project,0
+gemini,H12,Use case,1,scheduling of tasks,3
+gemini,H12,Use case,2,define the project team,3
+gemini,H12,Use case,3,manage team,3
+gemini,H12,Use case,4,generate alerts,3
+gemini,H12,Use case,5,create the project,0
+gemini,H12,Use case,6,appoint the project manager,3
+gemini,H12,Use case,7,enter data of project tasks,3
+gemini,H12,Use case,8,view statistics,3
+gemini,H12,Use case,9,view portfolio project,3
+gemini,H12,Use case,10,manages the project,3
+gemini,H12,Use case,11,reserve meeting room,3
+gemini,H12,Use case,12,reserve car,3
+gemini,H12,Use case,13,schedule meetings,3
+gemini,H12,Use case,14,add application for incentive payment,3
+gemini,H12,Use case,15,manage application for incentive payment,3
+gemini,H13,Actor,0,user,3
+gemini,H13,Actor,1,administrator,3
+gemini,H13,Actor,2,teacher,3
+gemini,H13,Actor generalization,0,teacher→user,3
+gemini,H13,Actor generalization,1,administrator→teacher,3
+gemini,H13,Bidirectional association,0,user | sign in,3
+gemini,H13,Bidirectional association,1,user | keep user,3
+gemini,H13,Bidirectional association,2,user | select case study,3
+gemini,H13,Bidirectional association,3,administrator | keep acess level,3
+gemini,H13,Bidirectional association,4,teacher | manage case study,3
+gemini,H13,Bidirectional association,5,teacher | manage images,3
+gemini,H13,Note,0,join the system and select the case study to respond,3
+gemini,H13,Note,1,responsible for administration of the system and assistance to users,3
+gemini,H13,Note,2,provides material for case studies,3
+gemini,H13,System boundary,0,yes,3
+gemini,H13,Use case,0,sign in,3
+gemini,H13,Use case,1,keep user,3
+gemini,H13,Use case,2,select case study,3
+gemini,H13,Use case,3,keep acess level,3
+gemini,H13,Use case,4,manage case study,3
+gemini,H13,Use case,5,manage images,3
+gemini,H14,Actor,0,system administrator,3
+gemini,H14,Directed association,0,system administrator | login,3
+gemini,H14,Directed association,1,system administrator | add/delete thesis,3
+gemini,H14,Directed association,2,system administrator | add/delete supervisor,3
+gemini,H14,Directed association,3,system administrator | add/delete user,3
+gemini,H14,Directed association,4,system administrator | search thesis title,3
+gemini,H14,Directed association,5,system administrator | reset password,3
+gemini,H14,Directed association,6,system administrator | logout,3
+gemini,H14,System boundary,0,no,3
+gemini,H14,Use case,0,login,3
+gemini,H14,Use case,1,add/delete thesis,3
+gemini,H14,Use case,2,add/delete supervisor,3
+gemini,H14,Use case,3,add/delete user,3
+gemini,H14,Use case,4,search thesis title,3
+gemini,H14,Use case,5,reset password,3
+gemini,H14,Use case,6,logout,3
+gemini,H15,Actor,0,user,3
+gemini,H15,Actor,1,nurse,3
+gemini,H15,Actor,2,doctor,3
+gemini,H15,Actor,3,patient,3
+gemini,H15,Actor generalization,0,nurse→user,3
+gemini,H15,Actor generalization,1,doctor→user,3
+gemini,H15,Bidirectional association,0,user | log in,3
+gemini,H15,Bidirectional association,1,user | admit patient,3
+gemini,H15,Bidirectional association,2,user | silence alarm,3
+gemini,H15,Bidirectional association,3,user | discharge patient,3
+gemini,H15,Bidirectional association,4,patient | admit patient,3
+gemini,H15,Bidirectional association,5,patient | discharge patient,1
+gemini,H15,Extend,0,log in secure→log in,3
+gemini,H15,Extension point,0,card inserted: | log in,0
+gemini,H15,Extension point,1,pin entered: | log in,0
+gemini,H15,Include,0,admit patient→log out,3
+gemini,H15,Include,1,silence alarm→log out,3
+gemini,H15,Include,2,discharge patient→log out,3
+gemini,H15,System boundary,0,no,3
+gemini,H15,UC generalization,0,system security is high,0
+gemini,H15,Use case,0,log in,3
+gemini,H15,Use case,1,log in secure,3
+gemini,H15,Use case,2,admit patient,3
+gemini,H15,Use case,3,log out,3
+gemini,H15,Use case,4,silence alarm,3
+gemini,H15,Use case,5,discharge patient,3
+openai,H01,Actor,0,user,3
+openai,H01,Bidirectional association,0,user | login and logout,3
+openai,H01,Bidirectional association,1,user | create profile,3
+openai,H01,Bidirectional association,2,user | ask or answer in general discussion,3
+openai,H01,Bidirectional association,3,user | ask or answer in field discussion,3
+openai,H01,Bidirectional association,4,user | search expert,3
+openai,H01,Bidirectional association,5,user | privet massage to expert,3
+openai,H01,System boundary,0,yes,3
+openai,H01,Use case,0,login and logout,3
+openai,H01,Use case,1,create profile,3
+openai,H01,Use case,2,ask or answer in general discussion,3
+openai,H01,Use case,3,ask or answer in field discussion,3
+openai,H01,Use case,4,search expert,3
+openai,H01,Use case,5,privet massage to expert,3
+openai,H02,Actor,0,grain transportation,3
+openai,H02,Actor,1,grain vendor,3
+openai,H02,Actor,2,farmer,3
+openai,H02,Actor,3,shipping/receiving department,3
+openai,H02,Actor,4,production engineering/ quality assurance,3
+openai,H02,Actor,5,plant floor,3
+openai,H02,Actor,6,production management,3
+openai,H02,Actor,7,resource management,3
+openai,H02,Bidirectional association,0,grain transportation | receive grain shipment,3
+openai,H02,Bidirectional association,1,grain transportation | ship grain to plant,3
+openai,H02,Bidirectional association,2,grain vendor | ship grain to plant,3
+openai,H02,Bidirectional association,3,grain vendor | prepare grain for shipment,3
+openai,H02,Bidirectional association,4,grain vendor | acquire grain for resale,3
+openai,H02,Bidirectional association,5,grain vendor | request grain shipment,3
+openai,H02,Bidirectional association,6,farmer | acquire grain for resale,3
+openai,H02,Bidirectional association,7,shipping/receiving department | receive grain shipment,3
+openai,H02,Bidirectional association,8,production engineering/ quality assurance | transfer test results to qa,3
+openai,H02,Bidirectional association,9,production engineering/ quality assurance | verify quality of grain,3
+openai,H02,Bidirectional association,10,production engineering/ quality assurance | plan adjustments to production process,3
+openai,H02,Bidirectional association,11,production engineering/ quality assurance | test quality of final product,3
+openai,H02,Bidirectional association,12,plant floor | make product,3
+openai,H02,Bidirectional association,13,production management | plan production,3
+openai,H02,Bidirectional association,14,production management | make product,3
+openai,H02,Bidirectional association,15,resource management | forecast grain needs,3
+openai,H02,Bidirectional association,16,resource management | acquire replacement grain for out of spec lot,3
+openai,H02,Bidirectional association,17,resource management | request grain shipment,3
+openai,H02,Extend,0,plan production→replan production,3
+openai,H02,Include,0,receive grain shipment→unload grain at plant,3
+openai,H02,Include,1,receive grain shipment→transfer test results to qa,3
+openai,H02,Include,2,ship grain to plant→tag shipment with test results,3
+openai,H02,Include,3,ship grain to plant→assign lot # for this shipment,3
+openai,H02,Include,4,ship grain to plant→load grain,3
+openai,H02,Include,5,ship grain to plant→schedule grain shipment to plant,3
+openai,H02,Include,6,verify quality of grain→perform detailed grain analysis,3
+openai,H02,Include,7,verify quality of grain→compare detailed results to basic results,3
+openai,H02,Include,8,verify quality of grain→compare detailed results to standard,3
+openai,H02,Include,9,prepare grain for shipment→perform basic grain analysis,3
+openai,H02,Include,10,plan production→plan adjustments to production process,3
+openai,H02,Include,11,plan production→forecast grain needs,3
+openai,H02,Include,12,make product→use shipped lot in production,3
+openai,H02,Include,13,make product→use adjusted process parameters,3
+openai,H02,Include,14,make product→test quality of final product,3
+openai,H02,Include,15,replan production→reschedule production for product,3
+openai,H02,Include,16,replan production→acquire replacement grain for out of spec lot,3
+openai,H02,Include,17,request grain shipment→declare future grain shipment intent,3
+openai,H02,Note,0,if grain is out of spec,3
+openai,H02,System boundary,0,yes,3
+openai,H02,Use case,0,receive grain shipment,3
+openai,H02,Use case,1,unload grain at plant,3
+openai,H02,Use case,2,transfer test results to qa,3
+openai,H02,Use case,3,tag shipment with test results,3
+openai,H02,Use case,4,assign lot # for this shipment,3
+openai,H02,Use case,5,load grain,3
+openai,H02,Use case,6,schedule grain shipment to plant,3
+openai,H02,Use case,7,ship grain to plant,3
+openai,H02,Use case,8,perform detailed grain analysis,3
+openai,H02,Use case,9,compare detailed results to basic results,3
+openai,H02,Use case,10,compare detailed results to standard,3
+openai,H02,Use case,11,verify quality of grain,3
+openai,H02,Use case,12,plan adjustments to production process,3
+openai,H02,Use case,13,perform basic grain analysis,3
+openai,H02,Use case,14,prepare grain for shipment,3
+openai,H02,Use case,15,plan production,3
+openai,H02,Use case,16,use shipped lot in production,3
+openai,H02,Use case,17,use adjusted process parameters,3
+openai,H02,Use case,18,test quality of final product,3
+openai,H02,Use case,19,make product,3
+openai,H02,Use case,20,forecast grain needs,3
+openai,H02,Use case,21,replan production,3
+openai,H02,Use case,22,reschedule production for product,3
+openai,H02,Use case,23,acquire replacement grain for out of spec lot,3
+openai,H02,Use case,24,acquire grain for resale,3
+openai,H02,Use case,25,declare future grain shipment intent,3
+openai,H02,Use case,26,request grain shipment,3
+openai,H03,Actor,0,reviewer,3
+openai,H03,Actor,1,user,3
+openai,H03,Bidirectional association,0,reviewer | evaluate content,3
+openai,H03,Bidirectional association,1,user | modify content,3
+openai,H03,Bidirectional association,2,user | read content,3
+openai,H03,Include,0,evaluate content→authentication,3
+openai,H03,Include,1,modify content→authentication,3
+openai,H03,Include,2,read content→authentication,3
+openai,H03,System boundary,0,no,3
+openai,H03,Use case,0,evaluate content,3
+openai,H03,Use case,1,modify content,3
+openai,H03,Use case,2,authentication,3
+openai,H03,Use case,3,read content,3
+openai,H04,Actor,0,administrator,3
+openai,H04,Directed association,0,administrator | create new user,3
+openai,H04,Directed association,1,administrator | modify existing user,3
+openai,H04,Directed association,2,administrator | create new course,3
+openai,H04,Directed association,3,administrator | modify existing course,3
+openai,H04,Directed association,4,administrator | view examination,3
+openai,H04,Directed association,5,administrator | view result,3
+openai,H04,System boundary,0,no,3
+openai,H04,Use case,0,create new user,3
+openai,H04,Use case,1,modify existing user,3
+openai,H04,Use case,2,create new course,3
+openai,H04,Use case,3,modify existing course,3
+openai,H04,Use case,4,view examination,3
+openai,H04,Use case,5,view result,3
+openai,H05,Actor,0,teacher,3
+openai,H05,Actor,1,student,3
+openai,H05,Bidirectional association,0,teacher | create tutoring resouses,3
+openai,H05,Bidirectional association,1,teacher | manage assignments,3
+openai,H05,Bidirectional association,2,teacher | communicate,3
+openai,H05,Bidirectional association,3,student | download/use tutoring resources,3
+openai,H05,Bidirectional association,4,student | do aassignments,3
+openai,H05,Bidirectional association,5,student | communicate,3
+openai,H05,Include,0,communicate→use discussion forum,3
+openai,H05,Include,1,communicate→use module webpage,3
+openai,H05,Include,2,communicate→use newsgroups,3
+openai,H05,Include,3,communicate→use email,3
+openai,H05,System boundary,0,yes,3
+openai,H05,Use case,0,create tutoring resouses,3
+openai,H05,Use case,1,download/use tutoring resources,3
+openai,H05,Use case,2,manage assignments,3
+openai,H05,Use case,3,do aassignments,3
+openai,H05,Use case,4,communicate,3
+openai,H05,Use case,5,use discussion forum,3
+openai,H05,Use case,6,use module webpage,3
+openai,H05,Use case,7,use newsgroups,3
+openai,H05,Use case,8,use email,3
+openai,H06,Actor,0,librarian,3
+openai,H06,Directed association,0,librarian | interact with librarian application,3
+openai,H06,Extend,0,handle gold memberships→renew loan,3
+openai,H06,Extension point,0,collect fine | renew loan,3
+openai,H06,Extension point,1,unable to renew | renew loan,3
+openai,H06,Extension point,2,after collect fine | renew loan,3
+openai,H06,Extension point,3,verify reservation | renew loan,3
+openai,H06,Extension point,4,renew loan | renew loan,3
+openai,H06,Include,0,interact with librarian application→manage borrows,3
+openai,H06,Include,1,manage borrows→borrow loan copy,3
+openai,H06,Include,2,manage borrows→renew loan,3
+openai,H06,Include,3,borrow loan copy→collect total fine,3
+openai,H06,Include,4,borrow loan copy→collect partial fine,3
+openai,H06,Include,5,renew loan→collect partial fine,3
+openai,H06,Include,6,handle gold memberships→collect partial fine,3
+openai,H06,Note,0,{borrows; cardinality: 0..1},3
+openai,H06,Note,1,{renewloan; cardinality: 0..1},3
+openai,H06,Note,2,{renew loan collect partial fine; cardinality: 0..1},3
+openai,H06,Note,3,extension: handle renew loan cond.: (member type=gold member) e. fragment: handle collect fine before collect fine e. fragment: handle borrow rule before verify reservation,3
+openai,H06,Note,4,{handle gold memberships; cardinality: 0..1},3
+openai,H06,Note,5,{collect fine; cardinality: 1..1},3
+openai,H06,System boundary,0,no,3
+openai,H06,Use case,0,interact with librarian application,3
+openai,H06,Use case,1,manage borrows,3
+openai,H06,Use case,2,borrow loan copy,3
+openai,H06,Use case,3,renew loan,3
+openai,H06,Use case,4,collect total fine,3
+openai,H06,Use case,5,collect partial fine,3
+openai,H06,Use case,6,handle gold memberships,3
+openai,H07,Actor,0,manager manufacturing,3
+openai,H07,Actor,1,staff manufacturing,3
+openai,H07,Bidirectional association,0,manager manufacturing | make a manufacturing order,3
+openai,H07,Bidirectional association,1,manager manufacturing | print production order report,3
+openai,H07,Bidirectional association,2,manager manufacturing | see the order planning,3
+openai,H07,Bidirectional association,3,manager manufacturing | see the work order analysis,3
+openai,H07,Bidirectional association,4,staff manufacturing | make a data product,3
+openai,H07,Bidirectional association,5,staff manufacturing | make a data bill of material,3
+openai,H07,Bidirectional association,6,staff manufacturing | make a data work center,3
+openai,H07,Bidirectional association,7,staff manufacturing | make a data routing,3
+openai,H07,Bidirectional association,8,staff manufacturing | print manufacturing order,3
+openai,H07,Bidirectional association,9,staff manufacturing | operate work order,3
+openai,H07,Include,0,make a manufacturing order→print production order report,3
+openai,H07,Include,1,make a manufacturing order→print manufacturing order,3
+openai,H07,System boundary,0,no,3
+openai,H07,Use case,0,make a manufacturing order,3
+openai,H07,Use case,1,print production order report,3
+openai,H07,Use case,2,see the order planning,3
+openai,H07,Use case,3,see the work order analysis,3
+openai,H07,Use case,4,make a data product,3
+openai,H07,Use case,5,make a data bill of material,3
+openai,H07,Use case,6,make a data work center,3
+openai,H07,Use case,7,make a data routing,3
+openai,H07,Use case,8,print manufacturing order,3
+openai,H07,Use case,9,operate work order,3
+openai,H08,Actor,0,user,3
+openai,H08,Directed association,0,user | login,3
+openai,H08,Directed association,1,user | display student data,3
+openai,H08,Directed association,2,"user | load values for organization participate, num of days, absence per semester, and cgpa",3
+openai,H08,Directed association,3,user | predict gpa value,3
+openai,H08,Directed association,4,user | display predicted gpa value,3
+openai,H08,Directed association,5,user | logout,3
+openai,H08,Use case,0,login,3
+openai,H08,Use case,1,display student data,3
+openai,H08,Use case,2,"load values for organization participate, num of days, absence per semester, and cgpa",3
+openai,H08,Use case,3,predict gpa value,3
+openai,H08,Use case,4,display predicted gpa value,3
+openai,H08,Use case,5,logout,3
+openai,H09,Actor,0,patient,3
+openai,H09,Actor,1,donor,3
+openai,H09,Actor,2,admin,3
+openai,H09,Directed association,0,patient | view educational material,3
+openai,H09,Directed association,1,patient | make request,3
+openai,H09,Directed association,2,patient | match compatible blood,3
+openai,H09,Directed association,3,patient | view profile,3
+openai,H09,Directed association,4,patient | view reminders & follow ups,3
+openai,H09,Directed association,5,patient | login,3
+openai,H09,Directed association,6,patient | logout,3
+openai,H09,Directed association,7,patient | search,3
+openai,H09,Directed association,8,donor | make request,3
+openai,H09,Directed association,9,donor | view requests,3
+openai,H09,Directed association,10,donor | view profile,3
+openai,H09,Directed association,11,donor | login,3
+openai,H09,Directed association,12,donor | logout,3
+openai,H09,Directed association,13,donor | search,3
+openai,H09,Directed association,14,donor | manage communication methods,3
+openai,H09,Directed association,15,donor | customize donor portal,3
+openai,H09,Directed association,16,admin | view profile,3
+openai,H09,Directed association,17,admin | login,3
+openai,H09,Directed association,18,admin | logout,3
+openai,H09,Directed association,19,admin | search,3
+openai,H09,Directed association,20,admin | send message,3
+openai,H09,Directed association,21,admin | aprove donor account,3
+openai,H09,Directed association,22,admin | add donor,3
+openai,H09,Directed association,23,admin | manage account,3
+openai,H09,Extend,0,view profile→update profile,3
+openai,H09,Extend,1,delete user→manage account,3
+openai,H09,Extend,2,block user→manage account,3
+openai,H09,Include,0,registration→login,3
+openai,H09,System boundary,0,yes,3
+openai,H09,Use case,0,view educational material,3
+openai,H09,Use case,1,make request,3
+openai,H09,Use case,2,view requests,3
+openai,H09,Use case,3,match compatible blood,3
+openai,H09,Use case,4,update profile,3
+openai,H09,Use case,5,view profile,3
+openai,H09,Use case,6,registration,3
+openai,H09,Use case,7,view reminders & follow ups,3
+openai,H09,Use case,8,login,3
+openai,H09,Use case,9,logout,3
+openai,H09,Use case,10,search,3
+openai,H09,Use case,11,manage communication methods,3
+openai,H09,Use case,12,customize donor portal,3
+openai,H09,Use case,13,send message,3
+openai,H09,Use case,14,delete user,3
+openai,H09,Use case,15,aprove donor account,3
+openai,H09,Use case,16,block user,3
+openai,H09,Use case,17,add donor,3
+openai,H09,Use case,18,manage account,3
+openai,H10,Actor,0,users,3
+openai,H10,Actor,1,members,3
+openai,H10,Bidirectional association,0,users | sign up,3
+openai,H10,Bidirectional association,1,members | sign in,3
+openai,H10,Bidirectional association,2,members | open social interface,3
+openai,H10,Bidirectional association,3,members | open quest interface,3
+openai,H10,Bidirectional association,4,members | open wallet interface,3
+openai,H10,Bidirectional association,5,members | open setting interface,3
+openai,H10,Extend,0,create party→open social interface,3
+openai,H10,Extend,1,view inbox→open social interface,3
+openai,H10,Extend,2,view my profile→open social interface,3
+openai,H10,Extend,3,view friend list→open social interface,3
+openai,H10,Extend,4,view quest list→open quest interface,3
+openai,H10,Extend,5,view my quest→open quest interface,3
+openai,H10,Extend,6,view my history→open quest interface,3
+openai,H10,Extend,7,view quest-done stats→open wallet interface,3
+openai,H10,Extend,8,view shop→open wallet interface,3
+openai,H10,Extend,9,view bag (voucher/gift)→open wallet interface,3
+openai,H10,Extend,10,change view mode→open setting interface,3
+openai,H10,Extend,11,toggle invisible→open setting interface,3
+openai,H10,Extend,12,toggle trackable→open setting interface,3
+openai,H10,System boundary,0,yes,3
+openai,H10,Use case,0,sign up,3
+openai,H10,Use case,1,sign in,3
+openai,H10,Use case,2,open social interface,3
+openai,H10,Use case,3,create party,3
+openai,H10,Use case,4,view inbox,3
+openai,H10,Use case,5,view my profile,3
+openai,H10,Use case,6,view friend list,3
+openai,H10,Use case,7,open quest interface,3
+openai,H10,Use case,8,view quest list,3
+openai,H10,Use case,9,view my quest,3
+openai,H10,Use case,10,view my history,3
+openai,H10,Use case,11,open wallet interface,3
+openai,H10,Use case,12,view quest-done stats,3
+openai,H10,Use case,13,view shop,3
+openai,H10,Use case,14,view bag,0
+openai,H10,Use case,15,open setting interface,3
+openai,H10,Use case,16,change view mode,3
+openai,H10,Use case,17,toggle invisible,3
+openai,H10,Use case,18,toggle trackable,3
+openai,H11,Actor,0,resident,3
+openai,H11,Actor,1,relative,3
+openai,H11,Actor,2,personnel,3
+openai,H11,Actor,3,nurse,3
+openai,H11,Actor,4,carer,3
+openai,H11,Actor,5,doctor,3
+openai,H11,Actor,6,authentication service,3
+openai,H11,Actor,7,database,3
+openai,H11,Actor generalization,0,nurse→personnel,3
+openai,H11,Actor generalization,1,carer→personnel,3
+openai,H11,Actor generalization,2,doctor→personnel,3
+openai,H11,Bidirectional association,0,resident | monitor device,3
+openai,H11,Bidirectional association,1,resident | manage alert,3
+openai,H11,Bidirectional association,2,resident | manage record,3
+openai,H11,Bidirectional association,3,relative | manage record,3
+openai,H11,Bidirectional association,4,personnel | monitor device,3
+openai,H11,Bidirectional association,5,personnel | manage alert,3
+openai,H11,Bidirectional association,6,personnel | manage record,3
+openai,H11,Bidirectional association,7,authentication service | manage record,3
+openai,H11,Bidirectional association,8,database | manage record,3
+openai,H11,Include,0,monitor device→manage alert,3
+openai,H11,Include,1,manage alert→manage record,3
+openai,H11,System boundary,0,yes,3
+openai,H11,Use case,0,monitor device,3
+openai,H11,Use case,1,manage alert,3
+openai,H11,Use case,2,manage record,3
+openai,H12,Actor,0,coordinator,3
+openai,H12,Actor,1,collaborator,3
+openai,H12,Actor,2,financial technician,3
+openai,H12,Actor,3,project manager,3
+openai,H12,Bidirectional association,0,coordinator | create the application of the project,0
+openai,H12,Bidirectional association,1,coordinator | manage team,3
+openai,H12,Bidirectional association,2,coordinator | create the project,0
+openai,H12,Bidirectional association,3,coordinator | view statistics,3
+openai,H12,Bidirectional association,4,collaborator | enter data of project tasks,3
+openai,H12,Bidirectional association,5,financial technician | manage application for incentive payment,3
+openai,H12,Bidirectional association,6,financial technician | add application for incentive payment,3
+openai,H12,Bidirectional association,7,project manager | view statistics,3
+openai,H12,Bidirectional association,8,project manager | view portfolio project,3
+openai,H12,Bidirectional association,9,project manager | manages the project,3
+openai,H12,Bidirectional association,10,project manager | schedule meetings,3
+openai,H12,Directed association,0,appoint the project manager | project manager,0
+openai,H12,Directed association,1,collaborator | generate alerts,1
+openai,H12,Extend,0,generate alerts→define the project team,3
+openai,H12,Extend,1,reserve meeting room→schedule meetings,3
+openai,H12,Extend,2,reserve car→schedule meetings,3
+openai,H12,Extension point,0,generate alerts | define the project team,1
+openai,H12,Extension point,1,reserve meeting room | schedule meetings,3
+openai,H12,Extension point,2,reserve car | schedule meetings,3
+openai,H12,Include,0,create the project (phase 2)→appoint the project manager,3
+openai,H12,System boundary,0,yes,3
+openai,H12,UC generalization,0,scheduling of tasks→create the application of the project,3
+openai,H12,UC generalization,1,define the project team→create the application of the project,3
+openai,H12,Use case,0,create the application of the project,0
+openai,H12,Use case,1,scheduling of tasks,3
+openai,H12,Use case,2,define the project team,3
+openai,H12,Use case,3,manage team,3
+openai,H12,Use case,4,generate alerts,1
+openai,H12,Use case,5,create the project,0
+openai,H12,Use case,6,appoint the project manager,3
+openai,H12,Use case,7,enter data of project tasks,3
+openai,H12,Use case,8,view statistics,3
+openai,H12,Use case,9,view portfolio project,3
+openai,H12,Use case,10,manages the project,3
+openai,H12,Use case,11,reserve meeting room,3
+openai,H12,Use case,12,reserve car,3
+openai,H12,Use case,13,schedule meetings,3
+openai,H12,Use case,14,add application for incentive payment,3
+openai,H12,Use case,15,manage application for incentive payment,3
+openai,H13,Actor,0,user,3
+openai,H13,Actor,1,administrator,3
+openai,H13,Actor,2,teacher,3
+openai,H13,Actor generalization,0,teacher→user,3
+openai,H13,Actor generalization,1,administrator→teacher,3
+openai,H13,Bidirectional association,0,user | sign in,3
+openai,H13,Bidirectional association,1,user | keep user,3
+openai,H13,Bidirectional association,2,user | select case study,3
+openai,H13,Bidirectional association,3,administrator | keep acess level,3
+openai,H13,Bidirectional association,4,teacher | manage case study,3
+openai,H13,Bidirectional association,5,teacher | manage images,3
+openai,H13,Note,0,join the system and select the case study to respond,3
+openai,H13,Note,1,responsible for administration of the system and assistance to users,3
+openai,H13,Note,2,provides material for case studies,3
+openai,H13,System boundary,0,yes,3
+openai,H13,Use case,0,sign in,3
+openai,H13,Use case,1,keep user,3
+openai,H13,Use case,2,select case study,3
+openai,H13,Use case,3,keep acess level,3
+openai,H13,Use case,4,manage case study,3
+openai,H13,Use case,5,manage images,3
+openai,H14,Actor,0,system administrator,3
+openai,H14,Directed association,0,system administrator | login,3
+openai,H14,Directed association,1,system administrator | add/delete thesis,3
+openai,H14,Directed association,2,system administrator | add/delete supervisor,3
+openai,H14,Directed association,3,system administrator | add/delete user,3
+openai,H14,Directed association,4,system administrator | search thesis title,3
+openai,H14,Directed association,5,system administrator | reset password,3
+openai,H14,Directed association,6,system administrator | logout,3
+openai,H14,System boundary,0,no,3
+openai,H14,Use case,0,login,3
+openai,H14,Use case,1,add/delete thesis,3
+openai,H14,Use case,2,add/delete supervisor,3
+openai,H14,Use case,3,add/delete user,3
+openai,H14,Use case,4,search thesis title,3
+openai,H14,Use case,5,reset password,3
+openai,H14,Use case,6,logout,3
+openai,H15,Actor,0,user,3
+openai,H15,Actor,1,nurse,3
+openai,H15,Actor,2,doctor,3
+openai,H15,Actor,3,patient,3
+openai,H15,Actor generalization,0,nurse→user,3
+openai,H15,Actor generalization,1,doctor→user,3
+openai,H15,Bidirectional association,0,user | log in,3
+openai,H15,Bidirectional association,1,user | admit patient,3
+openai,H15,Bidirectional association,2,user | silence alarm,3
+openai,H15,Bidirectional association,3,user | discharge patient,3
+openai,H15,Bidirectional association,4,patient | admit patient,3
+openai,H15,Bidirectional association,5,patient | discharge patient,3
+openai,H15,Extend,0,log in secure→log in,3
+openai,H15,Extension point,0,card inserted: | log in,0
+openai,H15,Extension point,1,pin entered: | log in,0
+openai,H15,Include,0,admit patient→log out,3
+openai,H15,Include,1,silence alarm→log out,3
+openai,H15,Include,2,discharge patient→log out,3
+openai,H15,System boundary,0,no,3
+openai,H15,UC generalization,0,system security is high,0
+openai,H15,Use case,0,log in,3
+openai,H15,Use case,1,log in secure,3
+openai,H15,Use case,2,admit patient,3
+openai,H15,Use case,3,log out,3
+openai,H15,Use case,4,silence alarm,3
+openai,H15,Use case,5,discharge patient,3

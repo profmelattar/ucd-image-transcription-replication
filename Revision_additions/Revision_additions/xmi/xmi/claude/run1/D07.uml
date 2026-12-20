@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D07" name="D07">
+  <packagedElement xmi:type="uml:Component" xmi:id="D07_S1" name="Play Place Cost" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D07_A1" name="End User" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D07_A2" name="Admin" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D07_U1" name="Rectangular Cost">
+    <include xmi:type="uml:Include" xmi:id="D07_I1" addition="D07_U2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D07_U2" name="Rectangular  Area" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D07_U3" name="Circular Cost">
+    <include xmi:type="uml:Include" xmi:id="D07_I2" addition="D07_U4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D07_U4" name="Circular  Area" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D07_U5" name="Triangular Cost">
+    <include xmi:type="uml:Include" xmi:id="D07_I3" addition="D07_U6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D07_U6" name="Triangular Area" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D07_U7" name="Startup Shutdown" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D07_AS1" memberEnd="D07_P1 D07_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D07_P1" type="D07_A1" association="D07_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D07_P2" type="D07_U1" association="D07_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D07_AS2" memberEnd="D07_P3 D07_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D07_P3" type="D07_A1" association="D07_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D07_P4" type="D07_U3" association="D07_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D07_AS3" memberEnd="D07_P5 D07_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D07_P5" type="D07_A1" association="D07_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D07_P6" type="D07_U5" association="D07_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D07_AS4" memberEnd="D07_P7 D07_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D07_P7" type="D07_A2" association="D07_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D07_P8" type="D07_U1" association="D07_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D07_AS5" memberEnd="D07_P9 D07_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D07_P9" type="D07_A2" association="D07_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D07_P10" type="D07_U3" association="D07_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D07_AS6" memberEnd="D07_P11 D07_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D07_P11" type="D07_A2" association="D07_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D07_P12" type="D07_U5" association="D07_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D07_AS7" memberEnd="D07_P13 D07_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D07_P13" type="D07_A2" association="D07_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D07_P14" type="D07_U7" association="D07_AS7" />
+  </packagedElement>
+</uml:Model>

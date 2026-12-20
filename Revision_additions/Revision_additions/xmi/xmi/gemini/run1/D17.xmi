@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D17" name="D17">
+    <packagedElement xmi:type="uml:Component" xmi:id="D17_S1" name="Passenger Services" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D17_A1" name="Check-In Representative" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D17_A2" name="Passenger" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D17_U1" name="Check-In">
+      <include xmi:type="uml:Include" xmi:id="D17_I1" addition="D17_U2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D17_U2" name="Issuing Boarding Pass" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D17_U3" name="Automated Check-In">
+      <include xmi:type="uml:Include" xmi:id="D17_I2" addition="D17_U2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D17_U4" name="Express Check-In">
+      <include xmi:type="uml:Include" xmi:id="D17_I3" addition="D17_U2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D17_AS1" memberEnd="D17_P1 D17_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D17_P1" type="D17_A1" association="D17_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D17_P2" type="D17_U1" association="D17_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D17_AS2" memberEnd="D17_P3 D17_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D17_P3" type="D17_A2" association="D17_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D17_P4" type="D17_U1" association="D17_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D17_AS3" memberEnd="D17_P5 D17_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D17_P5" type="D17_A2" association="D17_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D17_P6" type="D17_U3" association="D17_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D17_AS4" memberEnd="D17_P7 D17_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D17_P7" type="D17_A2" association="D17_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D17_P8" type="D17_U4" association="D17_AS4" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

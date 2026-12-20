@@ -1,0 +1,85 @@
+{
+ "system_boundaries": [
+  {
+   "label": "System Boundary",
+   "details": null
+  }
+ ],
+ "actors": [
+  {
+   "name": "Customer",
+   "details": null
+  }
+ ],
+ "use_cases": [
+  {
+   "name": "Login",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "Register with Book Shop",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  }
+ ],
+ "includes": [],
+ "extends": [
+  {
+   "extending": "Register with Book Shop",
+   "base": "Login",
+   "extension_points": [],
+   "condition": null,
+   "details": null
+  }
+ ],
+ "use_case_generalizations": [],
+ "actor_generalizations": [],
+ "associations": [
+  {
+   "actor": "Customer",
+   "use_case": "Login",
+   "arrow_points_to": null,
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "label": null,
+   "details": null
+  },
+  {
+   "actor": "Customer",
+   "use_case": "Register with Book Shop",
+   "arrow_points_to": null,
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "label": null,
+   "details": null
+  }
+ ],
+ "notes": [
+  {
+   "text": "“Actors are users of the services provided by Use Cases”",
+   "attached_to": "Customer (actor)",
+   "details": null
+  },
+  {
+   "text": "“One use case can extend the functionality of another.”",
+   "attached_to": "Register with Book Shop",
+   "details": null
+  },
+  {
+   "text": "“A Use Case is a discrete interaction between a user and the system.”",
+   "attached_to": "Register with Book Shop",
+   "details": null
+  }
+ ],
+ "other_relationships": [],
+ "other_dependencies": [],
+ "other": [
+  {
+   "description": "Links: “Sequence Diagram for Login”, “Communication Diagram for Login”, “UML 2.0 Tutorial Page – Use Cases”",
+   "attached_to": null
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D45" name="D45">
+    <packagedElement xmi:type="uml:Component" xmi:id="D45_S1" name="Telephone Catalog" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D45_A1" name="Customer" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D45_A2" name="Supervisor" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D45_A3" name="Salesperson" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D45_A4" name="Shipping Clerk" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D45_U1" name="EstablishCredit" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D45_U2" name="PlaceOrder" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D45_U3" name="CheckStatus" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D45_U4" name="FillOrders" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D45_AS1" memberEnd="D45_P1 D45_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D45_P1" type="D45_A1" association="D45_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D45_P2" type="D45_U1" association="D45_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D45_AS2" memberEnd="D45_P3 D45_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D45_P3" type="D45_A1" association="D45_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D45_P4" type="D45_U2" association="D45_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D45_AS3" memberEnd="D45_P5 D45_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D45_P5" type="D45_A1" association="D45_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D45_P6" type="D45_U3" association="D45_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D45_AS4" memberEnd="D45_P7 D45_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D45_P7" type="D45_A2" association="D45_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D45_P8" type="D45_U1" association="D45_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D45_AS5" memberEnd="D45_P9 D45_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D45_P9" type="D45_A3" association="D45_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D45_P10" type="D45_U2" association="D45_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D45_AS6" memberEnd="D45_P11 D45_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D45_P11" type="D45_A3" association="D45_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D45_P12" type="D45_U3" association="D45_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D45_AS7" memberEnd="D45_P13 D45_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D45_P13" type="D45_A4" association="D45_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D45_P14" type="D45_U4" association="D45_AS7" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

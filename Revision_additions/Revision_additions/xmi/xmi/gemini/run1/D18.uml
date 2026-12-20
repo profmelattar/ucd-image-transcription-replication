@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D18" name="D18">
+  <packagedElement xmi:type="uml:Component" xmi:id="D18_S1" name="User Management Subsystem" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D18_A1" name="Software Process Group" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D18_A2" name="Process Owner">
+    <generalization xmi:type="uml:Generalization" xmi:id="D18_G1" general="D18_A1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="D18_A3" name="User" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D18_U1" name="Personalize Page" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D18_U2" name="Set member group" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D18_U3" name="Set Asset Protection" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D18_U4" name="Change Process Owner" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D18_AS1" memberEnd="D18_P1 D18_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D18_P1" type="D18_A1" association="D18_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D18_P2" type="D18_U1" association="D18_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D18_AS2" memberEnd="D18_P3 D18_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D18_P3" type="D18_A1" association="D18_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D18_P4" type="D18_U2" association="D18_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D18_AS3" memberEnd="D18_P5 D18_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D18_P5" type="D18_A2" association="D18_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D18_P6" type="D18_U3" association="D18_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D18_AS4" memberEnd="D18_P7 D18_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D18_P7" type="D18_A2" association="D18_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D18_P8" type="D18_U4" association="D18_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D18_AS5" memberEnd="D18_P9 D18_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D18_P9" type="D18_A3" association="D18_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D18_P10" type="D18_U1" association="D18_AS5" />
+  </packagedElement>
+</uml:Model>

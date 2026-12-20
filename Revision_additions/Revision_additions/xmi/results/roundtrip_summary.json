@@ -1,0 +1,2001 @@
+[
+ {
+  "source": "ground truth",
+  "run": "",
+  "files": 78,
+  "tot": {
+   "System boundary": [
+    54,
+    54,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    0
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    29,
+    29,
+    0
+   ],
+   "Bidirectional association": [
+    438,
+    438,
+    0
+   ],
+   "Directed association": [
+    94,
+    94,
+    0
+   ],
+   "Note": [
+    27,
+    27,
+    0
+   ],
+   "Other relationship": [
+    4,
+    4,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    0
+   ],
+   "Other": [
+    1,
+    1,
+    0
+   ]
+  },
+  "tot_uml_only": {
+   "System boundary": [
+    54,
+    54,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    4
+   ],
+   "Use case": [
+    515,
+    515,
+    2
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    50
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    29,
+    29,
+    0
+   ],
+   "Bidirectional association": [
+    438,
+    438,
+    0
+   ],
+   "Directed association": [
+    94,
+    94,
+    0
+   ],
+   "Note": [
+    27,
+    27,
+    1
+   ],
+   "Other relationship": [
+    4,
+    0,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    4
+   ],
+   "Other": [
+    1,
+    0,
+    0
+   ]
+  },
+  "st": {
+   "extend without extension point (named point synthesized)": 50,
+   "unnamed boundary": 6,
+   "dangling reference (implicit element created)": 6,
+   "note attachment resolved": 23,
+   "multiplicity text not a UML multiplicity": 5
+  },
+  "ft": {
+   "boundary label": 54,
+   "assoc multiplicity": 532,
+   "extend ext points": 60,
+   "dependency label": 1
+  },
+  "fl": {
+   "boundary label": 0,
+   "assoc multiplicity": 0,
+   "extend ext points": 0,
+   "dependency label": 0
+  },
+  "valid": 78,
+  "stage_a": {
+   "System boundary": [
+    54,
+    54,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    0
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    29,
+    29,
+    0
+   ],
+   "Bidirectional association": [
+    438,
+    438,
+    0
+   ],
+   "Directed association": [
+    94,
+    94,
+    0
+   ],
+   "Note": [
+    27,
+    27,
+    0
+   ],
+   "Other relationship": [
+    4,
+    4,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    0
+   ],
+   "Other": [
+    1,
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "source": "claude",
+  "run": 1,
+  "files": 78,
+  "tot": {
+   "System boundary": [
+    59,
+    59,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    0
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    432,
+    432,
+    0
+   ],
+   "Directed association": [
+    100,
+    100,
+    0
+   ],
+   "Note": [
+    32,
+    32,
+    0
+   ],
+   "Other relationship": [
+    4,
+    4,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    0
+   ],
+   "Other": [
+    3,
+    3,
+    0
+   ]
+  },
+  "tot_uml_only": {
+   "System boundary": [
+    59,
+    59,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    51
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    432,
+    432,
+    0
+   ],
+   "Directed association": [
+    100,
+    100,
+    0
+   ],
+   "Note": [
+    32,
+    32,
+    3
+   ],
+   "Other relationship": [
+    4,
+    0,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    4
+   ],
+   "Other": [
+    3,
+    0,
+    0
+   ]
+  },
+  "st": {
+   "extend without extension point (named point synthesized)": 51,
+   "unnamed boundary": 7,
+   "duplicate name (references ambiguous)": 4,
+   "note attachment unresolved (kept as marking)": 7,
+   "note attachment resolved": 21,
+   "multiplicity text not a UML multiplicity": 5
+  },
+  "ft": {
+   "boundary label": 59,
+   "assoc multiplicity": 532,
+   "extend ext points": 60,
+   "dependency label": 1
+  },
+  "fl": {
+   "boundary label": 0,
+   "assoc multiplicity": 0,
+   "extend ext points": 0,
+   "dependency label": 0
+  },
+  "valid": 78,
+  "stage_a": null
+ },
+ {
+  "source": "claude",
+  "run": 2,
+  "files": 78,
+  "tot": {
+   "System boundary": [
+    55,
+    55,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    0
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    436,
+    436,
+    0
+   ],
+   "Directed association": [
+    96,
+    96,
+    0
+   ],
+   "Note": [
+    39,
+    39,
+    0
+   ],
+   "Other relationship": [
+    4,
+    4,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    0
+   ],
+   "Other": [
+    3,
+    3,
+    0
+   ]
+  },
+  "tot_uml_only": {
+   "System boundary": [
+    55,
+    55,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    51
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    436,
+    436,
+    0
+   ],
+   "Directed association": [
+    96,
+    96,
+    0
+   ],
+   "Note": [
+    39,
+    39,
+    3
+   ],
+   "Other relationship": [
+    4,
+    0,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    4
+   ],
+   "Other": [
+    3,
+    0,
+    0
+   ]
+  },
+  "st": {
+   "extend without extension point (named point synthesized)": 51,
+   "unnamed boundary": 7,
+   "unnamed actor (violates Actor::must_have_name)": 3,
+   "duplicate name (references ambiguous)": 4,
+   "note attachment unresolved (kept as marking)": 7,
+   "note attachment resolved": 25,
+   "multiplicity text not a UML multiplicity": 5
+  },
+  "ft": {
+   "boundary label": 55,
+   "assoc multiplicity": 532,
+   "extend ext points": 60,
+   "dependency label": 1
+  },
+  "fl": {
+   "boundary label": 0,
+   "assoc multiplicity": 0,
+   "extend ext points": 0,
+   "dependency label": 0
+  },
+  "valid": 77,
+  "stage_a": null
+ },
+ {
+  "source": "claude",
+  "run": 3,
+  "files": 78,
+  "tot": {
+   "System boundary": [
+    59,
+    59,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    0
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    435,
+    435,
+    0
+   ],
+   "Directed association": [
+    97,
+    97,
+    0
+   ],
+   "Note": [
+    32,
+    32,
+    0
+   ],
+   "Other relationship": [
+    4,
+    4,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    0
+   ],
+   "Other": [
+    3,
+    3,
+    0
+   ]
+  },
+  "tot_uml_only": {
+   "System boundary": [
+    59,
+    59,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    3
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    51
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    435,
+    435,
+    0
+   ],
+   "Directed association": [
+    97,
+    97,
+    0
+   ],
+   "Note": [
+    32,
+    32,
+    3
+   ],
+   "Other relationship": [
+    4,
+    0,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    4
+   ],
+   "Other": [
+    3,
+    0,
+    0
+   ]
+  },
+  "st": {
+   "extend without extension point (named point synthesized)": 51,
+   "unnamed boundary": 7,
+   "unnamed actor (violates Actor::must_have_name)": 3,
+   "duplicate name (references ambiguous)": 4,
+   "dangling reference (implicit element created)": 3,
+   "note attachment unresolved (kept as marking)": 4,
+   "note attachment resolved": 24,
+   "multiplicity text not a UML multiplicity": 5
+  },
+  "ft": {
+   "boundary label": 59,
+   "assoc multiplicity": 532,
+   "extend ext points": 60,
+   "dependency label": 1
+  },
+  "fl": {
+   "boundary label": 0,
+   "assoc multiplicity": 0,
+   "extend ext points": 0,
+   "dependency label": 0
+  },
+  "valid": 77,
+  "stage_a": null
+ },
+ {
+  "source": "openai",
+  "run": 1,
+  "files": 78,
+  "tot": {
+   "System boundary": [
+    59,
+    59,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    6,
+    6,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    0
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    434,
+    434,
+    0
+   ],
+   "Directed association": [
+    98,
+    98,
+    0
+   ],
+   "Note": [
+    46,
+    46,
+    0
+   ],
+   "Other relationship": [
+    4,
+    4,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    0
+   ],
+   "Other": [
+    4,
+    4,
+    0
+   ]
+  },
+  "tot_uml_only": {
+   "System boundary": [
+    59,
+    59,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    6,
+    6,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    59
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    434,
+    434,
+    0
+   ],
+   "Directed association": [
+    98,
+    98,
+    0
+   ],
+   "Note": [
+    46,
+    46,
+    4
+   ],
+   "Other relationship": [
+    4,
+    0,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    4
+   ],
+   "Other": [
+    4,
+    0,
+    0
+   ]
+  },
+  "st": {
+   "extend without extension point (named point synthesized)": 59,
+   "unnamed boundary": 8,
+   "unnamed actor (violates Actor::must_have_name)": 3,
+   "duplicate name (references ambiguous)": 4,
+   "note attachment unresolved (kept as marking)": 9,
+   "note attachment resolved": 29,
+   "multiplicity text not a UML multiplicity": 5
+  },
+  "ft": {
+   "boundary label": 59,
+   "assoc multiplicity": 532,
+   "extend ext points": 60,
+   "dependency label": 1
+  },
+  "fl": {
+   "boundary label": 0,
+   "assoc multiplicity": 0,
+   "extend ext points": 0,
+   "dependency label": 0
+  },
+  "valid": 77,
+  "stage_a": null
+ },
+ {
+  "source": "openai",
+  "run": 2,
+  "files": 78,
+  "tot": {
+   "System boundary": [
+    59,
+    59,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    5,
+    5,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    0
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    437,
+    437,
+    0
+   ],
+   "Directed association": [
+    96,
+    96,
+    0
+   ],
+   "Note": [
+    42,
+    42,
+    0
+   ],
+   "Other relationship": [
+    4,
+    4,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    0
+   ],
+   "Other": [
+    4,
+    4,
+    0
+   ]
+  },
+  "tot_uml_only": {
+   "System boundary": [
+    59,
+    59,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    5,
+    5,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    54
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    437,
+    437,
+    0
+   ],
+   "Directed association": [
+    96,
+    96,
+    0
+   ],
+   "Note": [
+    42,
+    42,
+    4
+   ],
+   "Other relationship": [
+    4,
+    0,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    4
+   ],
+   "Other": [
+    4,
+    0,
+    0
+   ]
+  },
+  "st": {
+   "extend without extension point (named point synthesized)": 54,
+   "unnamed boundary": 8,
+   "unnamed actor (violates Actor::must_have_name)": 3,
+   "duplicate name (references ambiguous)": 4,
+   "note attachment unresolved (kept as marking)": 7,
+   "note attachment resolved": 27,
+   "multiplicity text not a UML multiplicity": 5
+  },
+  "ft": {
+   "boundary label": 59,
+   "assoc multiplicity": 533,
+   "extend ext points": 60,
+   "dependency label": 1
+  },
+  "fl": {
+   "boundary label": 0,
+   "assoc multiplicity": 0,
+   "extend ext points": 0,
+   "dependency label": 0
+  },
+  "valid": 77,
+  "stage_a": null
+ },
+ {
+  "source": "openai",
+  "run": 3,
+  "files": 78,
+  "tot": {
+   "System boundary": [
+    59,
+    59,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    5,
+    5,
+    0
+   ],
+   "Include": [
+    116,
+    116,
+    0
+   ],
+   "Extend": [
+    63,
+    63,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    0
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    434,
+    434,
+    0
+   ],
+   "Directed association": [
+    98,
+    98,
+    0
+   ],
+   "Note": [
+    42,
+    42,
+    0
+   ],
+   "Other relationship": [
+    4,
+    4,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    0
+   ],
+   "Other": [
+    3,
+    3,
+    0
+   ]
+  },
+  "tot_uml_only": {
+   "System boundary": [
+    59,
+    59,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    5,
+    5,
+    0
+   ],
+   "Include": [
+    116,
+    116,
+    0
+   ],
+   "Extend": [
+    63,
+    63,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    57
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    30,
+    30,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    434,
+    434,
+    0
+   ],
+   "Directed association": [
+    98,
+    98,
+    0
+   ],
+   "Note": [
+    42,
+    42,
+    3
+   ],
+   "Other relationship": [
+    4,
+    0,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    4
+   ],
+   "Other": [
+    3,
+    0,
+    0
+   ]
+  },
+  "st": {
+   "extend without extension point (named point synthesized)": 57,
+   "unnamed boundary": 8,
+   "unnamed actor (violates Actor::must_have_name)": 3,
+   "duplicate name (references ambiguous)": 4,
+   "note attachment unresolved (kept as marking)": 7,
+   "note attachment resolved": 27,
+   "multiplicity text not a UML multiplicity": 5
+  },
+  "ft": {
+   "boundary label": 59,
+   "assoc multiplicity": 532,
+   "extend ext points": 63,
+   "dependency label": 1
+  },
+  "fl": {
+   "boundary label": 0,
+   "assoc multiplicity": 0,
+   "extend ext points": 0,
+   "dependency label": 0
+  },
+  "valid": 77,
+  "stage_a": null
+ },
+ {
+  "source": "gemini",
+  "run": 1,
+  "files": 78,
+  "tot": {
+   "System boundary": [
+    58,
+    58,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    0
+   ],
+   "Extend condition": [
+    7,
+    7,
+    0
+   ],
+   "UC generalization": [
+    29,
+    29,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    431,
+    431,
+    0
+   ],
+   "Directed association": [
+    99,
+    99,
+    0
+   ],
+   "Note": [
+    27,
+    27,
+    0
+   ],
+   "Other relationship": [
+    5,
+    5,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    0
+   ],
+   "Other": [
+    3,
+    3,
+    0
+   ]
+  },
+  "tot_uml_only": {
+   "System boundary": [
+    58,
+    58,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    52
+   ],
+   "Extend condition": [
+    7,
+    7,
+    0
+   ],
+   "UC generalization": [
+    29,
+    29,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    431,
+    431,
+    0
+   ],
+   "Directed association": [
+    99,
+    99,
+    0
+   ],
+   "Note": [
+    27,
+    27,
+    3
+   ],
+   "Other relationship": [
+    5,
+    0,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    5
+   ],
+   "Other": [
+    3,
+    0,
+    0
+   ]
+  },
+  "st": {
+   "extend without extension point (named point synthesized)": 52,
+   "unnamed boundary": 7,
+   "unnamed actor (violates Actor::must_have_name)": 3,
+   "duplicate name (references ambiguous)": 4,
+   "note attachment resolved": 21,
+   "multiplicity text not a UML multiplicity": 5,
+   "note attachment unresolved (kept as marking)": 1
+  },
+  "ft": {
+   "boundary label": 58,
+   "assoc multiplicity": 530,
+   "extend ext points": 60,
+   "dependency label": 1
+  },
+  "fl": {
+   "boundary label": 0,
+   "assoc multiplicity": 0,
+   "extend ext points": 0,
+   "dependency label": 0
+  },
+  "valid": 77,
+  "stage_a": null
+ },
+ {
+  "source": "gemini",
+  "run": 2,
+  "files": 78,
+  "tot": {
+   "System boundary": [
+    59,
+    59,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    0
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    29,
+    29,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    435,
+    435,
+    0
+   ],
+   "Directed association": [
+    97,
+    97,
+    0
+   ],
+   "Note": [
+    38,
+    38,
+    0
+   ],
+   "Other relationship": [
+    5,
+    5,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    0
+   ],
+   "Other": [
+    3,
+    3,
+    0
+   ]
+  },
+  "tot_uml_only": {
+   "System boundary": [
+    59,
+    59,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    515,
+    515,
+    0
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    51
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    29,
+    29,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    435,
+    435,
+    0
+   ],
+   "Directed association": [
+    97,
+    97,
+    0
+   ],
+   "Note": [
+    38,
+    38,
+    3
+   ],
+   "Other relationship": [
+    5,
+    0,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    5
+   ],
+   "Other": [
+    3,
+    0,
+    0
+   ]
+  },
+  "st": {
+   "extend without extension point (named point synthesized)": 51,
+   "unnamed boundary": 8,
+   "unnamed actor (violates Actor::must_have_name)": 3,
+   "duplicate name (references ambiguous)": 4,
+   "note attachment unresolved (kept as marking)": 5,
+   "note attachment resolved": 27,
+   "multiplicity text not a UML multiplicity": 5
+  },
+  "ft": {
+   "boundary label": 59,
+   "assoc multiplicity": 532,
+   "extend ext points": 60,
+   "dependency label": 1
+  },
+  "fl": {
+   "boundary label": 0,
+   "assoc multiplicity": 0,
+   "extend ext points": 0,
+   "dependency label": 0
+  },
+  "valid": 77,
+  "stage_a": null
+ },
+ {
+  "source": "gemini",
+  "run": 3,
+  "files": 78,
+  "tot": {
+   "System boundary": [
+    59,
+    59,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    514,
+    514,
+    0
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    0
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    29,
+    29,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    427,
+    427,
+    0
+   ],
+   "Directed association": [
+    103,
+    103,
+    0
+   ],
+   "Note": [
+    27,
+    27,
+    0
+   ],
+   "Other relationship": [
+    5,
+    5,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    0
+   ],
+   "Other": [
+    3,
+    3,
+    0
+   ]
+  },
+  "tot_uml_only": {
+   "System boundary": [
+    59,
+    59,
+    0
+   ],
+   "Actor": [
+    238,
+    238,
+    0
+   ],
+   "Use case": [
+    514,
+    514,
+    0
+   ],
+   "Abstract use case": [
+    3,
+    3,
+    0
+   ],
+   "Include": [
+    109,
+    109,
+    0
+   ],
+   "Extend": [
+    60,
+    60,
+    0
+   ],
+   "Extension point": [
+    16,
+    16,
+    54
+   ],
+   "Extend condition": [
+    8,
+    8,
+    0
+   ],
+   "UC generalization": [
+    29,
+    29,
+    0
+   ],
+   "Actor generalization": [
+    28,
+    28,
+    0
+   ],
+   "Bidirectional association": [
+    427,
+    427,
+    0
+   ],
+   "Directed association": [
+    103,
+    103,
+    0
+   ],
+   "Note": [
+    27,
+    27,
+    3
+   ],
+   "Other relationship": [
+    5,
+    0,
+    0
+   ],
+   "Other dependency": [
+    1,
+    1,
+    5
+   ],
+   "Other": [
+    3,
+    0,
+    0
+   ]
+  },
+  "st": {
+   "extend without extension point (named point synthesized)": 54,
+   "unnamed boundary": 7,
+   "unnamed actor (violates Actor::must_have_name)": 3,
+   "duplicate name (references ambiguous)": 3,
+   "note attachment resolved": 20,
+   "multiplicity text not a UML multiplicity": 5,
+   "note attachment unresolved (kept as marking)": 1
+  },
+  "ft": {
+   "boundary label": 59,
+   "assoc multiplicity": 530,
+   "extend ext points": 60,
+   "dependency label": 1
+  },
+  "fl": {
+   "boundary label": 0,
+   "assoc multiplicity": 0,
+   "extend ext points": 0,
+   "dependency label": 0
+  },
+  "valid": 77,
+  "stage_a": null
+ }
+]

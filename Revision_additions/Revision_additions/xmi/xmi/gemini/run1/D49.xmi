@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D49" name="D49">
+    <packagedElement xmi:type="uml:Component" xmi:id="D49_S1" name="Banking System" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D49_A1" name="User" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D49_A2" name="Web Merchant">
+      <generalization xmi:type="uml:Generalization" xmi:id="D49_G1" general="D49_A1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="D49_A3" name="Bank Employee">
+      <generalization xmi:type="uml:Generalization" xmi:id="D49_G2" general="D49_A1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Actor" xmi:id="D49_A4" name="Retail Institution" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D49_A5" name="Bank Database" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D49_U1" name="Transaction" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D49_U2" name="Invalid Card">
+      <extend xmi:type="uml:Extend" xmi:id="D49_X1" extendedCase="D49_U3" extensionLocation="D49_EP1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D49_U3" name="Insert Card">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D49_EP1" name="Extension by Invalid Card">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D49_U4" name="Invalid PIN">
+      <extend xmi:type="uml:Extend" xmi:id="D49_X2" extendedCase="D49_U5" extensionLocation="D49_EP2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D49_U5" name="PIN Validation">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D49_EP2" name="Extension by Invalid PIN">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D49_U6" name="ATM Transaction">
+      <include xmi:type="uml:Include" xmi:id="D49_I1" addition="D49_U1" />
+      <include xmi:type="uml:Include" xmi:id="D49_I2" addition="D49_U3" />
+      <include xmi:type="uml:Include" xmi:id="D49_I3" addition="D49_U5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D49_U7" name="Invalid Login">
+      <extend xmi:type="uml:Extend" xmi:id="D49_X3" extendedCase="D49_U9" extensionLocation="D49_EP3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D49_U8" name="Online Transaction">
+      <include xmi:type="uml:Include" xmi:id="D49_I4" addition="D49_U9" />
+      <include xmi:type="uml:Include" xmi:id="D49_I6" addition="D49_U10" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D49_U9" name="Login">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D49_EP3" name="Extension by Invalid Login">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D49_U10" name="Logout" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D49_U11" name="Client Desktop Transaction">
+      <include xmi:type="uml:Include" xmi:id="D49_I5" addition="D49_U9" />
+      <include xmi:type="uml:Include" xmi:id="D49_I7" addition="D49_U10" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D49_AS1" memberEnd="D49_P1 D49_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P1" type="D49_A1" association="D49_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P2" type="D49_U1" association="D49_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D49_AS2" memberEnd="D49_P3 D49_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P3" type="D49_A1" association="D49_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P4" type="D49_U3" association="D49_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D49_AS3" memberEnd="D49_P5 D49_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P5" type="D49_A1" association="D49_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P6" type="D49_U9" association="D49_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D49_AS4" memberEnd="D49_P7 D49_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P7" type="D49_A4" association="D49_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P8" type="D49_U1" association="D49_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D49_AS5" memberEnd="D49_P9 D49_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P9" type="D49_A5" association="D49_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P10" type="D49_U5" association="D49_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D49_AS6" memberEnd="D49_P11 D49_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P11" type="D49_A5" association="D49_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P12" type="D49_U6" association="D49_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D49_AS7" memberEnd="D49_P13 D49_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P13" type="D49_A5" association="D49_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P14" type="D49_U8" association="D49_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D49_AS8" memberEnd="D49_P15 D49_P16">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P15" type="D49_A5" association="D49_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P16" type="D49_U11" association="D49_AS8" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D49_AS9" memberEnd="D49_P17 D49_P18">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P17" type="D49_A3" association="D49_AS9" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D49_P18" type="D49_U11" association="D49_AS9" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

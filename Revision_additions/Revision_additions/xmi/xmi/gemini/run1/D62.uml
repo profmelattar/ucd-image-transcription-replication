@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D62" name="D62">
+  <packagedElement xmi:type="uml:Component" xmi:id="D62_S1" name="Publish a Story" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D62_A1" name="Writer" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D62_A2" name="Editor" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D62_A3" name="Distributor" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D62_A4" name="Proofreader" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D62_A5" name="Agent" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D62_A6" name="Bookseller" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D62_U1" name="Draft a story" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D62_U2" name="Review story" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D62_U3" name="Suggest edits" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D62_U4" name="Revise story" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D62_U5" name="Sell story" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D62_U6" name="Package story" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D62_U7" name="Deliver story to consumers" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D62_AS1" memberEnd="D62_P1 D62_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P1" type="D62_A1" association="D62_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P2" type="D62_U1" association="D62_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D62_AS2" memberEnd="D62_P3 D62_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P3" type="D62_A1" association="D62_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P4" type="D62_U4" association="D62_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D62_AS3" memberEnd="D62_P5 D62_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P5" type="D62_A2" association="D62_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P6" type="D62_U2" association="D62_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D62_AS4" memberEnd="D62_P7 D62_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P7" type="D62_A2" association="D62_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P8" type="D62_U3" association="D62_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D62_AS5" memberEnd="D62_P9 D62_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P9" type="D62_A3" association="D62_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P10" type="D62_U6" association="D62_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D62_AS6" memberEnd="D62_P11 D62_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P11" type="D62_A4" association="D62_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P12" type="D62_U2" association="D62_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D62_AS7" memberEnd="D62_P13 D62_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P13" type="D62_A4" association="D62_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P14" type="D62_U3" association="D62_AS7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D62_AS8" memberEnd="D62_P15 D62_P16">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P15" type="D62_A5" association="D62_AS8" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P16" type="D62_U5" association="D62_AS8" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D62_AS9" memberEnd="D62_P17 D62_P18">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P17" type="D62_A6" association="D62_AS9" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D62_P18" type="D62_U7" association="D62_AS9" />
+  </packagedElement>
+</uml:Model>

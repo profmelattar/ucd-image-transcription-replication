@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D55" name="D55">
+  <packagedElement xmi:type="uml:Actor" xmi:id="D55_A1" name="General" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D55_A2" name="Poster">
+    <generalization xmi:type="uml:Generalization" xmi:id="D55_G9" general="D55_A1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="D55_A3" name="Manager">
+    <generalization xmi:type="uml:Generalization" xmi:id="D55_G10" general="D55_A2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="D55_A4" name="Admin">
+    <generalization xmi:type="uml:Generalization" xmi:id="D55_G11" general="D55_A3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U1" name="Read Threads" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U2" name="Read Forums" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U3" name="Read Posts" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U4" name="Manage Posts (1st, linked to Poster)" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U5" name="Create Posts">
+    <generalization xmi:type="uml:Generalization" xmi:id="D55_G1" general="D55_U16" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U6" name="Edit Posts">
+    <generalization xmi:type="uml:Generalization" xmi:id="D55_G2" general="D55_U16" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U7" name="Manage Threads" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U8" name="Close Thread">
+    <generalization xmi:type="uml:Generalization" xmi:id="D55_G3" general="D55_U7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U9" name="Delete Threads">
+    <generalization xmi:type="uml:Generalization" xmi:id="D55_G4" general="D55_U7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U10" name="Manage Posts (2nd, linked to Manager)" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U11" name="Delete Posts">
+    <generalization xmi:type="uml:Generalization" xmi:id="D55_G5" general="D55_U17" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U12" name="Manage Forums" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U13" name="Create Forums">
+    <generalization xmi:type="uml:Generalization" xmi:id="D55_G6" general="D55_U12" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U14" name="Edit Forums">
+    <generalization xmi:type="uml:Generalization" xmi:id="D55_G7" general="D55_U12" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U15" name="Delete Forums">
+    <generalization xmi:type="uml:Generalization" xmi:id="D55_G8" general="D55_U12" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U16" name="Manage Posts (1st)">
+    <eAnnotations xmi:id="D55_ann1" source="ucd-transcription">
+      <details xmi:id="D55_det1" key="kind" value="implicit" />
+    </eAnnotations>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D55_U17" name="Manage Posts (2nd)">
+    <eAnnotations xmi:id="D55_ann2" source="ucd-transcription">
+      <details xmi:id="D55_det2" key="kind" value="implicit" />
+    </eAnnotations>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D55_AS1" memberEnd="D55_P1 D55_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D55_P1" type="D55_A1" association="D55_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D55_P2" type="D55_U1" association="D55_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D55_AS2" memberEnd="D55_P3 D55_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D55_P3" type="D55_A1" association="D55_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D55_P4" type="D55_U2" association="D55_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D55_AS3" memberEnd="D55_P5 D55_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D55_P5" type="D55_A1" association="D55_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D55_P6" type="D55_U3" association="D55_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D55_AS4" memberEnd="D55_P7 D55_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D55_P7" type="D55_A2" association="D55_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D55_P8" type="D55_U16" association="D55_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D55_AS5" memberEnd="D55_P9 D55_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D55_P9" type="D55_A3" association="D55_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D55_P10" type="D55_U7" association="D55_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D55_AS6" memberEnd="D55_P11 D55_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D55_P11" type="D55_A3" association="D55_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D55_P12" type="D55_U17" association="D55_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D55_AS7" memberEnd="D55_P13 D55_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D55_P13" type="D55_A4" association="D55_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D55_P14" type="D55_U12" association="D55_AS7" />
+  </packagedElement>
+</uml:Model>

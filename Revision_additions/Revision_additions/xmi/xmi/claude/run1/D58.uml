@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D58" name="D58">
+  <packagedElement xmi:type="uml:Component" xmi:id="D58_S1" name="Automatic Coding Style System" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D58_A1" name="Developer" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D58_A2" name="GitHub" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D58_A3" name="CTO" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D58_U1" name="Running tool locally">
+    <include xmi:type="uml:Include" xmi:id="D58_I1" addition="D58_U5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D58_U2" name="Automatic feedback on commit">
+    <include xmi:type="uml:Include" xmi:id="D58_I2" addition="D58_U5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D58_U3" name="See improvements since last run" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D58_U4" name="Badges showing score" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D58_U5" name="Show code recommendation">
+    <include xmi:type="uml:Include" xmi:id="D58_I3" addition="D58_U6" />
+    <include xmi:type="uml:Include" xmi:id="D58_I4" addition="D58_U7" />
+    <include xmi:type="uml:Include" xmi:id="D58_I5" addition="D58_U8" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D58_U6" name="Coding style should follow framework standards" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D58_U7" name="Coding style as suggestion" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D58_U8" name="Checking if coding guidelines are followed" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D58_U9" name="Define coding guidelines" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D58_U10" name="Code should not be kept" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D58_AS1" memberEnd="D58_P1 D58_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P1" type="D58_A1" association="D58_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P2" type="D58_U1" association="D58_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D58_AS2" memberEnd="D58_P3 D58_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P3" type="D58_A1" association="D58_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P4" type="D58_U2" association="D58_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D58_AS3" memberEnd="D58_P5 D58_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P5" type="D58_A1" association="D58_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P6" type="D58_U3" association="D58_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D58_AS4" memberEnd="D58_P7 D58_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P7" type="D58_A1" association="D58_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P8" type="D58_U4" association="D58_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D58_AS5" memberEnd="D58_P9 D58_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P9" type="D58_A2" association="D58_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P10" type="D58_U2" association="D58_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D58_AS6" memberEnd="D58_P11 D58_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P11" type="D58_A2" association="D58_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P12" type="D58_U3" association="D58_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D58_AS7" memberEnd="D58_P13 D58_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P13" type="D58_A3" association="D58_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P14" type="D58_U9" association="D58_AS7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D58_AS8" memberEnd="D58_P15 D58_P16">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P15" type="D58_A3" association="D58_AS8" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D58_P16" type="D58_U10" association="D58_AS8" />
+  </packagedElement>
+</uml:Model>

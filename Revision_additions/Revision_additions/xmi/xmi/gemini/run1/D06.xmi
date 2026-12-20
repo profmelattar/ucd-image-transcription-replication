@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D06" name="D06">
+    <packagedElement xmi:type="uml:Actor" xmi:id="D06_A1" name="Customer" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D06_A2" name="Guest" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D06_A3" name="Admin" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D06_U1" name="Browse Items" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D06_U2" name="Add to Cart" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D06_U3" name="Write Review">
+      <extend xmi:type="uml:Extend" xmi:id="D06_X1" extendedCase="D06_U4" extensionLocation="D06_EP1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D06_U4" name="Checkout">
+      <include xmi:type="uml:Include" xmi:id="D06_I1" addition="D06_U7" />
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D06_EP1" name="Extension by Write Review">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D06_U5" name="Register" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D06_U6" name="Log In" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D06_U7" name="Make Payment" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D06_U8" name="Manage Products" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D06_U9" name="Manage Orders" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D06_AS1" memberEnd="D06_P1 D06_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P1" type="D06_A1" association="D06_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P2" type="D06_U1" association="D06_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D06_AS2" memberEnd="D06_P3 D06_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P3" type="D06_A1" association="D06_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P4" type="D06_U2" association="D06_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D06_AS3" memberEnd="D06_P5 D06_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P5" type="D06_A1" association="D06_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P6" type="D06_U3" association="D06_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D06_AS4" memberEnd="D06_P7 D06_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P7" type="D06_A1" association="D06_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P8" type="D06_U4" association="D06_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D06_AS5" memberEnd="D06_P9 D06_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P9" type="D06_A2" association="D06_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P10" type="D06_U1" association="D06_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D06_AS6" memberEnd="D06_P11 D06_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P11" type="D06_A2" association="D06_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P12" type="D06_U5" association="D06_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D06_AS7" memberEnd="D06_P13 D06_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P13" type="D06_A2" association="D06_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P14" type="D06_U6" association="D06_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D06_AS8" memberEnd="D06_P15 D06_P16">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P15" type="D06_A3" association="D06_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P16" type="D06_U8" association="D06_AS8" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D06_AS9" memberEnd="D06_P17 D06_P18">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P17" type="D06_A3" association="D06_AS9" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D06_P18" type="D06_U9" association="D06_AS9" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

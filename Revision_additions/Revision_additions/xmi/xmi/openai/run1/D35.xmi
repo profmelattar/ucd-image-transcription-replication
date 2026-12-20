@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D35" name="D35">
+    <packagedElement xmi:type="uml:Actor" xmi:id="D35_A1" name="Authentication" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D35_A2" name="Identity Provider" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D35_A3" name="Credit Payment Service" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D35_A4" name="PayPal" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D35_U1" name="Checkout">
+      <include xmi:type="uml:Include" xmi:id="D35_I1" addition="D35_U2" />
+      <include xmi:type="uml:Include" xmi:id="D35_I2" addition="D35_U6" />
+      <include xmi:type="uml:Include" xmi:id="D35_I4" addition="D35_U8" />
+      <include xmi:type="uml:Include" xmi:id="D35_I5" addition="D35_U9" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D35_U2" name="Customer Authentication" isAbstract="true" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D35_U3" name="User Sign-In">
+      <generalization xmi:type="uml:Generalization" xmi:id="D35_G1" general="D35_U2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D35_U4" name="Remember Me">
+      <generalization xmi:type="uml:Generalization" xmi:id="D35_G2" general="D35_U2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D35_U5" name="Single Sign-On">
+      <generalization xmi:type="uml:Generalization" xmi:id="D35_G3" general="D35_U2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D35_U6" name="View / Update Shopping Cart">
+      <include xmi:type="uml:Include" xmi:id="D35_I3" addition="D35_U7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D35_U7" name="Calculate Total" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D35_U8" name="Calculate Taxes and Shipping" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D35_U9" name="Payment" isAbstract="true" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D35_U10" name="Payment By Credit">
+      <generalization xmi:type="uml:Generalization" xmi:id="D35_G4" general="D35_U9" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D35_U11" name="Payment By PayPal">
+      <generalization xmi:type="uml:Generalization" xmi:id="D35_G5" general="D35_U9" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D35_AS1" memberEnd="D35_P1 D35_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D35_P1" type="D35_A1" association="D35_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D35_P2" type="D35_U3" association="D35_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D35_AS2" memberEnd="D35_P3 D35_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D35_P3" type="D35_A1" association="D35_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D35_P4" type="D35_U4" association="D35_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D35_AS3" memberEnd="D35_P5 D35_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D35_P5" type="D35_A1" association="D35_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D35_P6" type="D35_U5" association="D35_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D35_AS4" memberEnd="D35_P7 D35_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D35_P7" type="D35_A2" association="D35_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D35_P8" type="D35_U5" association="D35_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D35_AS5" memberEnd="D35_P9 D35_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D35_P9" type="D35_A3" association="D35_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D35_P10" type="D35_U10" association="D35_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D35_AS6" memberEnd="D35_P11 D35_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D35_P11" type="D35_A4" association="D35_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D35_P12" type="D35_U11" association="D35_AS6" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

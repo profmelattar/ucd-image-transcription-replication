@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D78" name="D78">
+  <packagedElement xmi:type="uml:Actor" xmi:id="D78_A1" name=":Customer" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D78_U1" name="Browse Book Catalogue" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D78_U2" name="Locate Book by Title or Author" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D78_U3" name="Request Unlisted Book" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D78_AS1" memberEnd="D78_P1 D78_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D78_P1" type="D78_A1" association="D78_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D78_P2" type="D78_U1" association="D78_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D78_AS2" memberEnd="D78_P3 D78_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D78_P3" type="D78_A1" association="D78_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D78_P4" type="D78_U2" association="D78_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D78_AS3" memberEnd="D78_P5 D78_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D78_P5" type="D78_A1" association="D78_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D78_P6" type="D78_U3" association="D78_AS3" />
+  </packagedElement>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D78_N1">
+    <body>“This diagram illustrates the use cases that support searching for a book and browsing the resultant record set. The customer can enter browse criteria and scroll through the results. The user can select an item for addition to their current shopping cart.”</body>
+  </ownedComment>
+</uml:Model>

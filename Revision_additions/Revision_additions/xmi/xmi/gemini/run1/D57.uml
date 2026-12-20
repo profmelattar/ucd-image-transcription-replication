@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D57" name="D57">
+  <packagedElement xmi:type="uml:Component" xmi:id="D57_S1" name="System" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D57_A1" name="Member" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D57_A2" name="Librarian" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U1" name="Inquiry for Membership" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U2" name="Request for Book Issue" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U3" name="Request for Book Return">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D57_EP1" name="Extension by Pay Fine">
+      <eAnnotations xmi:id="D57_ann1" source="ucd-transcription">
+        <details xmi:id="D57_det1" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U4" name="Pay Fine">
+    <extend xmi:type="uml:Extend" xmi:id="D57_X1" extendedCase="D57_U3" extensionLocation="D57_EP1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U5" name="Search Book" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U6" name="Cancel Membership" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U7" name="Issue Membership Card" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U8" name="Issue Book" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U9" name="Maintain Book Records">
+    <include xmi:type="uml:Include" xmi:id="D57_I1" addition="D57_U10" />
+    <include xmi:type="uml:Include" xmi:id="D57_I2" addition="D57_U11" />
+    <include xmi:type="uml:Include" xmi:id="D57_I3" addition="D57_U12" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U10" name="Add Book" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U11" name="Remove Book" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U12" name="Update Book" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U13" name="Return Book">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D57_EP2" name="Extension by Charge Late Return Fine">
+      <eAnnotations xmi:id="D57_ann2" source="ucd-transcription">
+        <details xmi:id="D57_det2" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U14" name="Charge Late Return Fine">
+    <extend xmi:type="uml:Extend" xmi:id="D57_X2" extendedCase="D57_U13" extensionLocation="D57_EP2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D57_U15" name="Update Member Details" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D57_AS1" memberEnd="D57_P1 D57_P2" navigableOwnedEnd="D57_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P1" type="D57_A1" association="D57_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P2" type="D57_U1" association="D57_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D57_AS2" memberEnd="D57_P3 D57_P4" navigableOwnedEnd="D57_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P3" type="D57_A1" association="D57_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P4" type="D57_U2" association="D57_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D57_AS3" memberEnd="D57_P5 D57_P6" navigableOwnedEnd="D57_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P5" type="D57_A1" association="D57_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P6" type="D57_U3" association="D57_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D57_AS4" memberEnd="D57_P7 D57_P8" navigableOwnedEnd="D57_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P7" type="D57_A1" association="D57_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P8" type="D57_U5" association="D57_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D57_AS5" memberEnd="D57_P9 D57_P10" navigableOwnedEnd="D57_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P9" type="D57_A2" association="D57_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P10" type="D57_U6" association="D57_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D57_AS6" memberEnd="D57_P11 D57_P12" navigableOwnedEnd="D57_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P11" type="D57_A2" association="D57_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P12" type="D57_U7" association="D57_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D57_AS7" memberEnd="D57_P13 D57_P14" navigableOwnedEnd="D57_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P13" type="D57_A2" association="D57_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P14" type="D57_U8" association="D57_AS7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D57_AS8" memberEnd="D57_P15 D57_P16" navigableOwnedEnd="D57_P16">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P15" type="D57_A2" association="D57_AS8" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P16" type="D57_U9" association="D57_AS8" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D57_AS9" memberEnd="D57_P17 D57_P18" navigableOwnedEnd="D57_P18">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P17" type="D57_A2" association="D57_AS9" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P18" type="D57_U13" association="D57_AS9" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D57_AS10" memberEnd="D57_P19 D57_P20" navigableOwnedEnd="D57_P20">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P19" type="D57_A2" association="D57_AS10" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D57_P20" type="D57_U15" association="D57_AS10" />
+  </packagedElement>
+</uml:Model>

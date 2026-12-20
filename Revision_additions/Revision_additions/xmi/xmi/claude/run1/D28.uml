@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D28" name="D28">
+  <packagedElement xmi:type="uml:Component" xmi:id="D28_S1" name="Aeroplane" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D28_A1" name="Pilot" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D28_A2" name="Autopilot" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D28_U1" name="Turn on engine" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D28_U2" name="Fly plane">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D28_EP1" name="Extension by Fly plane autopilot">
+      <eAnnotations xmi:id="D28_ann1" source="ucd-transcription">
+        <details xmi:id="D28_det1" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D28_U3" name="Fly plane autopilot">
+    <extend xmi:type="uml:Extend" xmi:id="D28_X1" extendedCase="D28_U2" extensionLocation="D28_EP1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D28_AS1" memberEnd="D28_P1 D28_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D28_P1" type="D28_A1" association="D28_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D28_P2" type="D28_U1" association="D28_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D28_AS2" memberEnd="D28_P3 D28_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D28_P3" type="D28_A1" association="D28_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D28_P4" type="D28_U2" association="D28_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D28_AS3" memberEnd="D28_P5 D28_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D28_P5" type="D28_A2" association="D28_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D28_P6" type="D28_U3" association="D28_AS3" />
+  </packagedElement>
+</uml:Model>

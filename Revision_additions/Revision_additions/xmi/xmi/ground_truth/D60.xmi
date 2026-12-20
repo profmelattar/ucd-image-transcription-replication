@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D60" name="D60">
+    <packagedElement xmi:type="uml:Component" xmi:id="D60_S1" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D60_A1" name="Student" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D60_A2" name="Tutor" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D60_U1" name="Define controversial issue" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D60_U2" name="Invent argumentation" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D60_U3" name="Assess argumentation" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D60_U4" name="write up arguments" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D60_U5" name="comment on arguments and essay" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D60_AS1" memberEnd="D60_P1 D60_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P1" type="D60_A1" association="D60_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P2" type="D60_U1" association="D60_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D60_AS2" memberEnd="D60_P3 D60_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P3" type="D60_A1" association="D60_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P4" type="D60_U2" association="D60_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D60_AS3" memberEnd="D60_P5 D60_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P5" type="D60_A1" association="D60_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P6" type="D60_U3" association="D60_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D60_AS4" memberEnd="D60_P7 D60_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P7" type="D60_A1" association="D60_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P8" type="D60_U4" association="D60_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D60_AS5" memberEnd="D60_P9 D60_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P9" type="D60_A1" association="D60_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P10" type="D60_U5" association="D60_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D60_AS6" memberEnd="D60_P11 D60_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P11" type="D60_A2" association="D60_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P12" type="D60_U1" association="D60_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D60_AS7" memberEnd="D60_P13 D60_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P13" type="D60_A2" association="D60_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P14" type="D60_U3" association="D60_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D60_AS8" memberEnd="D60_P15 D60_P16">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P15" type="D60_A2" association="D60_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D60_P16" type="D60_U5" association="D60_AS8" />
+    </packagedElement>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N1" annotatedElement="D60_U1">
+      <body>“Interactive Template”</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N2" annotatedElement="D60_U1">
+      <body>“Commenting area”</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N3" annotatedElement="D60_U2">
+      <body>“Interactive Template”</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N4" annotatedElement="D60_U2">
+      <body>“draw area”</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N5" annotatedElement="D60_U2">
+      <body>“Diagra…” (truncated)</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N6" annotatedElement="D60_U2">
+      <body>“coach’s feedback”</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N7" annotatedElement="D60_U3">
+      <body>“Interactive Template”</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N8" annotatedElement="D60_U3">
+      <body>“Commenting area”</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N9" annotatedElement="D60_U3">
+      <body>“Diagra…” (truncated)</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N10" annotatedElement="D60_U3">
+      <body>“coach’s feedback”</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N11" annotatedElement="D60_U4">
+      <body>“Interactive Template”</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N12" annotatedElement="D60_U4">
+      <body>“Essay editor”</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N13" annotatedElement="D60_U4">
+      <body>“Diagra…” (truncated)</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N14" annotatedElement="D60_U4">
+      <body>“Commenting area”</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N15" annotatedElement="D60_U5">
+      <body>“Essay editor”</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N16" annotatedElement="D60_U5">
+      <body>“Diagra…” (truncated)</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="D60_N17" annotatedElement="D60_U5">
+      <body>“Commenting area”</body>
+    </ownedComment>
+  </uml:Model>
+</xmi:XMI>

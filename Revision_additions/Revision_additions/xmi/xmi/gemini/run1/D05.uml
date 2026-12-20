@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D05" name="D05">
+  <packagedElement xmi:type="uml:Actor" xmi:id="D05_A1" name="Student" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D05_A2" name="Financial Institution" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D05_A3" name="Grade Admistrator" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D05_A4" name="Instructor" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D05_A5" name="Post Office" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D05_A6" name="Registrar" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D05_A7" name="Researcher" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U1" name="Obtain Student Grant" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U2" name="Obtain Student Loan" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U3" name="Reimburse Course Fees" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U4" name="Pay Fees" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U5" name="Drop out of School" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U6" name="Graduate From School" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U7" name="Enroll in seminar" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U8" name="Drop seminar" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U9" name="Attend seminar" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U10" name="Finish seminar" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U11" name="Distribute Transcripts">
+    <extend xmi:type="uml:Extend" xmi:id="D05_X1" extendedCase="D05_U14" extensionLocation="D05_EP1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U12" name="Distribute Fee Schedule">
+    <extend xmi:type="uml:Extend" xmi:id="D05_X2" extendedCase="D05_U14" extensionLocation="D05_EP2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U13" name="Distribute Schedules">
+    <extend xmi:type="uml:Extend" xmi:id="D05_X3" extendedCase="D05_U14" extensionLocation="D05_EP3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U14" name="Distribute Information to Students">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D05_EP1" name="Extension by Distribute Transcripts">
+      <eAnnotations xmi:id="D05_ann1" source="ucd-transcription">
+        <details xmi:id="D05_det1" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D05_EP2" name="Extension by Distribute Fee Schedule">
+      <eAnnotations xmi:id="D05_ann2" source="ucd-transcription">
+        <details xmi:id="D05_det2" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D05_EP3" name="Extension by Distribute Schedules">
+      <eAnnotations xmi:id="D05_ann3" source="ucd-transcription">
+        <details xmi:id="D05_det3" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U15" name="Input student marks" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U16" name="Print Teaching Schedule" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U17" name="Teach Seminar" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D05_U18" name="Apply for Grant" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS1" memberEnd="D05_P1 D05_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P1" type="D05_A1" association="D05_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P2" type="D05_U1" association="D05_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS2" memberEnd="D05_P3 D05_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P3" type="D05_A1" association="D05_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P4" type="D05_U2" association="D05_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS3" memberEnd="D05_P5 D05_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P5" type="D05_A1" association="D05_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P6" type="D05_U3" association="D05_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS4" memberEnd="D05_P7 D05_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P7" type="D05_A1" association="D05_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P8" type="D05_U4" association="D05_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS5" memberEnd="D05_P9 D05_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P9" type="D05_A1" association="D05_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P10" type="D05_U5" association="D05_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS6" memberEnd="D05_P11 D05_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P11" type="D05_A1" association="D05_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P12" type="D05_U6" association="D05_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS7" memberEnd="D05_P13 D05_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P13" type="D05_A1" association="D05_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P14" type="D05_U7" association="D05_AS7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS8" memberEnd="D05_P15 D05_P16">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P15" type="D05_A1" association="D05_AS8" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P16" type="D05_U8" association="D05_AS8" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS9" memberEnd="D05_P17 D05_P18">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P17" type="D05_A1" association="D05_AS9" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P18" type="D05_U9" association="D05_AS9" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS10" memberEnd="D05_P19 D05_P20">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P19" type="D05_A1" association="D05_AS10" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P20" type="D05_U10" association="D05_AS10" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS11" memberEnd="D05_P21 D05_P22">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P21" type="D05_A2" association="D05_AS11" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P22" type="D05_U1" association="D05_AS11" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS12" memberEnd="D05_P23 D05_P24">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P23" type="D05_A2" association="D05_AS12" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P24" type="D05_U2" association="D05_AS12" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS13" memberEnd="D05_P25 D05_P26">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P25" type="D05_A2" association="D05_AS13" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P26" type="D05_U3" association="D05_AS13" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS14" memberEnd="D05_P27 D05_P28">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P27" type="D05_A3" association="D05_AS14" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P28" type="D05_U15" association="D05_AS14" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS15" memberEnd="D05_P29 D05_P30">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P29" type="D05_A4" association="D05_AS15" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P30" type="D05_U16" association="D05_AS15" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS16" memberEnd="D05_P31 D05_P32">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P31" type="D05_A4" association="D05_AS16" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P32" type="D05_U17" association="D05_AS16" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS17" memberEnd="D05_P33 D05_P34">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P33" type="D05_A5" association="D05_AS17" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P34" type="D05_U14" association="D05_AS17" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS18" memberEnd="D05_P35 D05_P36">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P35" type="D05_A6" association="D05_AS18" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P36" type="D05_U14" association="D05_AS18" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS19" memberEnd="D05_P37 D05_P38">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P37" type="D05_A6" association="D05_AS19" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P38" type="D05_U8" association="D05_AS19" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D05_AS20" memberEnd="D05_P39 D05_P40">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P39" type="D05_A7" association="D05_AS20" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D05_P40" type="D05_U18" association="D05_AS20" />
+  </packagedElement>
+</uml:Model>

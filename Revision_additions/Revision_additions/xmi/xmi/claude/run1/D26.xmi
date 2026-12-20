@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D26" name="D26">
+    <packagedElement xmi:type="uml:Component" xmi:id="D26_S1" name="Bank ATM" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D26_A1" name="Customer" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D26_A2" name="ATM Technician" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D26_A3" name="Bank" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D26_U1" name="Check Balances" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D26_U2" name="Deposit Funds" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D26_U3" name="Withdraw Cash" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D26_U4" name="Transfer Funds" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D26_U5" name="Maintenance" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D26_U6" name="Repair" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D26_AS1" memberEnd="D26_P1 D26_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P1" type="D26_A1" association="D26_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P2" type="D26_U1" association="D26_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D26_AS2" memberEnd="D26_P3 D26_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P3" type="D26_A1" association="D26_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P4" type="D26_U2" association="D26_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D26_AS3" memberEnd="D26_P5 D26_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P5" type="D26_A1" association="D26_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P6" type="D26_U3" association="D26_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D26_AS4" memberEnd="D26_P7 D26_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P7" type="D26_A1" association="D26_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P8" type="D26_U4" association="D26_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D26_AS5" memberEnd="D26_P9 D26_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P9" type="D26_A2" association="D26_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P10" type="D26_U5" association="D26_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D26_AS6" memberEnd="D26_P11 D26_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P11" type="D26_A2" association="D26_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P12" type="D26_U6" association="D26_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D26_AS7" memberEnd="D26_P13 D26_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P13" type="D26_A3" association="D26_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P14" type="D26_U1" association="D26_AS7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D26_AS8" memberEnd="D26_P15 D26_P16">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P15" type="D26_A3" association="D26_AS8" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P16" type="D26_U2" association="D26_AS8" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D26_AS9" memberEnd="D26_P17 D26_P18">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P17" type="D26_A3" association="D26_AS9" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P18" type="D26_U3" association="D26_AS9" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D26_AS10" memberEnd="D26_P19 D26_P20">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P19" type="D26_A3" association="D26_AS10" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P20" type="D26_U4" association="D26_AS10" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D26_AS11" memberEnd="D26_P21 D26_P22">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P21" type="D26_A3" association="D26_AS11" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P22" type="D26_U5" association="D26_AS11" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D26_AS12" memberEnd="D26_P23 D26_P24">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P23" type="D26_A3" association="D26_AS12" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D26_P24" type="D26_U6" association="D26_AS12" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

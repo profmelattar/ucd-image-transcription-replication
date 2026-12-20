@@ -1,0 +1,124 @@
+claude	H02	Extend condition	EXTRA	runs 1,2,3	if grain is out of spec | plan production→replan production
+claude	H06	Extend condition	EXTRA	runs 1,2,3	{member type=gold member} | handle gold memberships→renew loan
+claude	H08	System boundary	EXTRA	runs 1,2,3	no
+claude	H08	System boundary	STRICT EXTRA BOUNDARY	runs 1,2,3	1
+claude	H09	Extend	EXTRA	runs 2	update profile→view profile
+claude	H09	Extend	MISSING	runs 2	view profile→update profile
+claude	H10	Use case	EXTRA	runs 1,2,3	view bag (voucher/gift)
+claude	H10	Use case	MISSING	runs 1,2,3	view bag
+claude	H12	Bidirectional association	EXTRA	runs 1,2,3	coordinator | create the application of the project (phase 1)
+claude	H12	Bidirectional association	EXTRA	runs 1,2,3	coordinator | create the project (phase 2)
+claude	H12	Bidirectional association	MISSING	runs 1,2,3	coordinator | create the application of the project
+claude	H12	Bidirectional association	MISSING	runs 1,2,3	coordinator | create the project
+claude	H12	Directed association	EXTRA	runs 1,2,3	project manager | appoint the project manager
+claude	H12	Directed association	MISSING	runs 1,2,3	appoint the project manager | project manager
+claude	H12	Use case	EXTRA	runs 1,2,3	create the application of the project (phase 1)
+claude	H12	Use case	EXTRA	runs 1,2,3	create the project (phase 2)
+claude	H12	Use case	MISSING	runs 1,2,3	create the application of the project
+claude	H12	Use case	MISSING	runs 1,2,3	create the project
+claude	H15	Extend condition	EXTRA	runs 1,2,3	system security is high | log in secure→log in
+claude	H15	Extension point	EXTRA	runs 1,2,3	card inserted: after step user insert card | log in
+claude	H15	Extension point	EXTRA	runs 1,2,3	pin entered: after step user enter pin | log in
+claude	H15	Extension point	MISSING	runs 1,2,3	card inserted: | log in
+claude	H15	Extension point	MISSING	runs 1,2,3	pin entered: | log in
+claude	H15	UC generalization	MISSING	runs 1,2,3	system security is high
+gemini	H02	Bidirectional association	EXTRA	runs 3	farmer | declare future grain shipment intent
+gemini	H02	Bidirectional association	EXTRA	runs 1	grain transportation | load grain
+gemini	H02	Bidirectional association	EXTRA	runs 1,3	grain transportation | schedule grain shipment to plant
+gemini	H02	Bidirectional association	EXTRA	runs 1	grain transportation | tag shipment with test results
+gemini	H02	Bidirectional association	EXTRA	runs 1	grain vendor | declare future grain shipment intent
+gemini	H02	Bidirectional association	EXTRA	runs 3	grain vendor | perform basic grain analysis
+gemini	H02	Bidirectional association	EXTRA	runs 3	production engineering/ quality assurance | compare detailed results to standard
+gemini	H02	Bidirectional association	EXTRA	runs 1,2,3	production management | forecast grain needs
+gemini	H02	Bidirectional association	EXTRA	runs 1	production management | reschedule production for product
+gemini	H02	Bidirectional association	EXTRA	runs 3	shipping/receiving deptartment | request grain shipment
+gemini	H02	Bidirectional association	EXTRA	runs 1	shipping/receiving deptartment | transfer test results to qa
+gemini	H02	Bidirectional association	EXTRA	runs 2	shipping/receiving deptartment | verify quality of grain
+gemini	H02	Bidirectional association	MISSING	runs 1,2,3	grain transportation | ship grain to plant
+gemini	H02	Bidirectional association	MISSING	runs 1,3	grain vendor | acquire grain for resale
+gemini	H02	Bidirectional association	MISSING	runs 1,2,3	grain vendor | request grain shipment
+gemini	H02	Bidirectional association	MISSING	runs 1,3	grain vendor | ship grain to plant
+gemini	H02	Bidirectional association	MISSING	runs 2,3	production engineering/ quality assurance | test quality of final product
+gemini	H02	Bidirectional association	MISSING	runs 1,2	production engineering/ quality assurance | transfer test results to qa
+gemini	H02	Bidirectional association	MISSING	runs 1,2	production management | make product
+gemini	H02	Bidirectional association	MISSING	runs 2	resource management | acquire replacement grain for out of spec lot
+gemini	H02	Bidirectional association	MISSING	runs 1,3	resource management | forecast grain needs
+gemini	H02	Extend	EXTRA	runs 1,2,3	replan production→plan production
+gemini	H02	Extend	MISSING	runs 1,2,3	plan production→replan production
+gemini	H02	Extend condition	EXTRA	runs 1,2,3	if grain is out of spec | replan production→plan production
+gemini	H02	Include	EXTRA	runs 1	forecast grain needs→plan production
+gemini	H02	Include	EXTRA	runs 1,2	plan adjustments to production process→plan production
+gemini	H02	Include	EXTRA	runs 2	receive grain shipment→assign lot # for this shipment
+gemini	H02	Include	EXTRA	runs 2	receive grain shipment→tag shipment with test results
+gemini	H02	Include	EXTRA	runs 3	schedule grain shipment to plant→ship grain to plant
+gemini	H02	Include	MISSING	runs 1	plan production→forecast grain needs
+gemini	H02	Include	MISSING	runs 1,2	plan production→plan adjustments to production process
+gemini	H02	Include	MISSING	runs 3	prepare grain for shipment→perform basic grain analysis
+gemini	H02	Include	MISSING	runs 3	ship grain to plant→schedule grain shipment to plant
+gemini	H02	Include	MISSING	runs 2	ship grain to plant→tag shipment with test results
+gemini	H02	UC generalization	EXTRA	runs 3	prepare grain for shipment→perform basic grain analysis
+gemini	H06	Extend condition	EXTRA	runs 1,2,3	{member type=gold member} | handle gold memberships→renew loan
+gemini	H08	System boundary	EXTRA	runs 1,2	no
+gemini	H08	System boundary	EXTRA	runs 3	yes
+gemini	H08	System boundary	STRICT EXTRA BOUNDARY	runs 1,2,3	1
+gemini	H09	Directed association	EXTRA	runs 3	donor | registration
+gemini	H09	Directed association	MISSING	runs 1,2	admin | view profile
+gemini	H09	Directed association	MISSING	runs 1	donor | make request
+gemini	H09	Directed association	MISSING	runs 3	patient | search
+gemini	H09	Directed association	MISSING	runs 3	patient | view profile
+gemini	H09	Extend	EXTRA	runs 1,2,3	update profile→view profile
+gemini	H09	Extend	MISSING	runs 1,2,3	view profile→update profile
+gemini	H10	Use case	EXTRA	runs 1,2,3	view bag (voucher/gift)
+gemini	H10	Use case	MISSING	runs 1,2,3	view bag
+gemini	H12	Actor generalization	EXTRA	runs 1	collaborator→coordinator
+gemini	H12	Actor generalization	EXTRA	runs 2,3	coordinator→collaborator
+gemini	H12	Bidirectional association	EXTRA	runs 2	collaborator | view portfolio project
+gemini	H12	Bidirectional association	EXTRA	runs 1,2,3	coordinator | create the application of the project (phase 1)
+gemini	H12	Bidirectional association	EXTRA	runs 1,2,3	coordinator | create the project (phase 2)
+gemini	H12	Bidirectional association	MISSING	runs 1,2,3	coordinator | create the application of the project
+gemini	H12	Bidirectional association	MISSING	runs 1,2,3	coordinator | create the project
+gemini	H12	Bidirectional association	MISSING	runs 2,3	project manager | view statistics
+gemini	H12	Directed association	EXTRA	runs 1,2,3	project manager | appoint the project manager
+gemini	H12	Directed association	MISSING	runs 1,2,3	appoint the project manager | project manager
+gemini	H12	Directed association	MISSING	runs 1,2,3	collaborator | generate alerts
+gemini	H12	Use case	EXTRA	runs 1,2,3	create the application of the project (phase 1)
+gemini	H12	Use case	EXTRA	runs 1,2,3	create the project (phase 2)
+gemini	H12	Use case	MISSING	runs 1,2,3	create the application of the project
+gemini	H12	Use case	MISSING	runs 1,2,3	create the project
+gemini	H15	Bidirectional association	MISSING	runs 1,3	patient | discharge patient
+gemini	H15	Extend condition	EXTRA	runs 1,2,3	system security is high | log in secure→log in
+gemini	H15	Extension point	EXTRA	runs 1,2,3	card inserted: after step user insert card | log in
+gemini	H15	Extension point	EXTRA	runs 1,2,3	pin entered: after step user enter pin | log in
+gemini	H15	Extension point	MISSING	runs 1,2,3	card inserted: | log in
+gemini	H15	Extension point	MISSING	runs 1,2,3	pin entered: | log in
+gemini	H15	UC generalization	MISSING	runs 1,2,3	system security is high
+openai	H02	Extend condition	EXTRA	runs 1,2,3	if grain is out of spec | plan production→replan production
+openai	H02	System boundary	STRICT EXTRA BOUNDARY	runs 1,2,3	2
+openai	H06	Extend condition	EXTRA	runs 1,3	[member type=gold member] | handle gold memberships→renew loan
+openai	H06	Extend condition	EXTRA	runs 2	[member.type=gold member] | handle gold memberships→renew loan
+openai	H08	System boundary	EXTRA	runs 1,2,3	yes
+openai	H08	System boundary	STRICT EXTRA BOUNDARY	runs 1,2,3	1
+openai	H10	Use case	EXTRA	runs 1,2,3	view bag (voucher/gift)
+openai	H10	Use case	MISSING	runs 1,2,3	view bag
+openai	H12	Bidirectional association	EXTRA	runs 1,2,3	coordinator | create the application of the project (phase 1)
+openai	H12	Bidirectional association	EXTRA	runs 1,2,3	coordinator | create the project (phase 2)
+openai	H12	Bidirectional association	MISSING	runs 1,2,3	coordinator | create the application of the project
+openai	H12	Bidirectional association	MISSING	runs 1,2,3	coordinator | create the project
+openai	H12	Directed association	EXTRA	runs 2,3	collaborator | operate alerts
+openai	H12	Directed association	EXTRA	runs 1,2,3	project manager | appoint the project manager
+openai	H12	Directed association	MISSING	runs 1,2,3	appoint the project manager | project manager
+openai	H12	Directed association	MISSING	runs 2,3	collaborator | generate alerts
+openai	H12	Extension point	EXTRA	runs 2,3	operate alerts | define the project team
+openai	H12	Extension point	MISSING	runs 2,3	generate alerts | define the project team
+openai	H12	Use case	EXTRA	runs 1,2,3	create the application of the project (phase 1)
+openai	H12	Use case	EXTRA	runs 1,2,3	create the project (phase 2)
+openai	H12	Use case	EXTRA	runs 2,3	operate alerts
+openai	H12	Use case	MISSING	runs 1,2,3	create the application of the project
+openai	H12	Use case	MISSING	runs 1,2,3	create the project
+openai	H12	Use case	MISSING	runs 2,3	generate alerts
+openai	H15	Extend condition	EXTRA	runs 1,2,3	system security is high | log in secure→log in
+openai	H15	Extension point	EXTRA	runs 1,2,3	card inserted: after step user insert card | log in
+openai	H15	Extension point	EXTRA	runs 1,2,3	pin entered: after step user enter pin | log in
+openai	H15	Extension point	MISSING	runs 1,2,3	card inserted: | log in
+openai	H15	Extension point	MISSING	runs 1,2,3	pin entered: | log in
+openai	H15	UC generalization	MISSING	runs 1,2,3	system security is high

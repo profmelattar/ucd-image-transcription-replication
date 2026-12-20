@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D22" name="D22">
+  <packagedElement xmi:type="uml:Actor" xmi:id="D22_A1" name="Actor (left)" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D22_A2" name="Actor (right)" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D22_U1" name="Open Account" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D22_U2" name="Deposit Funds">
+    <include xmi:type="uml:Include" xmi:id="D22_I1" addition="D22_U5" />
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D22_EP1" name="Extension by Calculate Bonus">
+      <eAnnotations xmi:id="D22_ann1" source="ucd-transcription">
+        <details xmi:id="D22_det1" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D22_U3" name="Calculate Bonus">
+    <extend xmi:type="uml:Extend" xmi:id="D22_X1" extendedCase="D22_U2" extensionLocation="D22_EP1">
+      <condition xmi:type="uml:Constraint" xmi:id="D22_C1">
+        <specification xmi:type="uml:OpaqueExpression" xmi:id="D22_O1">
+          <body>Amount over $10,000</body>
+        </specification>
+      </condition>
+    </extend>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D22_U4" name="Withdraw Funds">
+    <include xmi:type="uml:Include" xmi:id="D22_I2" addition="D22_U5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D22_U5" name="Update Balance" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D22_AS1" memberEnd="D22_P1 D22_P2" navigableOwnedEnd="D22_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D22_P1" type="D22_A1" association="D22_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D22_P2" type="D22_U1" association="D22_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D22_AS2" memberEnd="D22_P3 D22_P4" navigableOwnedEnd="D22_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D22_P3" type="D22_A1" association="D22_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D22_P4" type="D22_U2" association="D22_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D22_AS3" memberEnd="D22_P5 D22_P6" navigableOwnedEnd="D22_P5">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D22_P5" type="D22_A2" association="D22_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D22_P6" type="D22_U1" association="D22_AS3" />
+  </packagedElement>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D22_N1" annotatedElement="D22_X1">
+    <body>“Amount over $10,000”</body>
+  </ownedComment>
+</uml:Model>

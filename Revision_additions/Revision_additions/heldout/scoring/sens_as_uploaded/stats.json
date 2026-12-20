@@ -1,0 +1,5161 @@
+{
+ "diagrams_with_type": {
+  "System boundary": 8,
+  "Actor": 15,
+  "Use case": 15,
+  "Abstract use case": 0,
+  "Include": 9,
+  "Extend": 6,
+  "Extension point": 3,
+  "Extend condition": 0,
+  "UC generalization": 2,
+  "Actor generalization": 3,
+  "Bidirectional association": 10,
+  "Directed association": 6,
+  "Note": 3,
+  "Other relationship": 0,
+  "Other dependency": 0,
+  "Other": 0
+ },
+ "rare_types": [
+  "Abstract use case",
+  "Extension point",
+  "Extend condition",
+  "UC generalization",
+  "Actor generalization",
+  "Note",
+  "Other relationship",
+  "Other dependency",
+  "Other"
+ ],
+ "runs_found": {
+  "claude": 45,
+  "openai": 45,
+  "gemini": 45
+ },
+ "pooled": {
+  "strict": {
+   "Claude": {
+    "System boundary": {
+     "tp": 42,
+     "n_gt": 42,
+     "n_pred": 45,
+     "P": 0.9333333333333333,
+     "R": 1.0,
+     "F1": 0.9655172413793104
+    },
+    "Actor": {
+     "tp": 126,
+     "n_gt": 129,
+     "n_pred": 129,
+     "P": 0.9767441860465116,
+     "R": 0.9767441860465116,
+     "F1": 0.9767441860465116
+    },
+    "Use case": {
+     "tp": 453,
+     "n_gt": 453,
+     "n_pred": 453,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Abstract use case": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Include": {
+     "tp": 123,
+     "n_gt": 123,
+     "n_pred": 123,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Extend": {
+     "tp": 65,
+     "n_gt": 66,
+     "n_pred": 66,
+     "P": 0.9848484848484849,
+     "R": 0.9848484848484849,
+     "F1": 0.9848484848484849
+    },
+    "Extension point": {
+     "tp": 24,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 0.8,
+     "R": 0.8,
+     "F1": 0.8
+    },
+    "Extend condition": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 9,
+     "P": 0.0,
+     "R": null,
+     "F1": 0.0
+    },
+    "UC generalization": {
+     "tp": 6,
+     "n_gt": 9,
+     "n_pred": 6,
+     "P": 1.0,
+     "R": 0.6666666666666666,
+     "F1": 0.8
+    },
+    "Actor generalization": {
+     "tp": 21,
+     "n_gt": 21,
+     "n_pred": 21,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Bidirectional association": {
+     "tp": 240,
+     "n_gt": 243,
+     "n_pred": 243,
+     "P": 0.9876543209876543,
+     "R": 0.9876543209876543,
+     "F1": 0.9876543209876543
+    },
+    "Directed association": {
+     "tp": 135,
+     "n_gt": 138,
+     "n_pred": 138,
+     "P": 0.9782608695652174,
+     "R": 0.9782608695652174,
+     "F1": 0.9782608695652174
+    },
+    "Note": {
+     "tp": 30,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Other relationship": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other dependency": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "_mean_F1": 0.8744187585689316,
+    "_micro": {
+     "P": 0.9783449342614076,
+     "R": 0.985202492211838,
+     "F1": 0.9817617384555685
+    },
+    "_errors": 47
+   },
+   "ChatGPT": {
+    "System boundary": {
+     "tp": 42,
+     "n_gt": 42,
+     "n_pred": 48,
+     "P": 0.875,
+     "R": 1.0,
+     "F1": 0.9333333333333333
+    },
+    "Actor": {
+     "tp": 129,
+     "n_gt": 129,
+     "n_pred": 129,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Use case": {
+     "tp": 445,
+     "n_gt": 453,
+     "n_pred": 453,
+     "P": 0.9823399558498896,
+     "R": 0.9823399558498896,
+     "F1": 0.9823399558498896
+    },
+    "Abstract use case": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Include": {
+     "tp": 123,
+     "n_gt": 123,
+     "n_pred": 123,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Extend": {
+     "tp": 64,
+     "n_gt": 66,
+     "n_pred": 66,
+     "P": 0.9696969696969697,
+     "R": 0.9696969696969697,
+     "F1": 0.9696969696969697
+    },
+    "Extension point": {
+     "tp": 22,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 0.7333333333333333,
+     "R": 0.7333333333333333,
+     "F1": 0.7333333333333333
+    },
+    "Extend condition": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 9,
+     "P": 0.0,
+     "R": null,
+     "F1": 0.0
+    },
+    "UC generalization": {
+     "tp": 6,
+     "n_gt": 9,
+     "n_pred": 6,
+     "P": 1.0,
+     "R": 0.6666666666666666,
+     "F1": 0.8
+    },
+    "Actor generalization": {
+     "tp": 21,
+     "n_gt": 21,
+     "n_pred": 21,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Bidirectional association": {
+     "tp": 237,
+     "n_gt": 243,
+     "n_pred": 243,
+     "P": 0.9753086419753086,
+     "R": 0.9753086419753086,
+     "F1": 0.9753086419753086
+    },
+    "Directed association": {
+     "tp": 133,
+     "n_gt": 138,
+     "n_pred": 138,
+     "P": 0.9637681159420289,
+     "R": 0.9637681159420289,
+     "F1": 0.9637681159420289
+    },
+    "Note": {
+     "tp": 30,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Other relationship": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other dependency": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "_mean_F1": 0.8631483625109052,
+    "_micro": {
+     "P": 0.9660493827160493,
+     "R": 0.9750778816199377,
+     "F1": 0.9705426356589147
+    },
+    "_errors": 76
+   },
+   "Gemini": {
+    "System boundary": {
+     "tp": 42,
+     "n_gt": 42,
+     "n_pred": 45,
+     "P": 0.9333333333333333,
+     "R": 1.0,
+     "F1": 0.9655172413793104
+    },
+    "Actor": {
+     "tp": 126,
+     "n_gt": 129,
+     "n_pred": 129,
+     "P": 0.9767441860465116,
+     "R": 0.9767441860465116,
+     "F1": 0.9767441860465116
+    },
+    "Use case": {
+     "tp": 449,
+     "n_gt": 453,
+     "n_pred": 453,
+     "P": 0.9911699779249448,
+     "R": 0.9911699779249448,
+     "F1": 0.9911699779249448
+    },
+    "Abstract use case": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Include": {
+     "tp": 117,
+     "n_gt": 123,
+     "n_pred": 123,
+     "P": 0.9512195121951219,
+     "R": 0.9512195121951219,
+     "F1": 0.9512195121951219
+    },
+    "Extend": {
+     "tp": 58,
+     "n_gt": 66,
+     "n_pred": 66,
+     "P": 0.8787878787878788,
+     "R": 0.8787878787878788,
+     "F1": 0.8787878787878788
+    },
+    "Extension point": {
+     "tp": 24,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 0.8,
+     "R": 0.8,
+     "F1": 0.8
+    },
+    "Extend condition": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 9,
+     "P": 0.0,
+     "R": null,
+     "F1": 0.0
+    },
+    "UC generalization": {
+     "tp": 6,
+     "n_gt": 9,
+     "n_pred": 7,
+     "P": 0.8571428571428571,
+     "R": 0.6666666666666666,
+     "F1": 0.75
+    },
+    "Actor generalization": {
+     "tp": 21,
+     "n_gt": 21,
+     "n_pred": 24,
+     "P": 0.875,
+     "R": 1.0,
+     "F1": 0.9333333333333333
+    },
+    "Bidirectional association": {
+     "tp": 215,
+     "n_gt": 243,
+     "n_pred": 236,
+     "P": 0.9110169491525424,
+     "R": 0.8847736625514403,
+     "F1": 0.8977035490605428
+    },
+    "Directed association": {
+     "tp": 127,
+     "n_gt": 138,
+     "n_pred": 131,
+     "P": 0.9694656488549618,
+     "R": 0.9202898550724637,
+     "F1": 0.9442379182156134
+    },
+    "Note": {
+     "tp": 30,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Other relationship": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other dependency": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "_mean_F1": 0.8407261330786048,
+    "_micro": {
+     "P": 0.9469992205767732,
+     "R": 0.9462616822429907,
+     "F1": 0.94663030775224
+    },
+    "_errors": 137
+   }
+  },
+  "lenient": {
+   "Claude": {
+    "System boundary": {
+     "tp": 42,
+     "n_gt": 42,
+     "n_pred": 45,
+     "P": 0.9333333333333333,
+     "R": 1.0,
+     "F1": 0.9655172413793104
+    },
+    "Actor": {
+     "tp": 129,
+     "n_gt": 129,
+     "n_pred": 129,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Use case": {
+     "tp": 444,
+     "n_gt": 453,
+     "n_pred": 453,
+     "P": 0.9801324503311258,
+     "R": 0.9801324503311258,
+     "F1": 0.9801324503311258
+    },
+    "Abstract use case": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Include": {
+     "tp": 123,
+     "n_gt": 123,
+     "n_pred": 123,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Extend": {
+     "tp": 65,
+     "n_gt": 66,
+     "n_pred": 66,
+     "P": 0.9848484848484849,
+     "R": 0.9848484848484849,
+     "F1": 0.9848484848484849
+    },
+    "Extension point": {
+     "tp": 24,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 0.8,
+     "R": 0.8,
+     "F1": 0.8
+    },
+    "Extend condition": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 9,
+     "P": 0.0,
+     "R": null,
+     "F1": 0.0
+    },
+    "UC generalization": {
+     "tp": 6,
+     "n_gt": 9,
+     "n_pred": 6,
+     "P": 1.0,
+     "R": 0.6666666666666666,
+     "F1": 0.8
+    },
+    "Actor generalization": {
+     "tp": 21,
+     "n_gt": 21,
+     "n_pred": 21,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Bidirectional association": {
+     "tp": 237,
+     "n_gt": 243,
+     "n_pred": 243,
+     "P": 0.9753086419753086,
+     "R": 0.9753086419753086,
+     "F1": 0.9753086419753086
+    },
+    "Directed association": {
+     "tp": 135,
+     "n_gt": 138,
+     "n_pred": 138,
+     "P": 0.9782608695652174,
+     "R": 0.9782608695652174,
+     "F1": 0.9782608695652174
+    },
+    "Note": {
+     "tp": 30,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Other relationship": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other dependency": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "_mean_F1": 0.8736723073416206,
+    "_micro": {
+     "P": 0.97138437741686,
+     "R": 0.9781931464174455,
+     "F1": 0.9747768723321691
+    },
+    "_errors": 65
+   },
+   "ChatGPT": {
+    "System boundary": {
+     "tp": 42,
+     "n_gt": 42,
+     "n_pred": 45,
+     "P": 0.9333333333333333,
+     "R": 1.0,
+     "F1": 0.9655172413793104
+    },
+    "Actor": {
+     "tp": 129,
+     "n_gt": 129,
+     "n_pred": 129,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Use case": {
+     "tp": 442,
+     "n_gt": 453,
+     "n_pred": 453,
+     "P": 0.9757174392935982,
+     "R": 0.9757174392935982,
+     "F1": 0.9757174392935982
+    },
+    "Abstract use case": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Include": {
+     "tp": 123,
+     "n_gt": 123,
+     "n_pred": 123,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Extend": {
+     "tp": 66,
+     "n_gt": 66,
+     "n_pred": 66,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Extension point": {
+     "tp": 22,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 0.7333333333333333,
+     "R": 0.7333333333333333,
+     "F1": 0.7333333333333333
+    },
+    "Extend condition": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 9,
+     "P": 0.0,
+     "R": null,
+     "F1": 0.0
+    },
+    "UC generalization": {
+     "tp": 6,
+     "n_gt": 9,
+     "n_pred": 6,
+     "P": 1.0,
+     "R": 0.6666666666666666,
+     "F1": 0.8
+    },
+    "Actor generalization": {
+     "tp": 21,
+     "n_gt": 21,
+     "n_pred": 21,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Bidirectional association": {
+     "tp": 237,
+     "n_gt": 243,
+     "n_pred": 243,
+     "P": 0.9753086419753086,
+     "R": 0.9753086419753086,
+     "F1": 0.9753086419753086
+    },
+    "Directed association": {
+     "tp": 133,
+     "n_gt": 138,
+     "n_pred": 138,
+     "P": 0.9637681159420289,
+     "R": 0.9637681159420289,
+     "F1": 0.9637681159420289
+    },
+    "Note": {
+     "tp": 30,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Other relationship": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other dependency": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "_mean_F1": 0.8678037309936316,
+    "_micro": {
+     "P": 0.9675174013921114,
+     "R": 0.9742990654205608,
+     "F1": 0.9708963911525029
+    },
+    "_errors": 75
+   },
+   "Gemini": {
+    "System boundary": {
+     "tp": 42,
+     "n_gt": 42,
+     "n_pred": 45,
+     "P": 0.9333333333333333,
+     "R": 1.0,
+     "F1": 0.9655172413793104
+    },
+    "Actor": {
+     "tp": 129,
+     "n_gt": 129,
+     "n_pred": 129,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Use case": {
+     "tp": 444,
+     "n_gt": 453,
+     "n_pred": 453,
+     "P": 0.9801324503311258,
+     "R": 0.9801324503311258,
+     "F1": 0.9801324503311258
+    },
+    "Abstract use case": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Include": {
+     "tp": 117,
+     "n_gt": 123,
+     "n_pred": 123,
+     "P": 0.9512195121951219,
+     "R": 0.9512195121951219,
+     "F1": 0.9512195121951219
+    },
+    "Extend": {
+     "tp": 60,
+     "n_gt": 66,
+     "n_pred": 66,
+     "P": 0.9090909090909091,
+     "R": 0.9090909090909091,
+     "F1": 0.9090909090909091
+    },
+    "Extension point": {
+     "tp": 24,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 0.8,
+     "R": 0.8,
+     "F1": 0.8
+    },
+    "Extend condition": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 9,
+     "P": 0.0,
+     "R": null,
+     "F1": 0.0
+    },
+    "UC generalization": {
+     "tp": 6,
+     "n_gt": 9,
+     "n_pred": 7,
+     "P": 0.8571428571428571,
+     "R": 0.6666666666666666,
+     "F1": 0.75
+    },
+    "Actor generalization": {
+     "tp": 21,
+     "n_gt": 21,
+     "n_pred": 24,
+     "P": 0.875,
+     "R": 1.0,
+     "F1": 0.9333333333333333
+    },
+    "Bidirectional association": {
+     "tp": 214,
+     "n_gt": 243,
+     "n_pred": 236,
+     "P": 0.9067796610169492,
+     "R": 0.8806584362139918,
+     "F1": 0.8935281837160751
+    },
+    "Directed association": {
+     "tp": 127,
+     "n_gt": 138,
+     "n_pred": 131,
+     "P": 0.9694656488549618,
+     "R": 0.9202898550724637,
+     "F1": 0.9442379182156134
+    },
+    "Note": {
+     "tp": 30,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Other relationship": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other dependency": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "_mean_F1": 0.8439216290217907,
+    "_micro": {
+     "P": 0.946219797349961,
+     "R": 0.9454828660436138,
+     "F1": 0.9458511881573821
+    },
+    "_errors": 139
+   }
+  }
+ },
+ "without_pilot": {
+  "strict": {
+   "Claude": {
+    "System boundary": {
+     "tp": 42,
+     "n_gt": 42,
+     "n_pred": 45,
+     "P": 0.9333333333333333,
+     "R": 1.0,
+     "F1": 0.9655172413793104
+    },
+    "Actor": {
+     "tp": 126,
+     "n_gt": 129,
+     "n_pred": 129,
+     "P": 0.9767441860465116,
+     "R": 0.9767441860465116,
+     "F1": 0.9767441860465116
+    },
+    "Use case": {
+     "tp": 453,
+     "n_gt": 453,
+     "n_pred": 453,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Abstract use case": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Include": {
+     "tp": 123,
+     "n_gt": 123,
+     "n_pred": 123,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Extend": {
+     "tp": 65,
+     "n_gt": 66,
+     "n_pred": 66,
+     "P": 0.9848484848484849,
+     "R": 0.9848484848484849,
+     "F1": 0.9848484848484849
+    },
+    "Extension point": {
+     "tp": 24,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 0.8,
+     "R": 0.8,
+     "F1": 0.8
+    },
+    "Extend condition": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 9,
+     "P": 0.0,
+     "R": null,
+     "F1": 0.0
+    },
+    "UC generalization": {
+     "tp": 6,
+     "n_gt": 9,
+     "n_pred": 6,
+     "P": 1.0,
+     "R": 0.6666666666666666,
+     "F1": 0.8
+    },
+    "Actor generalization": {
+     "tp": 21,
+     "n_gt": 21,
+     "n_pred": 21,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Bidirectional association": {
+     "tp": 240,
+     "n_gt": 243,
+     "n_pred": 243,
+     "P": 0.9876543209876543,
+     "R": 0.9876543209876543,
+     "F1": 0.9876543209876543
+    },
+    "Directed association": {
+     "tp": 135,
+     "n_gt": 138,
+     "n_pred": 138,
+     "P": 0.9782608695652174,
+     "R": 0.9782608695652174,
+     "F1": 0.9782608695652174
+    },
+    "Note": {
+     "tp": 30,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Other relationship": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other dependency": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "_mean_F1": 0.8744187585689316,
+    "_micro": {
+     "P": 0.9783449342614076,
+     "R": 0.985202492211838,
+     "F1": 0.9817617384555685
+    },
+    "_errors": 47
+   },
+   "ChatGPT": {
+    "System boundary": {
+     "tp": 42,
+     "n_gt": 42,
+     "n_pred": 48,
+     "P": 0.875,
+     "R": 1.0,
+     "F1": 0.9333333333333333
+    },
+    "Actor": {
+     "tp": 129,
+     "n_gt": 129,
+     "n_pred": 129,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Use case": {
+     "tp": 445,
+     "n_gt": 453,
+     "n_pred": 453,
+     "P": 0.9823399558498896,
+     "R": 0.9823399558498896,
+     "F1": 0.9823399558498896
+    },
+    "Abstract use case": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Include": {
+     "tp": 123,
+     "n_gt": 123,
+     "n_pred": 123,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Extend": {
+     "tp": 64,
+     "n_gt": 66,
+     "n_pred": 66,
+     "P": 0.9696969696969697,
+     "R": 0.9696969696969697,
+     "F1": 0.9696969696969697
+    },
+    "Extension point": {
+     "tp": 22,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 0.7333333333333333,
+     "R": 0.7333333333333333,
+     "F1": 0.7333333333333333
+    },
+    "Extend condition": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 9,
+     "P": 0.0,
+     "R": null,
+     "F1": 0.0
+    },
+    "UC generalization": {
+     "tp": 6,
+     "n_gt": 9,
+     "n_pred": 6,
+     "P": 1.0,
+     "R": 0.6666666666666666,
+     "F1": 0.8
+    },
+    "Actor generalization": {
+     "tp": 21,
+     "n_gt": 21,
+     "n_pred": 21,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Bidirectional association": {
+     "tp": 237,
+     "n_gt": 243,
+     "n_pred": 243,
+     "P": 0.9753086419753086,
+     "R": 0.9753086419753086,
+     "F1": 0.9753086419753086
+    },
+    "Directed association": {
+     "tp": 133,
+     "n_gt": 138,
+     "n_pred": 138,
+     "P": 0.9637681159420289,
+     "R": 0.9637681159420289,
+     "F1": 0.9637681159420289
+    },
+    "Note": {
+     "tp": 30,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Other relationship": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other dependency": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "_mean_F1": 0.8631483625109052,
+    "_micro": {
+     "P": 0.9660493827160493,
+     "R": 0.9750778816199377,
+     "F1": 0.9705426356589147
+    },
+    "_errors": 76
+   },
+   "Gemini": {
+    "System boundary": {
+     "tp": 42,
+     "n_gt": 42,
+     "n_pred": 45,
+     "P": 0.9333333333333333,
+     "R": 1.0,
+     "F1": 0.9655172413793104
+    },
+    "Actor": {
+     "tp": 126,
+     "n_gt": 129,
+     "n_pred": 129,
+     "P": 0.9767441860465116,
+     "R": 0.9767441860465116,
+     "F1": 0.9767441860465116
+    },
+    "Use case": {
+     "tp": 449,
+     "n_gt": 453,
+     "n_pred": 453,
+     "P": 0.9911699779249448,
+     "R": 0.9911699779249448,
+     "F1": 0.9911699779249448
+    },
+    "Abstract use case": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Include": {
+     "tp": 117,
+     "n_gt": 123,
+     "n_pred": 123,
+     "P": 0.9512195121951219,
+     "R": 0.9512195121951219,
+     "F1": 0.9512195121951219
+    },
+    "Extend": {
+     "tp": 58,
+     "n_gt": 66,
+     "n_pred": 66,
+     "P": 0.8787878787878788,
+     "R": 0.8787878787878788,
+     "F1": 0.8787878787878788
+    },
+    "Extension point": {
+     "tp": 24,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 0.8,
+     "R": 0.8,
+     "F1": 0.8
+    },
+    "Extend condition": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 9,
+     "P": 0.0,
+     "R": null,
+     "F1": 0.0
+    },
+    "UC generalization": {
+     "tp": 6,
+     "n_gt": 9,
+     "n_pred": 7,
+     "P": 0.8571428571428571,
+     "R": 0.6666666666666666,
+     "F1": 0.75
+    },
+    "Actor generalization": {
+     "tp": 21,
+     "n_gt": 21,
+     "n_pred": 24,
+     "P": 0.875,
+     "R": 1.0,
+     "F1": 0.9333333333333333
+    },
+    "Bidirectional association": {
+     "tp": 215,
+     "n_gt": 243,
+     "n_pred": 236,
+     "P": 0.9110169491525424,
+     "R": 0.8847736625514403,
+     "F1": 0.8977035490605428
+    },
+    "Directed association": {
+     "tp": 127,
+     "n_gt": 138,
+     "n_pred": 131,
+     "P": 0.9694656488549618,
+     "R": 0.9202898550724637,
+     "F1": 0.9442379182156134
+    },
+    "Note": {
+     "tp": 30,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Other relationship": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other dependency": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "_mean_F1": 0.8407261330786048,
+    "_micro": {
+     "P": 0.9469992205767732,
+     "R": 0.9462616822429907,
+     "F1": 0.94663030775224
+    },
+    "_errors": 137
+   }
+  },
+  "lenient": {
+   "Claude": {
+    "System boundary": {
+     "tp": 42,
+     "n_gt": 42,
+     "n_pred": 45,
+     "P": 0.9333333333333333,
+     "R": 1.0,
+     "F1": 0.9655172413793104
+    },
+    "Actor": {
+     "tp": 129,
+     "n_gt": 129,
+     "n_pred": 129,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Use case": {
+     "tp": 444,
+     "n_gt": 453,
+     "n_pred": 453,
+     "P": 0.9801324503311258,
+     "R": 0.9801324503311258,
+     "F1": 0.9801324503311258
+    },
+    "Abstract use case": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Include": {
+     "tp": 123,
+     "n_gt": 123,
+     "n_pred": 123,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Extend": {
+     "tp": 65,
+     "n_gt": 66,
+     "n_pred": 66,
+     "P": 0.9848484848484849,
+     "R": 0.9848484848484849,
+     "F1": 0.9848484848484849
+    },
+    "Extension point": {
+     "tp": 24,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 0.8,
+     "R": 0.8,
+     "F1": 0.8
+    },
+    "Extend condition": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 9,
+     "P": 0.0,
+     "R": null,
+     "F1": 0.0
+    },
+    "UC generalization": {
+     "tp": 6,
+     "n_gt": 9,
+     "n_pred": 6,
+     "P": 1.0,
+     "R": 0.6666666666666666,
+     "F1": 0.8
+    },
+    "Actor generalization": {
+     "tp": 21,
+     "n_gt": 21,
+     "n_pred": 21,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Bidirectional association": {
+     "tp": 237,
+     "n_gt": 243,
+     "n_pred": 243,
+     "P": 0.9753086419753086,
+     "R": 0.9753086419753086,
+     "F1": 0.9753086419753086
+    },
+    "Directed association": {
+     "tp": 135,
+     "n_gt": 138,
+     "n_pred": 138,
+     "P": 0.9782608695652174,
+     "R": 0.9782608695652174,
+     "F1": 0.9782608695652174
+    },
+    "Note": {
+     "tp": 30,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Other relationship": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other dependency": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "_mean_F1": 0.8736723073416206,
+    "_micro": {
+     "P": 0.97138437741686,
+     "R": 0.9781931464174455,
+     "F1": 0.9747768723321691
+    },
+    "_errors": 65
+   },
+   "ChatGPT": {
+    "System boundary": {
+     "tp": 42,
+     "n_gt": 42,
+     "n_pred": 45,
+     "P": 0.9333333333333333,
+     "R": 1.0,
+     "F1": 0.9655172413793104
+    },
+    "Actor": {
+     "tp": 129,
+     "n_gt": 129,
+     "n_pred": 129,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Use case": {
+     "tp": 442,
+     "n_gt": 453,
+     "n_pred": 453,
+     "P": 0.9757174392935982,
+     "R": 0.9757174392935982,
+     "F1": 0.9757174392935982
+    },
+    "Abstract use case": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Include": {
+     "tp": 123,
+     "n_gt": 123,
+     "n_pred": 123,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Extend": {
+     "tp": 66,
+     "n_gt": 66,
+     "n_pred": 66,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Extension point": {
+     "tp": 22,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 0.7333333333333333,
+     "R": 0.7333333333333333,
+     "F1": 0.7333333333333333
+    },
+    "Extend condition": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 9,
+     "P": 0.0,
+     "R": null,
+     "F1": 0.0
+    },
+    "UC generalization": {
+     "tp": 6,
+     "n_gt": 9,
+     "n_pred": 6,
+     "P": 1.0,
+     "R": 0.6666666666666666,
+     "F1": 0.8
+    },
+    "Actor generalization": {
+     "tp": 21,
+     "n_gt": 21,
+     "n_pred": 21,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Bidirectional association": {
+     "tp": 237,
+     "n_gt": 243,
+     "n_pred": 243,
+     "P": 0.9753086419753086,
+     "R": 0.9753086419753086,
+     "F1": 0.9753086419753086
+    },
+    "Directed association": {
+     "tp": 133,
+     "n_gt": 138,
+     "n_pred": 138,
+     "P": 0.9637681159420289,
+     "R": 0.9637681159420289,
+     "F1": 0.9637681159420289
+    },
+    "Note": {
+     "tp": 30,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Other relationship": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other dependency": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "_mean_F1": 0.8678037309936316,
+    "_micro": {
+     "P": 0.9675174013921114,
+     "R": 0.9742990654205608,
+     "F1": 0.9708963911525029
+    },
+    "_errors": 75
+   },
+   "Gemini": {
+    "System boundary": {
+     "tp": 42,
+     "n_gt": 42,
+     "n_pred": 45,
+     "P": 0.9333333333333333,
+     "R": 1.0,
+     "F1": 0.9655172413793104
+    },
+    "Actor": {
+     "tp": 129,
+     "n_gt": 129,
+     "n_pred": 129,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Use case": {
+     "tp": 444,
+     "n_gt": 453,
+     "n_pred": 453,
+     "P": 0.9801324503311258,
+     "R": 0.9801324503311258,
+     "F1": 0.9801324503311258
+    },
+    "Abstract use case": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Include": {
+     "tp": 117,
+     "n_gt": 123,
+     "n_pred": 123,
+     "P": 0.9512195121951219,
+     "R": 0.9512195121951219,
+     "F1": 0.9512195121951219
+    },
+    "Extend": {
+     "tp": 60,
+     "n_gt": 66,
+     "n_pred": 66,
+     "P": 0.9090909090909091,
+     "R": 0.9090909090909091,
+     "F1": 0.9090909090909091
+    },
+    "Extension point": {
+     "tp": 24,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 0.8,
+     "R": 0.8,
+     "F1": 0.8
+    },
+    "Extend condition": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 9,
+     "P": 0.0,
+     "R": null,
+     "F1": 0.0
+    },
+    "UC generalization": {
+     "tp": 6,
+     "n_gt": 9,
+     "n_pred": 7,
+     "P": 0.8571428571428571,
+     "R": 0.6666666666666666,
+     "F1": 0.75
+    },
+    "Actor generalization": {
+     "tp": 21,
+     "n_gt": 21,
+     "n_pred": 24,
+     "P": 0.875,
+     "R": 1.0,
+     "F1": 0.9333333333333333
+    },
+    "Bidirectional association": {
+     "tp": 214,
+     "n_gt": 243,
+     "n_pred": 236,
+     "P": 0.9067796610169492,
+     "R": 0.8806584362139918,
+     "F1": 0.8935281837160751
+    },
+    "Directed association": {
+     "tp": 127,
+     "n_gt": 138,
+     "n_pred": 131,
+     "P": 0.9694656488549618,
+     "R": 0.9202898550724637,
+     "F1": 0.9442379182156134
+    },
+    "Note": {
+     "tp": 30,
+     "n_gt": 30,
+     "n_pred": 30,
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0
+    },
+    "Other relationship": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other dependency": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "Other": {
+     "tp": 0,
+     "n_gt": 0,
+     "n_pred": 0,
+     "P": null,
+     "R": null,
+     "F1": null
+    },
+    "_mean_F1": 0.8439216290217907,
+    "_micro": {
+     "P": 0.946219797349961,
+     "R": 0.9454828660436138,
+     "F1": 0.9458511881573821
+    },
+    "_errors": 139
+   }
+  }
+ },
+ "bootstrap": {
+  "lenient": {
+   "Claude": {
+    "System boundary": [
+     0.8888888888888888,
+     1.0,
+     10000
+    ],
+    "Actor": [
+     1.0,
+     1.0,
+     10000
+    ],
+    "Use case": [
+     0.9529411764705882,
+     1.0,
+     10000
+    ],
+    "Abstract use case": null,
+    "Include": [
+     1.0,
+     1.0,
+     10000
+    ],
+    "Extend": [
+     0.9259259259259259,
+     1.0,
+     9994
+    ],
+    "Extension point": [
+     0.0,
+     1.0,
+     9636
+    ],
+    "Extend condition": [
+     0.0,
+     0.0,
+     9655
+    ],
+    "UC generalization": [
+     0.0,
+     1.0,
+     8815
+    ],
+    "Actor generalization": [
+     1.0,
+     1.0,
+     9653
+    ],
+    "Bidirectional association": [
+     0.9230769230769231,
+     1.0,
+     10000
+    ],
+    "Directed association": [
+     0.8461538461538461,
+     1.0,
+     9998
+    ],
+    "Note": [
+     1.0,
+     1.0,
+     9651
+    ],
+    "Other relationship": null,
+    "Other dependency": null,
+    "Other": null,
+    "_mean_F1": [
+     0.7417574641405119,
+     0.9811196113827694,
+     10000
+    ],
+    "_micro_F1": [
+     0.9488636363636364,
+     0.9941348973607038,
+     10000
+    ]
+   },
+   "ChatGPT": {
+    "System boundary": [
+     0.8888888888888888,
+     1.0,
+     10000
+    ],
+    "Actor": [
+     1.0,
+     1.0,
+     10000
+    ],
+    "Use case": [
+     0.9393939393939394,
+     1.0,
+     10000
+    ],
+    "Abstract use case": null,
+    "Include": [
+     1.0,
+     1.0,
+     10000
+    ],
+    "Extend": [
+     1.0,
+     1.0,
+     9994
+    ],
+    "Extension point": [
+     0.0,
+     1.0,
+     9636
+    ],
+    "Extend condition": [
+     0.0,
+     0.0,
+     9655
+    ],
+    "UC generalization": [
+     0.0,
+     1.0,
+     8815
+    ],
+    "Actor generalization": [
+     1.0,
+     1.0,
+     9653
+    ],
+    "Bidirectional association": [
+     0.9230769230769231,
+     1.0,
+     10000
+    ],
+    "Directed association": [
+     0.7435897435897436,
+     1.0,
+     9998
+    ],
+    "Note": [
+     1.0,
+     1.0,
+     9651
+    ],
+    "Other relationship": null,
+    "Other dependency": null,
+    "Other": null,
+    "_mean_F1": [
+     0.7440476190476191,
+     0.9608450179420508,
+     10000
+    ],
+    "_micro_F1": [
+     0.9359477124183007,
+     0.9951100244498777,
+     10000
+    ]
+   },
+   "Gemini": {
+    "System boundary": [
+     0.8888888888888888,
+     1.0,
+     10000
+    ],
+    "Actor": [
+     1.0,
+     1.0,
+     10000
+    ],
+    "Use case": [
+     0.9529411764705882,
+     1.0,
+     10000
+    ],
+    "Abstract use case": null,
+    "Include": [
+     0.9111111111111111,
+     1.0,
+     10000
+    ],
+    "Extend": [
+     0.5555555555555556,
+     1.0,
+     9994
+    ],
+    "Extension point": [
+     0.0,
+     1.0,
+     9636
+    ],
+    "Extend condition": [
+     0.0,
+     0.0,
+     9655
+    ],
+    "UC generalization": [
+     0.0,
+     1.0,
+     9620
+    ],
+    "Actor generalization": [
+     0.0,
+     1.0,
+     9908
+    ],
+    "Bidirectional association": [
+     0.7951807228915663,
+     1.0,
+     10000
+    ],
+    "Directed association": [
+     0.75,
+     1.0,
+     9998
+    ],
+    "Note": [
+     1.0,
+     1.0,
+     9651
+    ],
+    "Other relationship": null,
+    "Other dependency": null,
+    "Other": null,
+    "_mean_F1": [
+     0.7105446201541465,
+     0.9560734413629066,
+     10000
+    ],
+    "_micro_F1": [
+     0.9127811300054854,
+     0.9848563968668407,
+     10000
+    ]
+   }
+  },
+  "strict": {
+   "Claude": {
+    "System boundary": [
+     0.8888888888888888,
+     1.0,
+     10000
+    ],
+    "Actor": [
+     0.9387755102040817,
+     1.0,
+     10000
+    ],
+    "Use case": [
+     1.0,
+     1.0,
+     10000
+    ],
+    "Abstract use case": null,
+    "Include": [
+     1.0,
+     1.0,
+     10000
+    ],
+    "Extend": [
+     0.9230769230769231,
+     1.0,
+     9996
+    ],
+    "Extension point": [
+     0.0,
+     1.0,
+     9652
+    ],
+    "Extend condition": [
+     0.0,
+     0.0,
+     9658
+    ],
+    "UC generalization": [
+     0.0,
+     1.0,
+     8815
+    ],
+    "Actor generalization": [
+     1.0,
+     1.0,
+     9643
+    ],
+    "Bidirectional association": [
+     0.96875,
+     1.0,
+     10000
+    ],
+    "Directed association": [
+     0.8421052631578947,
+     1.0,
+     9994
+    ],
+    "Note": [
+     1.0,
+     1.0,
+     9656
+    ],
+    "Other relationship": null,
+    "Other dependency": null,
+    "Other": null,
+    "_mean_F1": [
+     0.737962962962963,
+     0.9876543209876544,
+     10000
+    ],
+    "_micro_F1": [
+     0.9663461538461539,
+     0.9952904238618524,
+     10000
+    ]
+   },
+   "ChatGPT": {
+    "System boundary": [
+     0.8275862068965517,
+     1.0,
+     10000
+    ],
+    "Actor": [
+     1.0,
+     1.0,
+     10000
+    ],
+    "Use case": [
+     0.9555555555555556,
+     1.0,
+     10000
+    ],
+    "Abstract use case": null,
+    "Include": [
+     1.0,
+     1.0,
+     10000
+    ],
+    "Extend": [
+     0.8461538461538461,
+     1.0,
+     9996
+    ],
+    "Extension point": [
+     0.0,
+     1.0,
+     9652
+    ],
+    "Extend condition": [
+     0.0,
+     0.0,
+     9658
+    ],
+    "UC generalization": [
+     0.0,
+     1.0,
+     8815
+    ],
+    "Actor generalization": [
+     1.0,
+     1.0,
+     9643
+    ],
+    "Bidirectional association": [
+     0.9381443298969072,
+     1.0,
+     10000
+    ],
+    "Directed association": [
+     0.7368421052631579,
+     1.0,
+     9994
+    ],
+    "Note": [
+     1.0,
+     1.0,
+     9656
+    ],
+    "Other relationship": null,
+    "Other dependency": null,
+    "Other": null,
+    "_mean_F1": [
+     0.7388888888888889,
+     0.9542442447977468,
+     10000
+    ],
+    "_micro_F1": [
+     0.9405189620758483,
+     0.9930715935334873,
+     10000
+    ]
+   },
+   "Gemini": {
+    "System boundary": [
+     0.8888888888888888,
+     1.0,
+     10000
+    ],
+    "Actor": [
+     0.9387755102040817,
+     1.0,
+     10000
+    ],
+    "Use case": [
+     0.9803921568627451,
+     1.0,
+     10000
+    ],
+    "Abstract use case": null,
+    "Include": [
+     0.9111111111111111,
+     1.0,
+     10000
+    ],
+    "Extend": [
+     0.5555555555555556,
+     1.0,
+     9996
+    ],
+    "Extension point": [
+     0.0,
+     1.0,
+     9652
+    ],
+    "Extend condition": [
+     0.0,
+     0.0,
+     9658
+    ],
+    "UC generalization": [
+     0.0,
+     1.0,
+     9647
+    ],
+    "Actor generalization": [
+     0.0,
+     1.0,
+     9918
+    ],
+    "Bidirectional association": [
+     0.7781456953642384,
+     1.0,
+     10000
+    ],
+    "Directed association": [
+     0.7428571428571429,
+     1.0,
+     9994
+    ],
+    "Note": [
+     1.0,
+     1.0,
+     9656
+    ],
+    "Other relationship": null,
+    "Other dependency": null,
+    "Other": null,
+    "_mean_F1": [
+     0.703301123159994,
+     0.956538429834836,
+     10000
+    ],
+    "_micro_F1": [
+     0.9112649465072372,
+     0.9843878389482333,
+     10000
+    ]
+   }
+  }
+ },
+ "paired_diff": {
+  "lenient": {
+   "Claude-ChatGPT_micro_F1": [
+    -0.0019900497512438386,
+    0.014273719563392073,
+    10000
+   ],
+   "Claude-ChatGPT_mean_F1": [
+    -0.006172839506172867,
+    0.02369300769998184,
+    10000
+   ],
+   "Claude-Gemini_micro_F1": [
+    0.0019127066301283246,
+    0.05928370893087487,
+    10000
+   ],
+   "Claude-Gemini_mean_F1": [
+    0.0007680491551459445,
+    0.11879838641231366,
+    10000
+   ],
+   "ChatGPT-Gemini_micro_F1": [
+    -0.0016864442008993619,
+    0.057365762026313605,
+    10000
+   ],
+   "ChatGPT-Gemini_mean_F1": [
+    -0.002191525280441864,
+    0.12013192420150343,
+    10000
+   ]
+  },
+  "strict": {
+   "Claude-ChatGPT_micro_F1": [
+    -0.00743879472693032,
+    0.0386007237635706,
+    10000
+   ],
+   "Claude-ChatGPT_mean_F1": [
+    -0.005145875835530944,
+    0.03909629683105964,
+    10000
+   ],
+   "Claude-Gemini_micro_F1": [
+    0.006308716075156595,
+    0.06324983787289229,
+    10000
+   ],
+   "Claude-Gemini_mean_F1": [
+    0.005417030935113032,
+    0.1220153214609978,
+    10000
+   ],
+   "ChatGPT-Gemini_micro_F1": [
+    -0.016089597240224962,
+    0.06508664026592248,
+    10000
+   ],
+   "ChatGPT-Gemini_mean_F1": [
+    -0.010784737342450668,
+    0.12039228479522601,
+    10000
+   ]
+  }
+ },
+ "permutation": {
+  "lenient": {
+   "Claude vs ChatGPT": {
+    "micro_diff": 0.0038804811796662175,
+    "macro_diff": 0.005868576347988985,
+    "p_micro": 1.0,
+    "p_macro": 1.0,
+    "p_micro_holm": 1.0,
+    "p_macro_holm": 1.0
+   },
+   "Claude vs Gemini": {
+    "micro_diff": 0.028925684174787025,
+    "macro_diff": 0.029750678319829915,
+    "p_micro": 0.12398760123987601,
+    "p_macro": 0.12398760123987601,
+    "p_micro_holm": 0.37196280371962803,
+    "p_macro_holm": 0.37196280371962803
+   },
+   "ChatGPT vs Gemini": {
+    "micro_diff": 0.025045202995120808,
+    "macro_diff": 0.02388210197184093,
+    "p_micro": 0.37106289371062895,
+    "p_macro": 0.24217578242175783,
+    "p_micro_holm": 0.7421257874212579,
+    "p_macro_holm": 0.48435156484351566
+   }
+  },
+  "strict": {
+   "Claude vs ChatGPT": {
+    "micro_diff": 0.011219102796653724,
+    "macro_diff": 0.011270396058026377,
+    "p_micro": 0.5061493850614939,
+    "p_macro": 0.5061493850614939,
+    "p_micro_holm": 1.0,
+    "p_macro_holm": 0.6065393460653935
+   },
+   "Claude vs Gemini": {
+    "micro_diff": 0.03513143070332847,
+    "macro_diff": 0.03369262549032681,
+    "p_micro": 0.0643935606439356,
+    "p_macro": 0.0643935606439356,
+    "p_micro_holm": 0.19318068193180682,
+    "p_macro_holm": 0.19318068193180682
+   },
+   "ChatGPT vs Gemini": {
+    "micro_diff": 0.023912327906674746,
+    "macro_diff": 0.022422229432300433,
+    "p_micro": 0.5184481551844815,
+    "p_macro": 0.30326967303269675,
+    "p_micro_holm": 1.0,
+    "p_macro_holm": 0.6065393460653935
+   }
+  }
+ },
+ "spearman": {
+  "Claude": {
+   "rho": 0.5870402761246732,
+   "p": 0.023797620237976203,
+   "n": 15
+  },
+  "ChatGPT": {
+   "rho": 0.47280828580645456,
+   "p": 0.0744925507449255,
+   "n": 15
+  },
+  "Gemini": {
+   "rho": 0.7280771806535193,
+   "p": 0.0033996600339966003,
+   "n": 15
+  }
+ },
+ "run_to_run": {
+  "Claude": {
+   "total": {
+    "all3": 418,
+    "one_or_two": 1,
+    "none": 9
+   },
+   "by_type": {
+    "System boundary": {
+     "all3": 14,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Actor": {
+     "all3": 43,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Use case": {
+     "all3": 148,
+     "one_or_two": 0,
+     "none": 3
+    },
+    "Abstract use case": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Include": {
+     "all3": 41,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Extend": {
+     "all3": 21,
+     "one_or_two": 1,
+     "none": 0
+    },
+    "Extension point": {
+     "all3": 8,
+     "one_or_two": 0,
+     "none": 2
+    },
+    "Extend condition": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "UC generalization": {
+     "all3": 2,
+     "one_or_two": 0,
+     "none": 1
+    },
+    "Actor generalization": {
+     "all3": 7,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Bidirectional association": {
+     "all3": 79,
+     "one_or_two": 0,
+     "none": 2
+    },
+    "Directed association": {
+     "all3": 45,
+     "one_or_two": 0,
+     "none": 1
+    },
+    "Note": {
+     "all3": 10,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Other relationship": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Other dependency": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Other": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    }
+   }
+  },
+  "ChatGPT": {
+   "total": {
+    "all3": 416,
+    "one_or_two": 3,
+    "none": 9
+   },
+   "by_type": {
+    "System boundary": {
+     "all3": 14,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Actor": {
+     "all3": 43,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Use case": {
+     "all3": 147,
+     "one_or_two": 1,
+     "none": 3
+    },
+    "Abstract use case": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Include": {
+     "all3": 41,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Extend": {
+     "all3": 22,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Extension point": {
+     "all3": 7,
+     "one_or_two": 1,
+     "none": 2
+    },
+    "Extend condition": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "UC generalization": {
+     "all3": 2,
+     "one_or_two": 0,
+     "none": 1
+    },
+    "Actor generalization": {
+     "all3": 7,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Bidirectional association": {
+     "all3": 79,
+     "one_or_two": 0,
+     "none": 2
+    },
+    "Directed association": {
+     "all3": 44,
+     "one_or_two": 1,
+     "none": 1
+    },
+    "Note": {
+     "all3": 10,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Other relationship": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Other dependency": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Other": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    }
+   }
+  },
+  "Gemini": {
+   "total": {
+    "all3": 396,
+    "one_or_two": 18,
+    "none": 14
+   },
+   "by_type": {
+    "System boundary": {
+     "all3": 14,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Actor": {
+     "all3": 43,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Use case": {
+     "all3": 148,
+     "one_or_two": 0,
+     "none": 3
+    },
+    "Abstract use case": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Include": {
+     "all3": 36,
+     "one_or_two": 5,
+     "none": 0
+    },
+    "Extend": {
+     "all3": 20,
+     "one_or_two": 0,
+     "none": 2
+    },
+    "Extension point": {
+     "all3": 8,
+     "one_or_two": 0,
+     "none": 2
+    },
+    "Extend condition": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "UC generalization": {
+     "all3": 2,
+     "one_or_two": 0,
+     "none": 1
+    },
+    "Actor generalization": {
+     "all3": 7,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Bidirectional association": {
+     "all3": 68,
+     "one_or_two": 9,
+     "none": 4
+    },
+    "Directed association": {
+     "all3": 40,
+     "one_or_two": 4,
+     "none": 2
+    },
+    "Note": {
+     "all3": 10,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Other relationship": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Other dependency": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    },
+    "Other": {
+     "all3": 0,
+     "one_or_two": 0,
+     "none": 0
+    }
+   }
+  }
+ },
+ "extra_recurrence": {
+  "Claude": {
+   "1": 1,
+   "2": 0,
+   "3": 12
+  },
+  "ChatGPT": {
+   "1": 1,
+   "2": 4,
+   "3": 11
+  },
+  "Gemini": {
+   "1": 19,
+   "2": 4,
+   "3": 14
+  }
+ },
+ "fleiss": {
+  "Claude": {
+   "items": 441,
+   "unanimous_share": 0.9954648526077098,
+   "P_obs": 0.9969765684051399,
+   "P_exp": 0.9556769041705875,
+   "kappa": 0.9317865429234359
+  },
+  "ChatGPT": {
+   "items": 444,
+   "unanimous_share": 0.9819819819819819,
+   "P_obs": 0.987987987987988,
+   "P_exp": 0.9431559938316694,
+   "kappa": 0.7886846332321984
+  },
+  "Gemini": {
+   "items": 465,
+   "unanimous_share": 0.9118279569892473,
+   "P_obs": 0.9412186379928316,
+   "P_exp": 0.8523184440076568,
+   "kappa": 0.6019722191292727
+  }
+ },
+ "concentration": {
+  "Claude": {
+   "total_errors": 65,
+   "diagrams_with_errors": 7,
+   "error_free": 8,
+   "top5_share": 0.9230769230769231,
+   "top10_share": 1.0,
+   "top10": [
+    "H12",
+    "H15",
+    "H10",
+    "H08",
+    "H06",
+    "H02",
+    "H09",
+    "H14",
+    "H13",
+    "H11"
+   ]
+  },
+  "ChatGPT": {
+   "total_errors": 75,
+   "diagrams_with_errors": 6,
+   "error_free": 9,
+   "top5_share": 0.96,
+   "top10_share": 1.0,
+   "top10": [
+    "H12",
+    "H15",
+    "H10",
+    "H08",
+    "H06",
+    "H02",
+    "H14",
+    "H13",
+    "H11",
+    "H09"
+   ]
+  },
+  "Gemini": {
+   "total_errors": 139,
+   "diagrams_with_errors": 7,
+   "error_free": 8,
+   "top5_share": 0.9568345323741008,
+   "top10_share": 1.0,
+   "top10": [
+    "H02",
+    "H12",
+    "H15",
+    "H09",
+    "H10",
+    "H08",
+    "H06",
+    "H14",
+    "H13",
+    "H11"
+   ]
+  }
+ },
+ "model_ids": {
+  "Claude": {
+   "model_returned": [
+    "claude-opus-5-5"
+   ]
+  },
+  "ChatGPT": {
+   "model_returned": [
+    "gpt-6-astra"
+   ]
+  },
+  "Gemini": {
+   "model_returned": [
+    "gemini-3.1-pro-preview"
+   ]
+  }
+ },
+ "per_run": {
+  "strict": {
+   "Claude": {
+    "1": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 42,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 0.9767441860465116,
+      "R": 0.9767441860465116,
+      "F1": 0.9767441860465116
+     },
+     "Use case": {
+      "tp": 151,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 41,
+      "n_gt": 41,
+      "n_pred": 41,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extend": {
+      "tp": 22,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extension point": {
+      "tp": 8,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.8,
+      "R": 0.8,
+      "F1": 0.8
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 7,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Bidirectional association": {
+      "tp": 80,
+      "n_gt": 81,
+      "n_pred": 81,
+      "P": 0.9876543209876543,
+      "R": 0.9876543209876543,
+      "F1": 0.9876543209876543
+     },
+     "Directed association": {
+      "tp": 45,
+      "n_gt": 46,
+      "n_pred": 46,
+      "P": 0.9782608695652174,
+      "R": 0.9782608695652174,
+      "F1": 0.9782608695652174
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.8756813848315579,
+     "_micro": {
+      "P": 0.9791183294663574,
+      "R": 0.985981308411215,
+      "F1": 0.9825378346915018
+     },
+     "_errors": 15
+    },
+    "2": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 42,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 0.9767441860465116,
+      "R": 0.9767441860465116,
+      "F1": 0.9767441860465116
+     },
+     "Use case": {
+      "tp": 151,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 41,
+      "n_gt": 41,
+      "n_pred": 41,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extend": {
+      "tp": 21,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 0.9545454545454546,
+      "R": 0.9545454545454546,
+      "F1": 0.9545454545454546
+     },
+     "Extension point": {
+      "tp": 8,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.8,
+      "R": 0.8,
+      "F1": 0.8
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 7,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Bidirectional association": {
+      "tp": 80,
+      "n_gt": 81,
+      "n_pred": 81,
+      "P": 0.9876543209876543,
+      "R": 0.9876543209876543,
+      "F1": 0.9876543209876543
+     },
+     "Directed association": {
+      "tp": 45,
+      "n_gt": 46,
+      "n_pred": 46,
+      "P": 0.9782608695652174,
+      "R": 0.9782608695652174,
+      "F1": 0.9782608695652174
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.871893506043679,
+     "_micro": {
+      "P": 0.9767981438515081,
+      "R": 0.9836448598130841,
+      "F1": 0.980209545983702
+     },
+     "_errors": 17
+    },
+    "3": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 42,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 0.9767441860465116,
+      "R": 0.9767441860465116,
+      "F1": 0.9767441860465116
+     },
+     "Use case": {
+      "tp": 151,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 41,
+      "n_gt": 41,
+      "n_pred": 41,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extend": {
+      "tp": 22,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extension point": {
+      "tp": 8,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.8,
+      "R": 0.8,
+      "F1": 0.8
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 7,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Bidirectional association": {
+      "tp": 80,
+      "n_gt": 81,
+      "n_pred": 81,
+      "P": 0.9876543209876543,
+      "R": 0.9876543209876543,
+      "F1": 0.9876543209876543
+     },
+     "Directed association": {
+      "tp": 45,
+      "n_gt": 46,
+      "n_pred": 46,
+      "P": 0.9782608695652174,
+      "R": 0.9782608695652174,
+      "F1": 0.9782608695652174
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.8756813848315579,
+     "_micro": {
+      "P": 0.9791183294663574,
+      "R": 0.985981308411215,
+      "F1": 0.9825378346915018
+     },
+     "_errors": 15
+    }
+   },
+   "ChatGPT": {
+    "1": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 16,
+      "P": 0.875,
+      "R": 1.0,
+      "F1": 0.9333333333333333
+     },
+     "Actor": {
+      "tp": 43,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Use case": {
+      "tp": 149,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9867549668874173,
+      "R": 0.9867549668874173,
+      "F1": 0.9867549668874173
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 41,
+      "n_gt": 41,
+      "n_pred": 41,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extend": {
+      "tp": 22,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extension point": {
+      "tp": 8,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.8,
+      "R": 0.8,
+      "F1": 0.8
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 7,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Bidirectional association": {
+      "tp": 79,
+      "n_gt": 81,
+      "n_pred": 81,
+      "P": 0.9753086419753086,
+      "R": 0.9753086419753086,
+      "F1": 0.9753086419753086
+     },
+     "Directed association": {
+      "tp": 45,
+      "n_gt": 46,
+      "n_pred": 46,
+      "P": 0.9782608695652174,
+      "R": 0.9782608695652174,
+      "F1": 0.9782608695652174
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.872804817646773,
+     "_micro": {
+      "P": 0.9722222222222222,
+      "R": 0.9813084112149533,
+      "F1": 0.9767441860465116
+     },
+     "_errors": 20
+    },
+    "2": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 16,
+      "P": 0.875,
+      "R": 1.0,
+      "F1": 0.9333333333333333
+     },
+     "Actor": {
+      "tp": 43,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Use case": {
+      "tp": 148,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9801324503311258,
+      "R": 0.9801324503311258,
+      "F1": 0.9801324503311258
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 41,
+      "n_gt": 41,
+      "n_pred": 41,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extend": {
+      "tp": 21,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 0.9545454545454546,
+      "R": 0.9545454545454546,
+      "F1": 0.9545454545454546
+     },
+     "Extension point": {
+      "tp": 7,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.7,
+      "R": 0.7,
+      "F1": 0.7
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 7,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Bidirectional association": {
+      "tp": 79,
+      "n_gt": 81,
+      "n_pred": 81,
+      "P": 0.9753086419753086,
+      "R": 0.9753086419753086,
+      "F1": 0.9753086419753086
+     },
+     "Directed association": {
+      "tp": 44,
+      "n_gt": 46,
+      "n_pred": 46,
+      "P": 0.9565217391304348,
+      "R": 0.9565217391304348,
+      "F1": 0.9565217391304348
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.8583201349429714,
+     "_micro": {
+      "P": 0.9629629629629629,
+      "R": 0.9719626168224299,
+      "F1": 0.9674418604651163
+     },
+     "_errors": 28
+    },
+    "3": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 16,
+      "P": 0.875,
+      "R": 1.0,
+      "F1": 0.9333333333333333
+     },
+     "Actor": {
+      "tp": 43,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Use case": {
+      "tp": 148,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9801324503311258,
+      "R": 0.9801324503311258,
+      "F1": 0.9801324503311258
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 41,
+      "n_gt": 41,
+      "n_pred": 41,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extend": {
+      "tp": 21,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 0.9545454545454546,
+      "R": 0.9545454545454546,
+      "F1": 0.9545454545454546
+     },
+     "Extension point": {
+      "tp": 7,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.7,
+      "R": 0.7,
+      "F1": 0.7
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 7,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Bidirectional association": {
+      "tp": 79,
+      "n_gt": 81,
+      "n_pred": 81,
+      "P": 0.9753086419753086,
+      "R": 0.9753086419753086,
+      "F1": 0.9753086419753086
+     },
+     "Directed association": {
+      "tp": 44,
+      "n_gt": 46,
+      "n_pred": 46,
+      "P": 0.9565217391304348,
+      "R": 0.9565217391304348,
+      "F1": 0.9565217391304348
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.8583201349429714,
+     "_micro": {
+      "P": 0.9629629629629629,
+      "R": 0.9719626168224299,
+      "F1": 0.9674418604651163
+     },
+     "_errors": 28
+    }
+   },
+   "Gemini": {
+    "1": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 42,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 0.9767441860465116,
+      "R": 0.9767441860465116,
+      "F1": 0.9767441860465116
+     },
+     "Use case": {
+      "tp": 149,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9867549668874173,
+      "R": 0.9867549668874173,
+      "F1": 0.9867549668874173
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 39,
+      "n_gt": 41,
+      "n_pred": 41,
+      "P": 0.9512195121951219,
+      "R": 0.9512195121951219,
+      "F1": 0.9512195121951219
+     },
+     "Extend": {
+      "tp": 19,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 0.8636363636363636,
+      "R": 0.8636363636363636,
+      "F1": 0.8636363636363636
+     },
+     "Extension point": {
+      "tp": 8,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.8,
+      "R": 0.8,
+      "F1": 0.8
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 8,
+      "P": 0.875,
+      "R": 1.0,
+      "F1": 0.9333333333333333
+     },
+     "Bidirectional association": {
+      "tp": 71,
+      "n_gt": 81,
+      "n_pred": 80,
+      "P": 0.8875,
+      "R": 0.8765432098765432,
+      "F1": 0.8819875776397516
+     },
+     "Directed association": {
+      "tp": 42,
+      "n_gt": 46,
+      "n_pred": 43,
+      "P": 0.9767441860465116,
+      "R": 0.9130434782608695,
+      "F1": 0.9438202247191011
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.8419177838197426,
+     "_micro": {
+      "P": 0.9415887850467289,
+      "R": 0.9415887850467289,
+      "F1": 0.9415887850467289
+     },
+     "_errors": 50
+    },
+    "2": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 42,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 0.9767441860465116,
+      "R": 0.9767441860465116,
+      "F1": 0.9767441860465116
+     },
+     "Use case": {
+      "tp": 150,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9933774834437086,
+      "R": 0.9933774834437086,
+      "F1": 0.9933774834437086
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 39,
+      "n_gt": 41,
+      "n_pred": 42,
+      "P": 0.9285714285714286,
+      "R": 0.9512195121951219,
+      "F1": 0.9397590361445783
+     },
+     "Extend": {
+      "tp": 20,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 0.9090909090909091,
+      "R": 0.9090909090909091,
+      "F1": 0.9090909090909091
+     },
+     "Extension point": {
+      "tp": 8,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.8,
+      "R": 0.8,
+      "F1": 0.8
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 8,
+      "P": 0.875,
+      "R": 1.0,
+      "F1": 0.9333333333333333
+     },
+     "Bidirectional association": {
+      "tp": 72,
+      "n_gt": 81,
+      "n_pred": 77,
+      "P": 0.935064935064935,
+      "R": 0.8888888888888888,
+      "F1": 0.9113924050632911
+     },
+     "Directed association": {
+      "tp": 43,
+      "n_gt": 46,
+      "n_pred": 44,
+      "P": 0.9772727272727273,
+      "R": 0.9347826086956522,
+      "F1": 0.9555555555555556
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.8487308458380998,
+     "_micro": {
+      "P": 0.9531615925058547,
+      "R": 0.9509345794392523,
+      "F1": 0.952046783625731
+     },
+     "_errors": 41
+    },
+    "3": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 42,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 0.9767441860465116,
+      "R": 0.9767441860465116,
+      "F1": 0.9767441860465116
+     },
+     "Use case": {
+      "tp": 150,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9933774834437086,
+      "R": 0.9933774834437086,
+      "F1": 0.9933774834437086
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 39,
+      "n_gt": 41,
+      "n_pred": 40,
+      "P": 0.975,
+      "R": 0.9512195121951219,
+      "F1": 0.9629629629629629
+     },
+     "Extend": {
+      "tp": 19,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 0.8636363636363636,
+      "R": 0.8636363636363636,
+      "F1": 0.8636363636363636
+     },
+     "Extension point": {
+      "tp": 8,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.8,
+      "R": 0.8,
+      "F1": 0.8
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 3,
+      "P": 0.6666666666666666,
+      "R": 0.6666666666666666,
+      "F1": 0.6666666666666666
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 8,
+      "P": 0.875,
+      "R": 1.0,
+      "F1": 0.9333333333333333
+     },
+     "Bidirectional association": {
+      "tp": 72,
+      "n_gt": 81,
+      "n_pred": 79,
+      "P": 0.9113924050632911,
+      "R": 0.8888888888888888,
+      "F1": 0.9
+     },
+     "Directed association": {
+      "tp": 42,
+      "n_gt": 46,
+      "n_pred": 44,
+      "P": 0.9545454545454546,
+      "R": 0.9130434782608695,
+      "F1": 0.9333333333333333
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.8329642975668493,
+     "_micro": {
+      "P": 0.9462616822429907,
+      "R": 0.9462616822429907,
+      "F1": 0.9462616822429907
+     },
+     "_errors": 46
+    }
+   }
+  },
+  "lenient": {
+   "Claude": {
+    "1": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 43,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Use case": {
+      "tp": 148,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9801324503311258,
+      "R": 0.9801324503311258,
+      "F1": 0.9801324503311258
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 41,
+      "n_gt": 41,
+      "n_pred": 41,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extend": {
+      "tp": 22,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extension point": {
+      "tp": 8,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.8,
+      "R": 0.8,
+      "F1": 0.8
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 7,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Bidirectional association": {
+      "tp": 79,
+      "n_gt": 81,
+      "n_pred": 81,
+      "P": 0.9753086419753086,
+      "R": 0.9753086419753086,
+      "F1": 0.9753086419753086
+     },
+     "Directed association": {
+      "tp": 45,
+      "n_gt": 46,
+      "n_pred": 46,
+      "P": 0.9782608695652174,
+      "R": 0.9782608695652174,
+      "F1": 0.9782608695652174
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.8749349336042469,
+     "_micro": {
+      "P": 0.9721577726218097,
+      "R": 0.9789719626168224,
+      "F1": 0.9755529685681025
+     },
+     "_errors": 21
+    },
+    "2": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 43,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Use case": {
+      "tp": 148,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9801324503311258,
+      "R": 0.9801324503311258,
+      "F1": 0.9801324503311258
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 41,
+      "n_gt": 41,
+      "n_pred": 41,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extend": {
+      "tp": 21,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 0.9545454545454546,
+      "R": 0.9545454545454546,
+      "F1": 0.9545454545454546
+     },
+     "Extension point": {
+      "tp": 8,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.8,
+      "R": 0.8,
+      "F1": 0.8
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 7,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Bidirectional association": {
+      "tp": 79,
+      "n_gt": 81,
+      "n_pred": 81,
+      "P": 0.9753086419753086,
+      "R": 0.9753086419753086,
+      "F1": 0.9753086419753086
+     },
+     "Directed association": {
+      "tp": 45,
+      "n_gt": 46,
+      "n_pred": 46,
+      "P": 0.9782608695652174,
+      "R": 0.9782608695652174,
+      "F1": 0.9782608695652174
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.871147054816368,
+     "_micro": {
+      "P": 0.9698375870069605,
+      "R": 0.9766355140186916,
+      "F1": 0.9732246798603027
+     },
+     "_errors": 23
+    },
+    "3": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 43,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Use case": {
+      "tp": 148,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9801324503311258,
+      "R": 0.9801324503311258,
+      "F1": 0.9801324503311258
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 41,
+      "n_gt": 41,
+      "n_pred": 41,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extend": {
+      "tp": 22,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extension point": {
+      "tp": 8,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.8,
+      "R": 0.8,
+      "F1": 0.8
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 7,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Bidirectional association": {
+      "tp": 79,
+      "n_gt": 81,
+      "n_pred": 81,
+      "P": 0.9753086419753086,
+      "R": 0.9753086419753086,
+      "F1": 0.9753086419753086
+     },
+     "Directed association": {
+      "tp": 45,
+      "n_gt": 46,
+      "n_pred": 46,
+      "P": 0.9782608695652174,
+      "R": 0.9782608695652174,
+      "F1": 0.9782608695652174
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.8749349336042469,
+     "_micro": {
+      "P": 0.9721577726218097,
+      "R": 0.9789719626168224,
+      "F1": 0.9755529685681025
+     },
+     "_errors": 21
+    }
+   },
+   "ChatGPT": {
+    "1": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 43,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Use case": {
+      "tp": 148,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9801324503311258,
+      "R": 0.9801324503311258,
+      "F1": 0.9801324503311258
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 41,
+      "n_gt": 41,
+      "n_pred": 41,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extend": {
+      "tp": 22,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extension point": {
+      "tp": 8,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.8,
+      "R": 0.8,
+      "F1": 0.8
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 7,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Bidirectional association": {
+      "tp": 79,
+      "n_gt": 81,
+      "n_pred": 81,
+      "P": 0.9753086419753086,
+      "R": 0.9753086419753086,
+      "F1": 0.9753086419753086
+     },
+     "Directed association": {
+      "tp": 45,
+      "n_gt": 46,
+      "n_pred": 46,
+      "P": 0.9782608695652174,
+      "R": 0.9782608695652174,
+      "F1": 0.9782608695652174
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.8749349336042469,
+     "_micro": {
+      "P": 0.9721577726218097,
+      "R": 0.9789719626168224,
+      "F1": 0.9755529685681025
+     },
+     "_errors": 21
+    },
+    "2": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 43,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Use case": {
+      "tp": 147,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9735099337748344,
+      "R": 0.9735099337748344,
+      "F1": 0.9735099337748344
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 41,
+      "n_gt": 41,
+      "n_pred": 41,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extend": {
+      "tp": 22,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extension point": {
+      "tp": 7,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.7,
+      "R": 0.7,
+      "F1": 0.7
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 7,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Bidirectional association": {
+      "tp": 79,
+      "n_gt": 81,
+      "n_pred": 81,
+      "P": 0.9753086419753086,
+      "R": 0.9753086419753086,
+      "F1": 0.9753086419753086
+     },
+     "Directed association": {
+      "tp": 44,
+      "n_gt": 46,
+      "n_pred": 46,
+      "P": 0.9565217391304348,
+      "R": 0.9565217391304348,
+      "F1": 0.9565217391304348
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.864238129688324,
+     "_micro": {
+      "P": 0.9651972157772621,
+      "R": 0.9719626168224299,
+      "F1": 0.9685681024447031
+     },
+     "_errors": 27
+    },
+    "3": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 43,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Use case": {
+      "tp": 147,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9735099337748344,
+      "R": 0.9735099337748344,
+      "F1": 0.9735099337748344
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 41,
+      "n_gt": 41,
+      "n_pred": 41,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extend": {
+      "tp": 22,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Extension point": {
+      "tp": 7,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.7,
+      "R": 0.7,
+      "F1": 0.7
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 7,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Bidirectional association": {
+      "tp": 79,
+      "n_gt": 81,
+      "n_pred": 81,
+      "P": 0.9753086419753086,
+      "R": 0.9753086419753086,
+      "F1": 0.9753086419753086
+     },
+     "Directed association": {
+      "tp": 44,
+      "n_gt": 46,
+      "n_pred": 46,
+      "P": 0.9565217391304348,
+      "R": 0.9565217391304348,
+      "F1": 0.9565217391304348
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.864238129688324,
+     "_micro": {
+      "P": 0.9651972157772621,
+      "R": 0.9719626168224299,
+      "F1": 0.9685681024447031
+     },
+     "_errors": 27
+    }
+   },
+   "Gemini": {
+    "1": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 43,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Use case": {
+      "tp": 148,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9801324503311258,
+      "R": 0.9801324503311258,
+      "F1": 0.9801324503311258
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 39,
+      "n_gt": 41,
+      "n_pred": 41,
+      "P": 0.9512195121951219,
+      "R": 0.9512195121951219,
+      "F1": 0.9512195121951219
+     },
+     "Extend": {
+      "tp": 20,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 0.9090909090909091,
+      "R": 0.9090909090909091,
+      "F1": 0.9090909090909091
+     },
+     "Extension point": {
+      "tp": 8,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.8,
+      "R": 0.8,
+      "F1": 0.8
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 8,
+      "P": 0.875,
+      "R": 1.0,
+      "F1": 0.9333333333333333
+     },
+     "Bidirectional association": {
+      "tp": 71,
+      "n_gt": 81,
+      "n_pred": 80,
+      "P": 0.8875,
+      "R": 0.8765432098765432,
+      "F1": 0.8819875776397516
+     },
+     "Directed association": {
+      "tp": 42,
+      "n_gt": 46,
+      "n_pred": 43,
+      "P": 0.9767441860465116,
+      "R": 0.9130434782608695,
+      "F1": 0.9438202247191011
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.8470917707240545,
+     "_micro": {
+      "P": 0.9439252336448598,
+      "R": 0.9439252336448598,
+      "F1": 0.9439252336448598
+     },
+     "_errors": 48
+    },
+    "2": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 43,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Use case": {
+      "tp": 148,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9801324503311258,
+      "R": 0.9801324503311258,
+      "F1": 0.9801324503311258
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 39,
+      "n_gt": 41,
+      "n_pred": 42,
+      "P": 0.9285714285714286,
+      "R": 0.9512195121951219,
+      "F1": 0.9397590361445783
+     },
+     "Extend": {
+      "tp": 20,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 0.9090909090909091,
+      "R": 0.9090909090909091,
+      "F1": 0.9090909090909091
+     },
+     "Extension point": {
+      "tp": 8,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.8,
+      "R": 0.8,
+      "F1": 0.8
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 2,
+      "P": 1.0,
+      "R": 0.6666666666666666,
+      "F1": 0.8
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 8,
+      "P": 0.875,
+      "R": 1.0,
+      "F1": 0.9333333333333333
+     },
+     "Bidirectional association": {
+      "tp": 72,
+      "n_gt": 81,
+      "n_pred": 77,
+      "P": 0.935064935064935,
+      "R": 0.8888888888888888,
+      "F1": 0.9113924050632911
+     },
+     "Directed association": {
+      "tp": 43,
+      "n_gt": 46,
+      "n_pred": 44,
+      "P": 0.9772727272727273,
+      "R": 0.9347826086956522,
+      "F1": 0.9555555555555556
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.8495650775748419,
+     "_micro": {
+      "P": 0.9508196721311475,
+      "R": 0.9485981308411215,
+      "F1": 0.9497076023391813
+     },
+     "_errors": 43
+    },
+    "3": {
+     "System boundary": {
+      "tp": 14,
+      "n_gt": 14,
+      "n_pred": 15,
+      "P": 0.9333333333333333,
+      "R": 1.0,
+      "F1": 0.9655172413793104
+     },
+     "Actor": {
+      "tp": 43,
+      "n_gt": 43,
+      "n_pred": 43,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Use case": {
+      "tp": 148,
+      "n_gt": 151,
+      "n_pred": 151,
+      "P": 0.9801324503311258,
+      "R": 0.9801324503311258,
+      "F1": 0.9801324503311258
+     },
+     "Abstract use case": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Include": {
+      "tp": 39,
+      "n_gt": 41,
+      "n_pred": 40,
+      "P": 0.975,
+      "R": 0.9512195121951219,
+      "F1": 0.9629629629629629
+     },
+     "Extend": {
+      "tp": 20,
+      "n_gt": 22,
+      "n_pred": 22,
+      "P": 0.9090909090909091,
+      "R": 0.9090909090909091,
+      "F1": 0.9090909090909091
+     },
+     "Extension point": {
+      "tp": 8,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 0.8,
+      "R": 0.8,
+      "F1": 0.8
+     },
+     "Extend condition": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 3,
+      "P": 0.0,
+      "R": null,
+      "F1": 0.0
+     },
+     "UC generalization": {
+      "tp": 2,
+      "n_gt": 3,
+      "n_pred": 3,
+      "P": 0.6666666666666666,
+      "R": 0.6666666666666666,
+      "F1": 0.6666666666666666
+     },
+     "Actor generalization": {
+      "tp": 7,
+      "n_gt": 7,
+      "n_pred": 8,
+      "P": 0.875,
+      "R": 1.0,
+      "F1": 0.9333333333333333
+     },
+     "Bidirectional association": {
+      "tp": 71,
+      "n_gt": 81,
+      "n_pred": 79,
+      "P": 0.8987341772151899,
+      "R": 0.8765432098765432,
+      "F1": 0.8875
+     },
+     "Directed association": {
+      "tp": 42,
+      "n_gt": 46,
+      "n_pred": 44,
+      "P": 0.9545454545454546,
+      "R": 0.9130434782608695,
+      "F1": 0.9333333333333333
+     },
+     "Note": {
+      "tp": 10,
+      "n_gt": 10,
+      "n_pred": 10,
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0
+     },
+     "Other relationship": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other dependency": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "Other": {
+      "tp": 0,
+      "n_gt": 0,
+      "n_pred": 0,
+      "P": null,
+      "R": null,
+      "F1": null
+     },
+     "_mean_F1": 0.8365447414248034,
+     "_micro": {
+      "P": 0.9439252336448598,
+      "R": 0.9439252336448598,
+      "F1": 0.9439252336448598
+     },
+     "_errors": 48
+    }
+   }
+  }
+ },
+ "excluded": []
+}

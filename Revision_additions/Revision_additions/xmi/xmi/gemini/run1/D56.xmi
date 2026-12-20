@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D56" name="D56">
+    <packagedElement xmi:type="uml:Component" xmi:id="D56_S1" name="System boundary" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D56_A1" name="Tour guide" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D56_A2" name="Passenger" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D56_U1" name="Group check-in">
+      <include xmi:type="uml:Include" xmi:id="D56_I1" addition="D56_U2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D56_U2" name="Individual check-in">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D56_EP1" name="Extension by Baggage check-in">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D56_U3" name="Baggage check-in">
+      <extend xmi:type="uml:Extend" xmi:id="D56_X1" extendedCase="D56_U2" extensionLocation="D56_EP1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D56_U4" name="Security screening" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D56_AS1" memberEnd="D56_P1 D56_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D56_P1" type="D56_A1" association="D56_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D56_P2" type="D56_U1" association="D56_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D56_AS2" memberEnd="D56_P3 D56_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D56_P3" type="D56_A2" association="D56_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D56_P4" type="D56_U2" association="D56_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D56_AS3" memberEnd="D56_P5 D56_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D56_P5" type="D56_A2" association="D56_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D56_P6" type="D56_U4" association="D56_AS3" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D19" name="D19">
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D19_U1" name="View Items">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D19_EP1" name="Extension by Search Items">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D19_EP2" name="Extension by Browse Items">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D19_EP3" name="Extension by View Recommended Items">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D19_EP4" name="Extension by Add to Shopping Cart">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D19_EP5" name="Extension by Add to Wish List">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D19_U2" name="Search Items">
+      <extend xmi:type="uml:Extend" xmi:id="D19_X1" extendedCase="D19_U1" extensionLocation="D19_EP1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D19_U3" name="Browse Items">
+      <extend xmi:type="uml:Extend" xmi:id="D19_X2" extendedCase="D19_U1" extensionLocation="D19_EP2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D19_U4" name="View Recommended Items">
+      <include xmi:type="uml:Include" xmi:id="D19_I1" addition="D19_U7" />
+      <extend xmi:type="uml:Extend" xmi:id="D19_X3" extendedCase="D19_U1" extensionLocation="D19_EP3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D19_U5" name="Add to Shopping Cart">
+      <extend xmi:type="uml:Extend" xmi:id="D19_X4" extendedCase="D19_U1" extensionLocation="D19_EP4" />
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D19_EP6" name="Extension by Customer Authentication">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D19_U6" name="Add to Wish List">
+      <include xmi:type="uml:Include" xmi:id="D19_I2" addition="D19_U7" />
+      <extend xmi:type="uml:Extend" xmi:id="D19_X5" extendedCase="D19_U1" extensionLocation="D19_EP5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D19_U7" name="Customer Authentication" isAbstract="true">
+      <extend xmi:type="uml:Extend" xmi:id="D19_X6" extendedCase="D19_U5" extensionLocation="D19_EP6" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

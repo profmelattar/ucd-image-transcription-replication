@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D59" name="D59">
+  <packagedElement xmi:type="uml:Actor" xmi:id="D59_A1" name="User" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D59_U1" name="Withdraw Cash">
+    <include xmi:type="uml:Include" xmi:id="D59_I1" addition="D59_U6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D59_U2" name="Check Balance">
+    <include xmi:type="uml:Include" xmi:id="D59_I2" addition="D59_U6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D59_U3" name="Donate Money to Charity">
+    <include xmi:type="uml:Include" xmi:id="D59_I3" addition="D59_U6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D59_U4" name="Transfer Money">
+    <include xmi:type="uml:Include" xmi:id="D59_I4" addition="D59_U6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D59_U5" name="Pay Bills">
+    <include xmi:type="uml:Include" xmi:id="D59_I5" addition="D59_U6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D59_U6" name="Login">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D59_EP1" name="Invalid Password Entered" />
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D59_EP2" name="About Triggered" />
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D59_EP3" name="Extension by Handle Invalid Password">
+      <eAnnotations xmi:id="D59_ann1" source="ucd-transcription">
+        <details xmi:id="D59_det1" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D59_EP4" name="Extension by Handle Abort">
+      <eAnnotations xmi:id="D59_ann2" source="ucd-transcription">
+        <details xmi:id="D59_det2" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D59_U7" name="Handle Invalid Password">
+    <extend xmi:type="uml:Extend" xmi:id="D59_X1" extendedCase="D59_U6" extensionLocation="D59_EP3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D59_U8" name="Handle Abort">
+    <extend xmi:type="uml:Extend" xmi:id="D59_X2" extendedCase="D59_U6" extensionLocation="D59_EP4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D59_AS1" memberEnd="D59_P1 D59_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D59_P1" type="D59_A1" association="D59_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D59_P2" type="D59_U1" association="D59_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D59_AS2" memberEnd="D59_P3 D59_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D59_P3" type="D59_A1" association="D59_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D59_P4" type="D59_U2" association="D59_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D59_AS3" memberEnd="D59_P5 D59_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D59_P5" type="D59_A1" association="D59_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D59_P6" type="D59_U3" association="D59_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D59_AS4" memberEnd="D59_P7 D59_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D59_P7" type="D59_A1" association="D59_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D59_P8" type="D59_U4" association="D59_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D59_AS5" memberEnd="D59_P9 D59_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D59_P9" type="D59_A1" association="D59_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D59_P10" type="D59_U5" association="D59_AS5" />
+  </packagedElement>
+</uml:Model>

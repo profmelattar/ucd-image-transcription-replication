@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D54" name="D54">
+  <packagedElement xmi:type="uml:Component" xmi:id="D54_S1" name="System" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D54_A1" name="Cellular Phone" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D54_A2" name="External Phone Company" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D54_A3" name="Customer" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D54_U1" name="Handle Message" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D54_U2" name="Handle Call" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D54_U3" name="Manage Bill" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D54_AS1" memberEnd="D54_P1 D54_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D54_P1" type="D54_A1" association="D54_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D54_P2" type="D54_U1" association="D54_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D54_AS2" memberEnd="D54_P3 D54_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D54_P3" type="D54_A1" association="D54_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D54_P4" type="D54_U2" association="D54_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D54_AS3" memberEnd="D54_P5 D54_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D54_P5" type="D54_A2" association="D54_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D54_P6" type="D54_U1" association="D54_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D54_AS4" memberEnd="D54_P7 D54_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D54_P7" type="D54_A2" association="D54_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D54_P8" type="D54_U2" association="D54_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D54_AS5" memberEnd="D54_P9 D54_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D54_P9" type="D54_A3" association="D54_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D54_P10" type="D54_U3" association="D54_AS5" />
+  </packagedElement>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D54_N1">
+    <body>System Boundary</body>
+    <eAnnotations xmi:id="D54_ann1" source="ucd-transcription">
+      <details xmi:id="D54_det1" key="attached_to" value="System" />
+    </eAnnotations>
+  </ownedComment>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D54_N2" annotatedElement="D54_A1">
+    <body>Actor</body>
+  </ownedComment>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D54_N3">
+    <body>Association</body>
+    <eAnnotations xmi:id="D54_ann2" source="ucd-transcription">
+      <details xmi:id="D54_det2" key="attached_to" value="Associations connecting Cellular Phone to Handle Message and Handle Call" />
+    </eAnnotations>
+  </ownedComment>
+  <ownedComment xmi:type="uml:Comment" xmi:id="D54_N4" annotatedElement="D54_U3">
+    <body>Use Case</body>
+  </ownedComment>
+</uml:Model>

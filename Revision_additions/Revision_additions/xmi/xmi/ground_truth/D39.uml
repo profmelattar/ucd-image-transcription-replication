@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D39" name="D39">
+  <packagedElement xmi:type="uml:Component" xmi:id="D39_S1" name="ATM" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D39_A1" name="User" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D39_U1" name="Withdraw cash">
+    <include xmi:type="uml:Include" xmi:id="D39_I1" addition="D39_U6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D39_U2" name="Check balance">
+    <include xmi:type="uml:Include" xmi:id="D39_I2" addition="D39_U6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D39_U3" name="Donate money to charity">
+    <include xmi:type="uml:Include" xmi:id="D39_I3" addition="D39_U6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D39_U4" name="Transfer money">
+    <include xmi:type="uml:Include" xmi:id="D39_I4" addition="D39_U6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D39_U5" name="Pay bills">
+    <include xmi:type="uml:Include" xmi:id="D39_I5" addition="D39_U6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D39_U6" name="Login">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D39_EP1" name="Invalid password entered" />
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D39_EP2" name="Abort triggered" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D39_U7" name="Handle invalid password">
+    <extend xmi:type="uml:Extend" xmi:id="D39_X1" extendedCase="D39_U6" extensionLocation="D39_EP1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D39_U8" name="Handle abort">
+    <extend xmi:type="uml:Extend" xmi:id="D39_X2" extendedCase="D39_U6" extensionLocation="D39_EP2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D39_AS1" memberEnd="D39_P1 D39_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D39_P1" type="D39_A1" association="D39_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D39_P2" type="D39_U1" association="D39_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D39_AS2" memberEnd="D39_P3 D39_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D39_P3" type="D39_A1" association="D39_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D39_P4" type="D39_U2" association="D39_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D39_AS3" memberEnd="D39_P5 D39_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D39_P5" type="D39_A1" association="D39_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D39_P6" type="D39_U3" association="D39_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D39_AS4" memberEnd="D39_P7 D39_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D39_P7" type="D39_A1" association="D39_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D39_P8" type="D39_U4" association="D39_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D39_AS5" memberEnd="D39_P9 D39_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D39_P9" type="D39_A1" association="D39_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D39_P10" type="D39_U5" association="D39_AS5" />
+  </packagedElement>
+</uml:Model>

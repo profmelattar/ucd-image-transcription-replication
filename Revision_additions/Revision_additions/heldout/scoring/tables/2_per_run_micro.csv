@@ -1,0 +1,7 @@
+mode,model,run1 micro-F1,run2,run3,mean,SD,errors run1,run2,run3
+strict,Claude,0.987,0.985,0.987,0.986,0.0013,11,13,11
+strict,ChatGPT,0.979,0.970,0.970,0.973,0.0054,18,26,26
+strict,Gemini,0.946,0.957,0.949,0.951,0.0055,46,37,44
+lenient,Claude,0.992,0.990,0.992,0.991,0.0013,7,9,7
+lenient,ChatGPT,0.990,0.983,0.983,0.985,0.0040,9,15,15
+lenient,Gemini,0.960,0.966,0.958,0.961,0.0042,34,29,36

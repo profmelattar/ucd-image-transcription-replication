@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D73" name="D73">
+    <packagedElement xmi:type="uml:Component" xmi:id="D73_S1" name="E-Commerce Website General Use Case Diagram" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D73_A1" name="Seller" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D73_A2" name="Buyer" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D73_U1" name="Manage Customers’ Information" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D73_U2" name="Monitor Sales and Stocks" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D73_U3" name="Manage Product Information" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D73_U4" name="Manage Payments and Deliveries" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D73_AS1" memberEnd="D73_P1 D73_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D73_P1" type="D73_A1" association="D73_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D73_P2" type="D73_U1" association="D73_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D73_AS2" memberEnd="D73_P3 D73_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D73_P3" type="D73_A1" association="D73_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D73_P4" type="D73_U2" association="D73_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D73_AS3" memberEnd="D73_P5 D73_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D73_P5" type="D73_A1" association="D73_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D73_P6" type="D73_U3" association="D73_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D73_AS4" memberEnd="D73_P7 D73_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D73_P7" type="D73_A1" association="D73_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D73_P8" type="D73_U4" association="D73_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D73_AS5" memberEnd="D73_P9 D73_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D73_P9" type="D73_A2" association="D73_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D73_P10" type="D73_U1" association="D73_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D73_AS6" memberEnd="D73_P11 D73_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D73_P11" type="D73_A2" association="D73_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D73_P12" type="D73_U4" association="D73_AS6" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

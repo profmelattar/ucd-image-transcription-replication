@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D32" name="D32">
+  <packagedElement xmi:type="uml:Component" xmi:id="D32_S1" name="Airport" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D32_A1" name="Tour Guide">
+    <generalization xmi:type="uml:Generalization" xmi:id="D32_G3" general="D32_A3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="D32_A2" name="Minor Passenger">
+    <generalization xmi:type="uml:Generalization" xmi:id="D32_G4" general="D32_A3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="D32_A3" name="Passenger" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D32_A4" name="Passenger With Special Needs">
+    <generalization xmi:type="uml:Generalization" xmi:id="D32_G5" general="D32_A3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D32_U1" name="Group Check-In">
+    <include xmi:type="uml:Include" xmi:id="D32_I1" addition="D32_U2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D32_U2" name="Individual Check-In">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D32_EP1" name="Extension by Baggage Check-In">
+      <eAnnotations xmi:id="D32_ann1" source="ucd-transcription">
+        <details xmi:id="D32_det1" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D32_U3" name="Counter Check-In">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D32_EP2" name="Extension by Baggage Handling">
+      <eAnnotations xmi:id="D32_ann2" source="ucd-transcription">
+        <details xmi:id="D32_det2" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+    <generalization xmi:type="uml:Generalization" xmi:id="D32_G1" general="D32_U2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D32_U4" name="Kiosk Check-In">
+    <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D32_EP3" name="Extension by Baggage Handling">
+      <eAnnotations xmi:id="D32_ann3" source="ucd-transcription">
+        <details xmi:id="D32_det3" key="kind" value="synthesized" />
+      </eAnnotations>
+    </extensionPoint>
+    <generalization xmi:type="uml:Generalization" xmi:id="D32_G2" general="D32_U2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D32_U5" name="Baggage Handling">
+    <extend xmi:type="uml:Extend" xmi:id="D32_X2" extendedCase="D32_U3" extensionLocation="D32_EP2" />
+    <extend xmi:type="uml:Extend" xmi:id="D32_X3" extendedCase="D32_U4" extensionLocation="D32_EP3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D32_U6" name="Baggage Check-In">
+    <extend xmi:type="uml:Extend" xmi:id="D32_X1" extendedCase="D32_U2" extensionLocation="D32_EP1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D32_U7" name="Security Screening" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D32_AS1" memberEnd="D32_P1 D32_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D32_P1" type="D32_A1" association="D32_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D32_P2" type="D32_U1" association="D32_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D32_AS2" memberEnd="D32_P3 D32_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D32_P3" type="D32_A3" association="D32_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D32_P4" type="D32_U2" association="D32_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D32_AS3" memberEnd="D32_P5 D32_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D32_P5" type="D32_A3" association="D32_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D32_P6" type="D32_U7" association="D32_AS3" />
+  </packagedElement>
+</uml:Model>

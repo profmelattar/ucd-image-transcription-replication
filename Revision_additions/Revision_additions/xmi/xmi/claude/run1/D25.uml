@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D25" name="D25">
+  <packagedElement xmi:type="uml:Component" xmi:id="D25_S1" name="Broadcasting System" />
+  <packagedElement xmi:type="uml:Component" xmi:id="D25_S2" name="broadcast" />
+  <packagedElement xmi:type="uml:Component" xmi:id="D25_S3" name="maintenance" />
+  <packagedElement xmi:type="uml:Component" xmi:id="D25_S4" name="discussion" />
+  <packagedElement xmi:type="uml:Component" xmi:id="D25_S5" name="broadcast" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D25_A1" name="General Member">
+    <generalization xmi:type="uml:Generalization" xmi:id="D25_G1" general="D25_A2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="D25_A2" name="Member" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D25_A3" name="Premium Member">
+    <generalization xmi:type="uml:Generalization" xmi:id="D25_G2" general="D25_A2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="D25_A4" name="Administrator" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D25_U1" name="Watch Archived Programs" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D25_U2" name="Watch Live Programs" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D25_U3" name="Join Program Discussion" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D25_U4" name="Subscribe to Newsletter" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D25_U5" name="Upload TV Programs" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D25_U6" name="Archive TV Programs" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D25_U7" name="Update Timetable" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D25_U8" name="Deliver Newsletter" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D25_AS1" memberEnd="D25_P1 D25_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P1" type="D25_A1" association="D25_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P2" type="D25_U1" association="D25_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D25_AS2" memberEnd="D25_P3 D25_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P3" type="D25_A2" association="D25_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P4" type="D25_U2" association="D25_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D25_AS3" memberEnd="D25_P5 D25_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P5" type="D25_A3" association="D25_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P6" type="D25_U3" association="D25_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D25_AS4" memberEnd="D25_P7 D25_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P7" type="D25_A3" association="D25_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P8" type="D25_U4" association="D25_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D25_AS5" memberEnd="D25_P9 D25_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P9" type="D25_A4" association="D25_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P10" type="D25_U5" association="D25_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D25_AS6" memberEnd="D25_P11 D25_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P11" type="D25_A4" association="D25_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P12" type="D25_U6" association="D25_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D25_AS7" memberEnd="D25_P13 D25_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P13" type="D25_A4" association="D25_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P14" type="D25_U7" association="D25_AS7" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D25_AS8" memberEnd="D25_P15 D25_P16">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P15" type="D25_A4" association="D25_AS8" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D25_P16" type="D25_U8" association="D25_AS8" />
+  </packagedElement>
+</uml:Model>

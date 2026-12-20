@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D71" name="D71">
+    <packagedElement xmi:type="uml:Component" xmi:id="D71_S1" name="SugiBib" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D71_A1" name="User" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D71_A2" name="SE-User">
+      <generalization xmi:type="uml:Generalization" xmi:id="D71_G2" general="D71_A1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D71_U1" name="Layout Graphs">
+      <include xmi:type="uml:Include" xmi:id="D71_I1" addition="D71_U2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D71_U2" name="Display Graph" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D71_U3" name="Layout Software Engineering Diagrams">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D71_EP1" name="Diagrams" />
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D71_EP2" name="Extension by Layout Class Diagrams">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="D71_EP3" name="Extension by Layout Use Case Diagrams">
+        <xmi:Extension extender="ucd-transcription">
+          <ucd kind="synthesized" />
+        </xmi:Extension>
+      </extensionPoint>
+      <generalization xmi:type="uml:Generalization" xmi:id="D71_G1" general="D71_U1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D71_U4" name="Layout Class Diagrams">
+      <extend xmi:type="uml:Extend" xmi:id="D71_X1" extendedCase="D71_U3" extensionLocation="D71_EP2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D71_U5" name="Layout Use Case Diagrams">
+      <extend xmi:type="uml:Extend" xmi:id="D71_X2" extendedCase="D71_U3" extensionLocation="D71_EP3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D71_AS1" memberEnd="D71_P1 D71_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D71_P1" type="D71_A1" association="D71_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D71_P2" type="D71_U1" association="D71_AS1">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D71_L1" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D71_H1" value="*" />
+      </ownedEnd>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D71_AS2" memberEnd="D71_P3 D71_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D71_P3" type="D71_A2" association="D71_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D71_P4" type="D71_U3" association="D71_AS2">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="D71_L2" value="0" />
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="D71_H2" value="*" />
+      </ownedEnd>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D01" name="D01">
+  <packagedElement xmi:type="uml:Component" xmi:id="D01_S1" name="Online Store" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D01_A1" name="Visitor" />
+  <packagedElement xmi:type="uml:Actor" xmi:id="D01_A2" name="Admin" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D01_U1" name="Place Order" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D01_U2" name="Cancel Order" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D01_U3" name="Manage Order" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D01_U4" name="Change Order Status" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D01_U5" name="Update Products" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D01_AS1" memberEnd="D01_P1 D01_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D01_P1" type="D01_A1" association="D01_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D01_P2" type="D01_U1" association="D01_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D01_AS2" memberEnd="D01_P3 D01_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D01_P3" type="D01_A1" association="D01_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D01_P4" type="D01_U2" association="D01_AS2" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D01_AS3" memberEnd="D01_P5 D01_P6">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D01_P5" type="D01_A1" association="D01_AS3" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D01_P6" type="D01_U3" association="D01_AS3" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D01_AS4" memberEnd="D01_P7 D01_P8">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D01_P7" type="D01_A2" association="D01_AS4" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D01_P8" type="D01_U2" association="D01_AS4" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D01_AS5" memberEnd="D01_P9 D01_P10">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D01_P9" type="D01_A2" association="D01_AS5" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D01_P10" type="D01_U3" association="D01_AS5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D01_AS6" memberEnd="D01_P11 D01_P12">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D01_P11" type="D01_A2" association="D01_AS6" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D01_P12" type="D01_U4" association="D01_AS6" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D01_AS7" memberEnd="D01_P13 D01_P14">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D01_P13" type="D01_A2" association="D01_AS7" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D01_P14" type="D01_U5" association="D01_AS7" />
+  </packagedElement>
+</uml:Model>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D68" name="D68">
+    <packagedElement xmi:type="uml:Actor" xmi:id="D68_A1" name="Business User" />
+    <packagedElement xmi:type="uml:Actor" xmi:id="D68_A2" name="Casual User" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D68_U1" name="Create private room">
+      <include xmi:type="uml:Include" xmi:id="D68_I1" addition="D68_U2" />
+      <include xmi:type="uml:Include" xmi:id="D68_I2" addition="D68_U5" />
+      <include xmi:type="uml:Include" xmi:id="D68_I3" addition="D68_U7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D68_U2" name="Invite users" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D68_U3" name="Register" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D68_U4" name="Login" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D68_U5" name="Send message in chat" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D68_U6" name="Create public room">
+      <include xmi:type="uml:Include" xmi:id="D68_I4" addition="D68_U5" />
+      <include xmi:type="uml:Include" xmi:id="D68_I5" addition="D68_U7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D68_U7" name="Select video file" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D68_U8" name="Join room">
+      <include xmi:type="uml:Include" xmi:id="D68_I6" addition="D68_U7" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D68_AS1" memberEnd="D68_P1 D68_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D68_P1" type="D68_A1" association="D68_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D68_P2" type="D68_U1" association="D68_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D68_AS2" memberEnd="D68_P3 D68_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D68_P3" type="D68_A1" association="D68_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D68_P4" type="D68_U3" association="D68_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D68_AS3" memberEnd="D68_P5 D68_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D68_P5" type="D68_A1" association="D68_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D68_P6" type="D68_U4" association="D68_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D68_AS4" memberEnd="D68_P7 D68_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D68_P7" type="D68_A2" association="D68_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D68_P8" type="D68_U3" association="D68_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D68_AS5" memberEnd="D68_P9 D68_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D68_P9" type="D68_A2" association="D68_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D68_P10" type="D68_U4" association="D68_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D68_AS6" memberEnd="D68_P11 D68_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D68_P11" type="D68_A2" association="D68_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D68_P12" type="D68_U6" association="D68_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D68_AS7" memberEnd="D68_P13 D68_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D68_P13" type="D68_A2" association="D68_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D68_P14" type="D68_U8" association="D68_AS7" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

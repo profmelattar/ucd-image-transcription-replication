@@ -1,0 +1,41 @@
+{
+  "system_boundaries": [
+    {"label": "Resource Space", "details": null}
+  ],
+  "actors": [
+    {"name": "teacher", "details": null},
+    {"name": "student", "details": null}
+  ],
+  "use_cases": [
+    {"name": "create Tutoring Resouses", "abstract": false, "extension_points": [], "details": null},
+    {"name": "download/use Tutoring Resources", "abstract": false, "extension_points": [], "details": null},
+    {"name": "manage Assignments", "abstract": false, "extension_points": [], "details": null},
+    {"name": "do Assignments", "abstract": false, "extension_points": [], "details": null},
+    {"name": "Communicate", "abstract": false, "extension_points": [], "details": null},
+    {"name": "use discussion forum", "abstract": false, "extension_points": [], "details": null},
+    {"name": "use module webpage", "abstract": false, "extension_points": [], "details": null},
+    {"name": "use newsgroups", "abstract": false, "extension_points": [], "details": null},
+    {"name": "use email", "abstract": false, "extension_points": [], "details": null}
+  ],
+  "includes": [
+    {"base": "Communicate", "included": "use discussion forum", "details": null},
+    {"base": "Communicate", "included": "use module webpage", "details": null},
+    {"base": "Communicate", "included": "use newsgroups", "details": null},
+    {"base": "Communicate", "included": "use email", "details": null}
+  ],
+  "extends": [],
+  "use_case_generalizations": [],
+  "actor_generalizations": [],
+  "associations": [
+    {"actor": "teacher", "use_case": "create Tutoring Resouses", "arrow_points_to": null, "multiplicity_at_actor": null, "multiplicity_at_use_case": null, "details": null},
+    {"actor": "teacher", "use_case": "manage Assignments", "arrow_points_to": null, "multiplicity_at_actor": null, "multiplicity_at_use_case": null, "details": null},
+    {"actor": "teacher", "use_case": "Communicate", "arrow_points_to": null, "multiplicity_at_actor": null, "multiplicity_at_use_case": null, "details": null},
+    {"actor": "student", "use_case": "download/use Tutoring Resources", "arrow_points_to": null, "multiplicity_at_actor": null, "multiplicity_at_use_case": null, "details": null},
+    {"actor": "student", "use_case": "do Assignments", "arrow_points_to": null, "multiplicity_at_actor": null, "multiplicity_at_use_case": null, "details": null},
+    {"actor": "student", "use_case": "Communicate", "arrow_points_to": null, "multiplicity_at_actor": null, "multiplicity_at_use_case": null, "details": null}
+  ],
+  "notes": [],
+  "other_relationships": [],
+  "other_dependencies": [],
+  "other": []
+}

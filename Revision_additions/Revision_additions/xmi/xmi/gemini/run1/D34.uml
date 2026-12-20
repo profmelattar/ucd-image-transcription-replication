@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:xmi="http://www.omg.org/XMI" xmi:version="20131001" xmi:id="D34" name="D34">
+  <packagedElement xmi:type="uml:Actor" xmi:id="D34_A1" name="ATM Technician" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D34_U1" name="Maintenance">
+    <include xmi:type="uml:Include" xmi:id="D34_I1" addition="D34_U3" />
+    <include xmi:type="uml:Include" xmi:id="D34_I2" addition="D34_U4" />
+    <include xmi:type="uml:Include" xmi:id="D34_I3" addition="D34_U5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D34_U2" name="Repair">
+    <include xmi:type="uml:Include" xmi:id="D34_I4" addition="D34_U5" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D34_U3" name="Replenishing" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D34_U4" name="Upgrades" />
+  <packagedElement xmi:type="uml:UseCase" xmi:id="D34_U5" name="Diagnostics" />
+  <packagedElement xmi:type="uml:Association" xmi:id="D34_AS1" memberEnd="D34_P1 D34_P2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D34_P1" type="D34_A1" association="D34_AS1" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D34_P2" type="D34_U1" association="D34_AS1" />
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="D34_AS2" memberEnd="D34_P3 D34_P4">
+    <ownedEnd xmi:type="uml:Property" xmi:id="D34_P3" type="D34_A1" association="D34_AS2" />
+    <ownedEnd xmi:type="uml:Property" xmi:id="D34_P4" type="D34_U2" association="D34_AS2" />
+  </packagedElement>
+</uml:Model>

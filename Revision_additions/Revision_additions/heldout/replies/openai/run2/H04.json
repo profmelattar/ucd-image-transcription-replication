@@ -1,0 +1,105 @@
+{
+ "system_boundaries": [],
+ "actors": [
+  {
+   "name": "Administrator",
+   "details": null
+  }
+ ],
+ "use_cases": [
+  {
+   "name": "Create New User",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "Modify Existing User",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "Create New Course",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "Modify Existing Course",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "View Examination",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  },
+  {
+   "name": "View Result",
+   "abstract": false,
+   "extension_points": [],
+   "details": null
+  }
+ ],
+ "includes": [],
+ "extends": [],
+ "use_case_generalizations": [],
+ "actor_generalizations": [],
+ "associations": [
+  {
+   "actor": "Administrator",
+   "use_case": "Create New User",
+   "arrow_points_to": "use_case",
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Administrator",
+   "use_case": "Modify Existing User",
+   "arrow_points_to": "use_case",
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Administrator",
+   "use_case": "Create New Course",
+   "arrow_points_to": "use_case",
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Administrator",
+   "use_case": "Modify Existing Course",
+   "arrow_points_to": "use_case",
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Administrator",
+   "use_case": "View Examination",
+   "arrow_points_to": "use_case",
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  },
+  {
+   "actor": "Administrator",
+   "use_case": "View Result",
+   "arrow_points_to": "use_case",
+   "multiplicity_at_actor": null,
+   "multiplicity_at_use_case": null,
+   "details": null
+  }
+ ],
+ "notes": [],
+ "other_relationships": [],
+ "other_dependencies": [],
+ "other": []
+}

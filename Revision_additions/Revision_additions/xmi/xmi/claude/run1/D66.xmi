@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xmi:XMI xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001">
+  <uml:Model xmi:type="uml:Model" xmi:id="D66" name="D66">
+    <packagedElement xmi:type="uml:Actor" xmi:id="D66_A1" name="Author" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D66_U1" name="Suggest Article Idea" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D66_U2" name="Write Article">
+      <include xmi:type="uml:Include" xmi:id="D66_I1" addition="D66_U3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D66_U3" name="Upload Files" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D66_U4" name="Log In" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D66_U5" name="Log Out" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D66_U6" name="Maintain Profile" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D66_U7" name="Notify Editor Article is Ready" />
+    <packagedElement xmi:type="uml:UseCase" xmi:id="D66_U8" name="Reply to Comments" />
+    <packagedElement xmi:type="uml:Association" xmi:id="D66_AS1" memberEnd="D66_P1 D66_P2">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D66_P1" type="D66_A1" association="D66_AS1" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D66_P2" type="D66_U1" association="D66_AS1" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D66_AS2" memberEnd="D66_P3 D66_P4">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D66_P3" type="D66_A1" association="D66_AS2" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D66_P4" type="D66_U2" association="D66_AS2" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D66_AS3" memberEnd="D66_P5 D66_P6">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D66_P5" type="D66_A1" association="D66_AS3" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D66_P6" type="D66_U4" association="D66_AS3" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D66_AS4" memberEnd="D66_P7 D66_P8">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D66_P7" type="D66_A1" association="D66_AS4" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D66_P8" type="D66_U5" association="D66_AS4" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D66_AS5" memberEnd="D66_P9 D66_P10">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D66_P9" type="D66_A1" association="D66_AS5" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D66_P10" type="D66_U6" association="D66_AS5" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D66_AS6" memberEnd="D66_P11 D66_P12">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D66_P11" type="D66_A1" association="D66_AS6" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D66_P12" type="D66_U7" association="D66_AS6" />
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="D66_AS7" memberEnd="D66_P13 D66_P14">
+      <ownedEnd xmi:type="uml:Property" xmi:id="D66_P13" type="D66_A1" association="D66_AS7" />
+      <ownedEnd xmi:type="uml:Property" xmi:id="D66_P14" type="D66_U8" association="D66_AS7" />
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>
